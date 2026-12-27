@@ -197,6 +197,20 @@
     }
   }
 
+  /* ---------- Novel: the cast. Choose a figure, read about them below ---------- */
+  const line = $('.cast .row');
+  if (line) {
+    const tabs = [...line.children], bios = $('.bios'); bios.classList.add('tabs');
+    const pick = t => tabs.forEach(b => { const on = b === t; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; document.getElementById(b.getAttribute('aria-controls')).classList.toggle('on', on); });
+    const centre = t => line.scrollTo({ left: t.offsetLeft - (line.clientWidth - t.offsetWidth) / 2, behavior: still ? 'auto' : 'smooth' });
+    tabs.forEach((b, i) => {
+      b.addEventListener('click', () => { pick(b); centre(b); const r = bios.getBoundingClientRect(); if (r.top > innerHeight * .72) scrollBy({ top: r.top - innerHeight * .5, behavior: still ? 'auto' : 'smooth' }); });
+      b.addEventListener('keydown', e => { const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key]; if (to === undefined) return; e.preventDefault(); const t = tabs[(to + tabs.length) % tabs.length]; pick(t); centre(t); t.focus({ preventScroll: true }); });
+    });
+    const first = tabs.find(b => b.getAttribute('aria-selected') === 'true'); pick(first); line.scrollLeft = first.offsetLeft - (line.clientWidth - first.offsetWidth) / 2;
+    line.style.setProperty('--full', line.scrollWidth + 'px');
+  }
+
   /* ---------- Reader: novel.html#chapter-1, comic.html#chapter-2 ---------- */
   const site = $('#site'), reader = $('#reader');
   /* PDF pages: two at a time like an open book, one at a time on phones */

@@ -2017,6 +2017,1149 @@ Ayaan ran a finger along the cold iron. At the corner he changed hands and went 
 “How many?” Kabir asked.
 
 “Twenty-three.”` },
+    { volume: 'Volume 1: The Lantern Academy', title: 'The Man Who Never Runs', pdf: 'assets/novel/the-seventh-road-chapter-3.pdf', text: `The first thing Kabir wanted to know was whether they had to tell Ayaan.
+
+He said it to Mira, across the upturned bench, with Ayaan between them.
+
+For a moment none of the three moved. Then Kabir shut his eyes.
+
+“Arre, yaar.”
+
+Ayaan sat down on the floor.
+
+He knew what had happened. He did it himself sometimes. A thing went wrong and the first two people you wanted to consult about it were Kabir and Mira. It took a second to make the necessary adjustment if one of them was bleeding.
+
+“What were you going to tell me?” he asked.
+
+“That there were twenty-three.”
+
+“I did the counting.”
+
+“Yes, thank you, I’m getting there.”
+
+Mira had put the lamp on the floor. She turned it until the light ran along the iron.
+
+“Do either of you see a date?”
+
+They went over the frame, inside and out. One end bore the raised letters of a foundry in Dharak. There was a black thumbprint in the green paint under the seat and a lump of very old chewing gum which Ayaan spent some time trying to read.
+
+The small duck beside the seventh pair of numbers had been given eyebrows. It was furious about something.
+
+He took out his phone.
+
+“Wait,” Kabir said.
+
+Ayaan waited.
+
+“Get the corner in. Or you can’t tell it goes on round.”
+
+He held the lamp while Ayaan took three photographs. Mira copied the figures into her book. She was halfway down the short side when the night sister came to the door to collect the red slippers.
+
+“If you’ve broken it, put it in the passage.”
+
+“It was like this when we got here,” Ayaan said.
+
+“Upside down?”
+
+“Some of it.”
+
+![The old bench lies on its back in the infirmary, beside a bowl of water, a brass nut and a mended boot](assets/novel/fourth-bed.jpg)
+
+She came in to look. They showed her the two little feet and asked how long the bench had been there.
+
+“Longer than those curtains. We used to stand on it to put up the old ones.”
+
+“Where did you get it?”
+
+“Stores, I suppose.”
+
+“Before that?”
+
+She had been on duty since eight the previous evening. Ayaan could see her considering how much she wanted to go home.
+
+“Find the iron number,” she said at last. “They used to put an oval plate on everything that could walk away. Even the bedpans. If you can find that, old Bose downstairs can tell you the life history of the thing.”
+
+The place where the oval had been was easy enough to see. The paint there was a much nicer green.
+
+“Ah,” she said.
+
+She went home.
+
+They had the leg back on and the floor dry by three minutes to eight. Kabir got his shoulder under the window and lifted it out of the swollen part of the frame. A yellow car climbed into view, crammed with small people breathing on the glass.
+
+Somebody had made a very good drawing of a bottom.
+
+“Look,” Mira said.
+
+“I’m looking.”
+
+“At me, Ayaan.”
+
+He turned.
+
+“How many children were there in your fourth standard?”
+
+“Thirty-one.”
+
+“Mine had twenty-three. I can give you the names if you like.”
+
+“I know.”
+
+“The children your father took were down in the plains. This is a bench in Kedar.”
+
+“I know, Mira.”
+
+“And if you’re going to spend the whole day thinking about it anyway, will you send me those pictures? You’ve got a thumb over the duck in the first one.”
+
+He sent them to her.
+
+On his way out he stooped to look under the bench again. Between the rail and the planks there was just room for the flat of his hand. He slid it in until he felt the cool round head of the bolt.
+
+Twelve years he’d been trying to find out the names of those children.
+
+It had never occurred to him to wonder how big they were.
+
+✦
+
+By half past eight he was at the back of the dining hall with a needle in his mouth, being told by the headmaster of Lantern Academy that he had a beautiful future ahead of him in the manufacture of fishing nets.
+
+“Let me see the other side.”
+
+Ayaan turned the shirt over.
+
+“God save us,” said Devraj Vardhan.
+
+“You said small stitches.”
+
+“I thought where the hole was.”
+
+There had been a clean shirt in Ayaan’s bag, folded by Mira, with a spare button wrapped in a bus ticket and tucked into the pocket. He had meant to take the torn one to the woman who did alterations by the baths. Unfortunately Devraj had been coming up the kitchen stairs just as Ayaan was coming down, and the length of white cotton hanging out of his bag had caught on the crook of the old man’s stick.
+
+Now they sat on a sack of rice apiece behind the flour bins. The headmaster had put on his glasses to thread the needle. He slipped them into the breast pocket of his brick-coloured waistcoat and held out a hand.
+
+“Give it here.”
+
+Ayaan surrendered the shirt.
+
+Devraj edged the two sides of the tear together over his knee. His fingernails were square and very short. A split in the pad of his thumb opened every time he pulled the thread tight.
+
+“Who got you?”
+
+“Sonam Rai.”
+
+“Ah. I taught her father. He’d have had the trousers as well.”
+
+A cook stepped over Devraj’s bad leg to get at the flour. He moved it for her, a little late.
+
+“I hear you passed.”
+
+“Yes, sir.”
+
+“Have you told me yet?”
+
+“No, sir.”
+
+“Then I haven’t heard.”
+
+He bent over the shirt.
+
+Ayaan sat there grinning like a fool.
+
+“Sir, I got through.”
+
+The needle stopped.
+
+“Did you really, son?”
+
+And there it was, exactly as good as he’d thought it would be.
+
+Devraj put an arm round the back of his neck and brought their heads together, temple to temple. He smelt of shaving soap and the sharp green oil he rubbed into his knee. Ayaan let him hold on for rather longer than he would have done if they’d been on the other side of the flour bins.
+
+“By how much?”
+
+“Three seconds.”
+
+“Plenty. You can get married in three seconds if all the uncles have agreed.”
+
+He bit the thread and gave the shirt an experimental tug.
+
+On the first night Ayaan had slept at Lantern, Devraj had taught him to darn a sock over the back of a serving spoon. They’d done the heel twice. At the end of the second go the boy on the next bed had asked if they could put the light out now, please, as he’d been eight when they started and in October he would be ten.
+
+Ayaan had been seven. Lantern had taken him in just for the winter. He came back as a student at eleven, with a trunk and a roll number.
+
+There’d been a week that first winter, possibly ten days, when everybody had thought his father would be on the next train.
+
+The train got in at nine twelve at night.
+
+For years afterwards he could get to within a minute of nine twelve without a clock.
+
+“Where’s your stick?” he asked.
+
+Devraj looked between the bins.
+
+“Oh, good. I was beginning to think I’d got better.”
+
+It had slipped down behind a sack. Ayaan fished it out. Just below the crook, in a stippling of pale nicks in the varnish, was a longish one shaped like the map of Kedar. He’d made most of that one with a thumbnail while admitting to the theft of a pigeon.
+
+“Sir, when you were here before, when Papa was working on the railway—”
+
+“Devraj!”
+
+There were perhaps five people in the school who called the headmaster by his first name. Only one of them could do it from inside a cold store with the door shut.
+
+He pushed himself up.
+
+There were two speeds at which the headmaster moved about the school. One was the speed of a man walking down a hill with a bad knee. The other, considerably slower, was the speed of the same man passing a game of carrom.
+
+“Come on,” he said. “If I go alone she’ll make me taste something.”
+
+The kitchen superintendent was a small woman called Mrs Roy who had once had the voters of three mountain districts asked, on the same ballot as the municipal elections, whether the railway ought to be permitted to call what it served on overnight trains a breakfast.
+
+She’d lost by eleven votes.
+
+Her son was at the long table cutting a great yellow pumpkin into pieces. He had a clean white apron on and the new kitchen shoes with the holes in the top.
+
+Kabir was standing opposite him.
+
+For one unpleasant second Ayaan thought Kabir had come to have a look at the boy who’d got his job.
+
+Then he saw the forty people outside.
+
+✦
+
+They were occupying the covered walk in order of height.
+
+At the near end, level with the sill, was a small boy in a blue jersey with a front tooth growing in sideways. At the far end a very tall man was trying to get a double bass out of the rain without getting anybody else into it. Between the two of them, in various degrees of wetness, stood the district junior orchestra of Upper Kedar, their conductor and a number of parents who had come along to help.
+
+“They’re going to Veyra,” Kabir said.
+
+“What are they doing up here?”
+
+“Looking for a toilet.”
+
+“All of them?”
+
+“Quite a few now. They’ve been here since eight.”
+
+The direct line to Veyra ran along the other side of the gorge. In the night a retaining wall had come down across it, very gently according to the stationmaster, who’d watched it happen from his veranda with a cup of tea. The wall was still standing up, with a little garden on top. It had simply moved six feet to the left.
+
+The passengers had been brought up to Lantern to catch the slow train round the back of the ridge. It would take the greater part of the day. There was no pantry car.
+
+“They had breakfast at four,” Mrs Roy said. “They’ve got lunch booked at a place they’re no longer going to. I’ve got twenty road lunches ready for the survey class. The survey class is staying home because the road they were going to survey is now in somebody’s drawing room. That’s the good news.”
+
+“What’s the bad news?” Devraj asked.
+
+“Your final years are due here at nine for a lesson in feeding people in difficult circumstances.”
+
+He took a look at his watch.
+
+“Could we start a bit early?”
+
+She opened the door and let the boy in blue through.
+
+“Second on the left,” she told him. “Pull hard.”
+
+He went off like a shot. The next six inches of orchestra came in after him.
+
+The slow train was due out at ten sixteen. They had just over an hour to feed forty people, collect the plates and get the party down to Platform Two.
+
+Only two burners in the kitchen could take the big pots. On one, a vat of milk for the junior school was showing signs of wanting to come out. On the other, the lunch dal had just gone on.
+
+“Any bread?” asked Mira, emerging from behind the double bass.
+
+“Wrong side of the wall,” said Mrs Roy. “We’ve got apples. Mind the wasp.”
+
+By now the final-years had filled the kitchen and a few were watching through the window. Devraj set a steel plate on the end of the table.
+
+“Show me half a road lunch.”
+
+Sonam Rai took a parcel apart. Two puris, half a boiled egg, a small spoon of potato and a piece of pickle the size of a shirt button went onto the plate.
+
+“Would that do you till six?” Devraj asked the boy, back in time to see the egg being cut.
+
+The boy considered.
+
+“Which half of the egg?”
+
+Sonam gave him the one with the yolk in it.
+
+“Well?” Devraj asked the class.
+
+Three students began explaining what their mothers could do with flour and hot water. One got as far as grating a coconut before Mrs Roy reached across and switched off the imaginary third stove.
+
+Kabir had gone to the hatch. He was looking through it towards the luggage lift.
+
+“Sir,” he said. “Those are going down, no?”
+
+In the lift stood two rows of shining steel tiffin carriers.
+
+Mrs Roy pointed the business end of a long spoon at him.
+
+“You leave my line gang alone, Kabir Sen.”
+
+“Where are they working today?”
+
+“Lower Cut. Up since three clearing the drains. They’ll have your skin if you touch their lunch.”
+
+“How do they get it?”
+
+“My son takes it on the nine twenty.”
+
+“Can I ask him something?”
+
+Mrs Roy’s son had stopped cutting the pumpkin.
+
+“You can ask me,” he said.
+
+“How far is Lower Cut from the station at Bansi?”
+
+“Depends if you’re afraid of the geese.”
+
+“I’m a little afraid of geese.”
+
+“Eight minutes. Five if you go past the geese.”
+
+Kabir looked at the conductor of the orchestra.
+
+“Where’s your lunch?”
+
+The conductor, a young woman with a tuning fork tucked into her bun, took a pink slip out of the waterproof cover of her music stand.
+
+“Bansi,” she said.
+
+Ayaan felt, with considerable pleasure, the kitchen catch up with Kabir.
+
+Devraj brought a tiffin carrier over to the table.
+
+“How many men in the gang?”
+
+“Sixteen,” said Mrs Roy. “And four women.”
+
+“And how many lunches have you paid for at Bansi, madam?”
+
+“Forty. They’ll get the money whether we turn up or not.”
+
+“Sen, you’d better use the phone.”
+
+![Devraj laughs and holds up a steel tiffin carrier while Kabir studies it](assets/novel/tiffin-carrier.jpg)
+
+Mrs Roy’s office was a glass box with a view of everybody’s hands. Kabir took the conductor and Mrs Roy’s son in with him.
+
+Permission to give away the orchestra’s lunch had to come from a retired music teacher in Upper Kedar. She was in the dentist’s chair having a bridge fitted. Her husband held the phone for her.
+
+Bansi agreed to send twenty lunches along the path to Lower Cut. The gang agreed to eat them, subject to a question about the eggs. Mrs Roy refused to let a single tiffin out of the lift until the forewoman rang to say the food had arrived.
+
+When Kabir came out, Devraj was showing the boy in blue how to make a mouse out of a handkerchief.
+
+“All right?” he asked.
+
+“Bansi wants a receipt from each of the gang, sir. One signature per lunch. They’ll send them up on the returning engine.”
+
+“I’ll go down to the siding and collect them.”
+
+Kabir looked at Devraj’s knee.
+
+“I know, I know,” said Devraj. “If I start now I’ll be there by Diwali. Go on, get your book.”
+
+“My book?”
+
+“Write down what you did. I want you to take the other section through it on Monday.”
+
+“I’ve never taken a class, sir.”
+
+“I’ve sat through a number of them with you, Sen. You were very near it on several occasions.”
+
+He put the mouse on the boy’s shoulder and went to see about the milk.
+
+Kabir stood looking at the place where he’d been.
+
+“Monday,” he said to Ayaan.
+
+“I heard.”
+
+“What time on Monday?”
+
+“I expect you’re allowed to ask.”
+
+“What if I’ve got something?”
+
+“Have you?”
+
+“No.”
+
+He put his head back into the office.
+
+“Yaar, what was the name of that lady with the teeth?”
+
+✦
+
+The forewoman rang at nine twenty-three, just as the nine twenty was pulling out without the tiffins. Lunch had arrived. There’d been a slight delay over who was to come out with a stick for the geese.
+
+By half past, the orchestra had settled down to the twenty road lunches and the contents of the twenty tiffins.
+
+Ayaan was collecting apple cores in a bowl when he noticed a woman at the end of the table trying to get a piece of pink paper out of the little boy’s mouth. The orchestra had been given vouchers for Bansi. The manager there wanted those back as well.
+
+“Gently,” she said. “You’ll get more for it in one piece.”
+
+He let her have it.
+
+She smoothed it out on the table. He had chewed the corner off his meal voucher and torn the rest nearly in two along the dotted line. The bit with the number on it was hanging by a thread.
+
+“Have I got to give it back?” he asked.
+
+“The egg?”
+
+He nodded.
+
+“Bit late, I should think. Where’s the rest of this?”
+
+He reached into the pocket of his jersey and produced a damp pink pellet.
+
+“Wonderful,” she said.
+
+She was wearing a plum-coloured sari with a narrow border. Her hair was drawn back into a small knot and a streak of white ran up from her temple as neatly as if somebody had put it in with a ruler. A pair of wet swimming goggles lay on the table beside her handbag.
+
+“Where do you keep your tape?” she asked Ayaan.
+
+He knew her from somewhere. It was very difficult to place a woman you’d only ever seen in a bathing cap.
+
+“Ask at the hatch, aunty. They’ve got some for the parcels.”
+
+“Will you do it for me? I’ve got my finger on the important bit.”
+
+He fetched the tape.
+
+She teased the pellet apart with the point of a safety pin, fitted the corner back into place and laid a narrow strip across the join. Then she wrote *SM* on each side of the dotted line. The tail of the second M went down through the holes.
+
+“There. You tear it now.”
+
+“But I just—”
+
+“I know. It’s a very silly system. You do it all the same.”
+
+He tore it carefully and she gave him the half with the number.
+
+![Sushila Malkin mends a torn voucher as a small boy watches](assets/novel/torn-voucher.jpg)
+
+“If anybody asks, you had a whole egg,” she said.
+
+“I only had half.”
+
+“You had the first half in the kitchen and the other half here. I saw you exchange a very good apple for it.”
+
+He gave her an appreciative look and went away.
+
+“Did he really get the other half?” Ayaan asked.
+
+“I hope so. Otherwise I’ve just signed a false declaration in front of a witness.”
+
+She put her apple core in his bowl.
+
+He’d got halfway to the hatch when it came to him where he’d seen those initials. For the past six years, whenever he had received money from the school for the purchase of anything from a winter coat to a return ticket, Sushila Malkin, Registrar of the Passage, had signed the bottom right-hand corner.
+
+He went back.
+
+“Sorry, ma’am.”
+
+“What for?”
+
+“I called you aunty.”
+
+“Were you planning to ask me for money?”
+
+“No.”
+
+“Then you may continue.”
+
+She pointed with the safety pin at the glass office. Behind the partition Devraj was speaking into the telephone. His head was bent to get the earpiece down over his good ear.
+
+“When he comes out, will you remind him I’m here about the receipts?”
+
+“Yes, ma’am.”
+
+“Thank you, Ayaan.”
+
+He was almost certain they’d never been introduced.
+
+On the other hand, somebody in her office had once had to decide whether he really could have grown out of three winter coats in fourteen months.
+
+He took the bowl to the hatch.
+
+The kitchen staff were laying out the plates for the school’s own lunch. At the far end of the counter Mrs Roy’s son was showing Kabir how to lift a full pot off the stove using the corners of a folded sack. Kabir tried it, set it down, and tried it again.
+
+Ayaan saw Sonam at the sink, getting a smear of egg off her cuff. Her wrist had been covered with a square of gauze held in place by two strips of tape.
+
+He went over.
+
+“Can I do that?”
+
+She gave him the cake of brown soap and stretched the cuff out flat on the draining board. He rubbed at the stain.
+
+“You know I’m sorry about your wrist.”
+
+“I know.”
+
+“I thought once I’d got the tag I’d let go.”
+
+“You did let go.”
+
+“Did I?”
+
+“Yes. Then you got me again.”
+
+He’d forgotten that.
+
+The soap slipped out of his hand and shot in under the sink.
+
+“Leave it,” Sonam said. “It’ll be there when they take the building down.”
+
+She washed the cuff out under the tap.
+
+“I’m going home for a couple of days tomorrow,” she said. “After they close the list. My brother’s getting married.”
+
+“Good.”
+
+“You can say congratulations.”
+
+“Congratulations.”
+
+“Thank you.”
+
+She wrung out the cloth. “I’d bought the return ticket for today. The cheap one. So if you’re feeling bad and you’d like to do something useful, I want you to mind the shop this evening. I’ve got to go down and argue with a man about a refund.”
+
+“I can do that.”
+
+“Six to eight. If you get a white line down the middle, lift the glass and clean the strip on the left. Don’t let anybody tell you it needs a new drum. Especially my cousin.”
+
+“Right.”
+
+“And you owe me a piece of soap.”
+
+When he turned round Kabir was waiting, counting coins into his palm. He went over to Sonam and offered her the money.
+
+She took it, counted it, gave him back a two-rupee coin and held out her hand again.
+
+“This is from the games room.”
+
+“It goes in the tea machine.”
+
+“I know where it goes.”
+
+Kabir went through all his pockets. Ayaan lent him two rupees.
+
+It was pleasant to be a person to whom Kabir owed money.
+
+✦
+
+At a quarter to ten the rain came down so hard that for a minute or two you could see, all along the edge of the dining hall roof, exactly where the swallows had gone wrong with their nests.
+
+The road to the station was a river of brown water. The conductor took one look at it, another at her double bass, and asked if there was any way of getting to the train under cover.
+
+There was, if somebody could get the key to the practice shed.
+
+“I’ll get it,” Ayaan said.
+
+“Ask for the back gate also,” Kabir called after him.
+
+The keys lived on a nail in the room where the instructors made tea. There were two nails, in fact, one for the keys and one for a board saying who had taken the keys. Both were empty.
+
+He found Devraj next door on the covered veranda above the junior playground, sitting on the low parapet with the keys in one hand and his phone in the other. Through the sheet of rain coming off the roof, Ayaan could just make out the railway workshops stepping down into cloud.
+
+“Are you going down with them?” he asked.
+
+“Yes, sir. Mrs Roy wants the empties back. I’ll get the receipts while I’m there.”
+
+“Good man. Give them straight to the registrar.”
+
+“She wanted me to tell you she’s here.”
+
+“I know. I’ve been hiding.”
+
+Ayaan sat down beside him.
+
+At the far end of the veranda two first-years were trying to dry a badminton shuttle over a cigarette lighter.
+
+He gave them a moment to do the right thing. One of them saw him and put the lighter away.
+
+“Finished?” Devraj asked.
+
+“Yes, sir.”
+
+“Only you were about to ask me something fairly important behind the rice this morning.”
+
+“How do you know?”
+
+“You called him Papa.”
+
+Ayaan looked down at his boots. A minute ago he’d been quite sure how to go about this.
+
+He got his phone out instead.
+
+Devraj took it in both hands. He had to lean back a long way to get the first picture into focus. In the end Ayaan took the glasses out of his waistcoat pocket for him.
+
+“Where?” Devraj asked.
+
+“Old infirmary. The bench under the window.”
+
+“I know the one. I’ve spent a night on that thing.”
+
+“Do you know where it came from?”
+
+“No.”
+
+He went through the photographs, stopping at the duck. Ayaan watched his thumb and forefinger come together to make the picture smaller.
+
+“How many?” he asked.
+
+“Twenty-three.”
+
+The two boys had got the lighter out again. There was a brief and quite beautiful flame.
+
+“I was wondering if Papa could have been up here with them,” Ayaan said. “Before they went down. There’s nothing on the page about where he picked them up.”
+
+“I can tell you that much. He took charge of them at a junction outside Nerava.”
+
+“Have you read it?”
+
+Devraj took his glasses off and rubbed the bridge of his nose.
+
+“The report. Have you read the whole thing?”
+
+“Yes.”
+
+Something in the ease with which he said it made Ayaan want, very badly, to push him off the parapet.
+
+He’d asked that question of six people in twelve years. Five had said they weren’t at liberty to discuss it. The sixth, a retired goods inspector who lived above the cinema, had allowed him to come round every Saturday for three months and read his newspaper to him before admitting he didn’t know what report Ayaan meant.
+
+If any of the six had told him his father had betrayed those children, he’d have gone straight to Devraj to be told they were wrong.
+
+He’d never worked out where to go after Devraj.
+
+“Do the names come in it?”
+
+“Yes.”
+
+“All of them?”
+
+“Yes.”
+
+“Can you give me one?”
+
+Devraj looked at him. He folded the glasses, first one side and then the other.
+
+“Just one,” Ayaan said. “A first name. I wouldn’t be able to do anything with it.”
+
+“Then why do you want it?”
+
+He’d thought of this so often he ought to have had an answer ready.
+
+“When I think about it,” he said, “it’s always the same child.”
+
+Devraj waited.
+
+“Me. At that age. In my school shorts. Twenty-three of me standing there waiting for him to say where we’re going. I thought if I had a name I could get somebody else in.”
+
+One of the first-years was blowing on his fingers.
+
+“I’ll tell you something about one of them,” Devraj said.
+
+“Go on.”
+
+“There was a boy who could get the skin off an orange in one piece. He’d start at the little green button at the top and go round and round till he got to the bottom. Then he’d put the skin back together and offer you the orange.”
+
+Ayaan saw it at once. The weight of the thing you’d put your hand out for. The surprise of getting almost nothing.
+
+“How old?”
+
+“About nine.”
+
+“Who told you that?”
+
+“I think you’d better get these people to their train,” Devraj said.
+
+“Is it in the report?”
+
+“No, son. It isn’t.”
+
+He gave him back the phone and got slowly to his feet.
+
+“If you want to know who else has read it, there’s a daybook on the counter in Records. Anybody can look at that. They write your name in it when they give you a file.”
+
+“You mean I can just pick it up?”
+
+“You can lean over and read it. They’ve got it on a very short chain.”
+
+He tossed him the keys.
+
+The two boys parted to let the headmaster through. Ayaan watched him confiscate what was left of the shuttle.
+
+✦
+
+The practice shed had a railway platform in it and, a little over a metre away, another railway platform pretending to be a train.
+
+The train was made of timber. It had a brass luggage rack, a window that could be made to stick at six different heights and a lavatory door which opened on a view of the entire eastern range of the mountains. A visitor from the Ministry of Education had once spent an uncomfortable twenty minutes in there waiting for the cloud to come back.
+
+Between the two platforms, a yard below the boards, lay a row of thick blue gym mats. There were two iron steps down to them at the station end. If you spent too much time on your hands and knees in there, somebody was sure to open the lavatory door on you.
+
+![The practice shed: a platform with a luggage trolley, a row of mats in the gap, and a train made of timber](assets/novel/practice-shed.jpg)
+
+Ordinarily you came in at the school end, got your passenger and his luggage across the gap by whatever means your instructor had left you, and went out through the gate at the station end of the train. On a wet day there was a much simpler arrangement. You walked the length of the platform, turned right across a stout footbridge and went out through the same gate.
+
+Ayaan unlocked both ends. He put the school key in his left pocket and the gate key in his right, and stayed to hold the gate.
+
+From there he could see almost all the way down the covered steps to Platform Two. A short goods engine was letting off steam by the parcels cage. The smell of hot oil came up the stairs.
+
+He’d been getting into trouble for coming down here on his own since long before he was tall enough to reach the catch on the gate.
+
+For the first few nights after his father failed to come home, people had been only too willing to take him to meet the nine twelve. He’d sat on shoulders. A man from the signal cabin had let him wave the green lamp. Once he’d been allowed up into the engine to speak to the driver, who’d taken down his father’s description on the back of a cigarette packet and promised to keep an eye out.
+
+Then the first letter came from the inquiry and everybody stopped going.
+
+Everybody except Devraj.
+
+Ayaan could still see him sitting on the low wall by the parcels cage with one leg stuck out in front of him and the day’s paper folded down the middle to give him a nice hard surface to do the crossword on.
+
+He used to give Ayaan the stick to mind while he worked.
+
+“Is this the way for the train?”
+
+The small boy with the sideways tooth was at his elbow.
+
+“Yes. Where’s everybody?”
+
+“Coming. Will you open this?”
+
+He had helped himself to another apple.
+
+“Open it how?”
+
+The boy pointed to his tooth.
+
+“Ah.”
+
+Ayaan got his thumbs into the hollow at the top and twisted. There was a small, expensive feeling in his left wrist. He changed hands and tried again.
+
+“My mother can do it.”
+
+“Go and bring her.”
+
+The orchestra came through in twos and threes with their cases on their heads to keep off the drips. The double bass had acquired a raincoat. A pair of very short legs in pink tights kept appearing and disappearing under the hem.
+
+Mira took over at the top of the stairs with the conductor’s list. Ayaan tore off a corner of the paper bag he’d been given for the receipts and tucked it into the gate catch to stop the latch falling.
+
+“Don’t lose that,” somebody said.
+
+It was the little boy, pointing to the apple.
+
+“I won’t. What do you play?”
+
+“Triangle.”
+
+“Very good.”
+
+“And sometimes the train.”
+
+“How do you play the train?”
+
+He put two fingers in his mouth and produced, at very close range, a perfect copy of the little goods engine asking permission to back up.
+
+From down below came a short, sharp answer.
+
+The child lit up.
+
+“Oh,” he said. “He’s there.”
+
+He went down the steps two at a time.
+
+Across the gap, on the platform, Kabir was trundling a flat luggage trolley out of the store at the school end. One wheel went round with a double knock. They’d been using that trolley for so long Ayaan knew which wheel it was. In winter the instructors bolted two lengths of old rail underneath it to give it the weight of a loaded cart. Ayaan could see from the way Kabir had to lean into it that nobody had got round to taking them off.
+
+Behind it came Mrs Roy’s son with the empties, twenty steel carriers tied together by their handles in two lots of ten. The kitchen kept two sets. On Thursdays the railway sent the empties down to the steam wash at the siding.
+
+“Where’s the bass?” Kabir called.
+
+“Gone down.”
+
+“How?”
+
+“Walked.”
+
+“Oh, thank God.”
+
+They put the carriers on the trolley and strapped them down, two abreast along the length of the cart. Mrs Roy’s son took a running jump across the gap onto the wooden train, landed neatly on both feet and looked round to see who’d been watching.
+
+Devraj, coming in at the school end with a stack of bowls, raised a finger.
+
+Mrs Roy’s son, who must have been all of seventeen, walked the length of the train to the footbridge, went across and came straight back again, walking very correctly. He stopped by the gate to help Ayaan. Devraj came over behind him and went back up the train side to the luggage rack.
+
+“Who’s got the apple?” a woman called from the stairs.
+
+Ayaan held it up.
+
+“Come and get it, Nandu,” she said. “And this time stay where I can see you.”
+
+He heard the boy coming up before he saw him. The train was having considerable difficulty with the gradient.
+
+Ayaan set the apple on the flat top of the gatepost and turned to see what was keeping Kabir.
+
+All three of them were on the wooden train now, Ayaan and Mrs Roy’s son at the gate, Devraj at the school end. Across the gap Kabir had the platform to himself.
+
+Devraj had put the bowls on the window ledge beside the luggage rack. He stood his stick against the rail with the crook through the bars and began to roll up his sleeves.
+
+Ayaan could remember afterwards exactly how that looked. The hand making a tidy turn in the cloth. The white of the inside coming out.
+
+Behind Ayaan there was a hollow bounce, like a cricket ball on the floor of a room upstairs.
+
+The trolley gave its double knock.
+
+Then the platform went down.
+
+It went at the end nearest Ayaan. A strip of daylight appeared between the footbridge and the boards it had been resting on, and the end of the bridge dropped into it with a bang that shook the gate in his hand.
+
+Kabir sat down very suddenly.
+
+The trolley came on without him.
+
+For the first few yards it ran straight down the new slope towards the low rail at the end. Then the bad wheel turned across the line of travel and the whole load swung sideways towards the gap.
+
+Ayaan went down on his right knee and reached for the handrail of the footbridge to haul himself across.
+
+The rail came towards him. The far end of the bridge was hanging by one bolt.
+
+“SEN!”
+
+Kabir had caught the upright handle on the way past. His heels were sliding down the wet boards. He hooked a foot round an iron post and stopped so hard the muscles came up in great knots on either side of his neck.
+
+The two front wheels went over into the gap.
+
+For a second it stayed like that, the trolley tilted forward, the first two tiffins hanging in the air, Kabir on his back with his arms stretched out in front of him and the weight of the thing pulling him by the fingers.
+
+Then somebody underneath it sneezed.
+
+Ayaan looked down.
+
+The boy in the blue jersey was on the mats, directly below the trolley.
+
+He had the apple.
+
+Ayaan could see a wet circle on the flat top of the gatepost where he’d put it.
+
+“Come here,” he said.
+
+The boy looked up.
+
+“Come on, Nandu. Give it to me.”
+
+He held out his hand.
+
+The child held up the apple.
+
+It was a good two feet short.
+
+A sound came out of Kabir that Ayaan had heard once before, in the last few seconds of a wrestling final when the other man had had his forearm across Kabir’s windpipe.
+
+“Leave it,” Ayaan said. “Come here.”
+
+One of the wire clips gave way. A steel lid came spinning off the trolley. The boy put his hands over his head and squatted down.
+
+Ayaan let go of the rail.
+
+He got one foot onto the top iron step before a hand caught the back of his belt and hauled him sideways. The loose end of the footbridge dropped the last few inches and flattened the step against the timber.
+
+It was Mrs Roy’s son. He had one arm round the gatepost and the other right round Ayaan now.
+
+“Wait,” he said into Ayaan’s ear. “Wait, sir’s coming.”
+
+Devraj was running.
+
+There were perhaps nine yards between the luggage rack and the point where the trolley had gone over. Ayaan saw him cover the last four. His elbows were close in to his sides, his head beautifully still. On the last stride he put his left foot on the very edge of the train and went out over the gap.
+
+For a dreadful instant Ayaan thought he meant to try and land on the sinking platform.
+
+Then he saw where the old man’s hands were going.
+
+He got both palms against the iron bar across the nose of the trolley.
+
+His feet hit the mats on either side of the boy. His bad knee buckled. The trolley dipped with him and a wheel caught the shoulder of his waistcoat.
+
+“Pull,” Devraj said.
+
+Kabir got his other foot against the post and straightened both legs.
+
+The trolley came back an inch. Devraj got a shoulder under the lip of it.
+
+“Now, son.”
+
+Ayaan let himself over the edge of the train. He landed on his left foot. For the first time in his life he saw what people meant about stars.
+
+He’d been going to pick the boy up. There was no room. He got flat on the mat instead, reached under Devraj’s knee and took a handful of blue jersey at the waist.
+
+“Lie down.”
+
+Nandu lay down.
+
+Ayaan pulled. The jersey came halfway up the boy’s back and a small bare stomach went squeaking along the plastic of the mat. He got an arm round him and rolled them both into the space underneath the train.
+
+“Clear!”
+
+Devraj turned out from under the load. Kabir let go.
+
+Twenty tiffin carriers hit the mats.
+
+The noise went on and on, a great congregation of steel lids each with a little more to say.
+
+For some time afterwards, in the dusty space underneath the wooden train, he could feel the little boy’s jaw moving against his collarbone.
+
+He put an ear to the boy’s mouth.
+
+“What?”
+
+“Will he get into trouble?”
+
+“Who?”
+
+“The driver,” Nandu said. “For answering me.”
+
+✦
+
+The train left at ten thirty-one.
+
+Nandu was on it, with a graze on his stomach, half an apple in each hand and a standing invitation from the driver of the goods engine to come down to the yard on his next birthday and do the job for money.
+
+His mother had opened the apple without interrupting what she was saying to the headmaster.
+
+Mrs Roy’s son got them out through the gate. Somewhere in the business of passing Nandu up from the mats he’d acquired a name, Ravi, and a long tear down the front of his new apron. Jaya had the gates locked and the keys in her pocket. A man from the workshops, lying on his back with a torch, was explaining to her how a perfectly good length of timber could come down if the stone you’d fastened it to came away from the wall.
+
+“Have you looked at the west bridge?” Ayaan heard her ask.
+
+“I’ve been on the west bridge since six this morning.”
+
+“And?”
+
+“And I’d like to go home and change my pants before I get on anything else you people have built.”
+
+She let him go.
+
+Beyond the locked gate, at the station end of the shed, a short flight of steps went down to a landing with a tea machine and a view of the tracks. Devraj sat on the top step with his trouser leg rolled up and a bag of frozen peas on his knee.
+
+Kabir was feeding coins into the machine.
+
+“Don’t have the coffee,” he said.
+
+“How’s your hand?” Ayaan asked.
+
+He opened it. A bright, straight line of broken blisters ran across the fingers.
+
+“Other one’s worse.”
+
+“Let me.”
+
+Ayaan put the money in. The machine made the noise he’d been doing at parties for the past two years and delivered about an inch of tea into the cup.
+
+“You’re missing a bit,” Kabir said.
+
+“I do the gurgle.”
+
+“After the gurgle.”
+
+They stood listening. From somewhere deep inside the machine came a small, despairing click.
+
+“Ah,” Ayaan said.
+
+Mira came up the steps carrying a brown envelope under her jacket. She handed it to him.
+
+“Your engine driver was looking for you. I’ve counted them twice. There’s only nineteen.”
+
+“The receipts?”
+
+“Mm. I asked if somebody had dropped one. He said to ask the headmaster.”
+
+She had a broad black smear down one side of her face. Ayaan put a finger to his own cheek to show her where.
+
+“I know,” she said. “It’s off the double bass. How did he get across?”
+
+“Who?”
+
+She gave him a look.
+
+“Ran,” Kabir said.
+
+“From where?”
+
+“See where his stick is?”
+
+She put her face to the bars of the gate.
+
+“All that way?”
+
+“I could do it again for you,” Devraj said from the step. “If you can wait till about March.”
+
+He was trying to do up the button at the knee of his trousers. The button kept slipping out of his fingers. On the third try he gave up and put both hands flat on the step beside him.
+
+They were shaking.
+
+Mira went down and did the button for him.
+
+“Go and get those hands seen to, Sen,” he said. “Take Das with you. I’ve had a complaint from the music people about the state of one of their instruments.”
+
+Mira looked outraged.
+
+“I’m pulling your leg, child. Go on.”
+
+She went. Kabir stayed long enough to take the cup of tea out of Ayaan’s hand.
+
+At the turn in the stairs they made way for Sushila Malkin, coming up with her sari lifted clear of the wet edges of the steps. She was breathing easily. Ayaan had seen her do sixty lengths of the big pool and get out to answer a phone.
+
+“Well, Dev,” she said. “I’ve just had a very interesting conversation with a lady from Upper Kedar.”
+
+“I expect you have.”
+
+“She says you saved her little boy’s life.”
+
+“He was very good. Did just what he was told.”
+
+She looked at his hands. For a moment Ayaan thought she was going to take one of them in her own.
+
+“Where’s the missing receipt?” she asked.
+
+He turned his head towards her.
+
+“The one from Lower Cut. Bansi’s been on to me twice.”
+
+“I told the forewoman to keep it.”
+
+“Why?”
+
+“One of her men’s out beyond the cutting with a red flag. His lunch is sitting on a wall under a hat.”
+
+“Has she sent somebody to relieve him?”
+
+“Yes.”
+
+“Then get her to sign for him. I’ve got a man waiting to close the account.”
+
+“He can wait till the fellow’s had his lunch.”
+
+“He’s got a train to catch, Dev.”
+
+“So have a lot of people.”
+
+She reached down to take the bag of peas off his knee. The plastic had split at the corner. A few peas escaped and ran down the steps ahead of her.
+
+“You used to let me sign for a whole trainload,” she said.
+
+He looked up at her.
+
+Somewhere inside the tea machine the little click came again.
+
+“Yes,” Devraj said. “I did.”
+
+She tied a knot in the corner of the bag.
+
+“I’ll tell him to go,” she said. “He can leave the book with me.”
+
+She took the nineteen receipts from Ayaan. Halfway down the stairs she turned.
+
+“Get him something hot to drink, will you?”
+
+“I’ve been trying, ma’am.”
+
+✦
+
+The man at Lower Cut rang at five to eleven. He’d eaten his lunch. He’d signed for it and given the slip to the guard of the up local. Would the lady at Bansi please tell his wife he’d got the message about the pump?
+
+Devraj put the phone away.
+
+They’d moved from the steps to the landing beside the shed. There were wooden benches here for people waiting for the view to clear. So far this month they’d had one good look at a pine tree.
+
+Ayaan took his jacket off and folded it for the old man to sit on.
+
+“I’ll get Jaya ma’am to open up,” he said. “I can go round the other way for your stick.”
+
+“In a minute.”
+
+Devraj eased himself down. He took a little time getting the bad leg where he wanted it.
+
+“What happened to your chin?”
+
+“Which time?”
+
+He laughed. He was still a little short of breath.
+
+Below them a porter came out of the parcels cage with a sack of mail on his head. Behind the cage, on a strip of whitewashed wall a few inches above the ground, a row of dirty marks showed where a succession of small boys had sat swinging their heels.
+
+“Sir, that boy with the orange.”
+
+“Yes?”
+
+“Did you know him?”
+
+Devraj rubbed a hand over his beard. He looked very tired.
+
+“I’d like to have a look at that bench of yours,” he said.
+
+“All right.”
+
+“Will you show me?”
+
+“Yes.”
+
+Ayaan sat down beside him.
+
+It was odd to be able to see the back of the parcels cage from up here. From the platform you had to go all the way round by the little door where they weighed the dogs.
+
+There used to be a gap behind the drainpipe. He wondered if it was still there.
+
+On the first night Devraj took him down alone to meet the nine twelve, Ayaan had waited until the headmaster was busy with the crossword. Then he’d slipped round behind the cage with the walking stick and pushed it down into the gap.
+
+The train came in. His father didn’t get off.
+
+He’d gone down to the end of the platform to watch the red lights out of sight and then, because there was always a chance somebody had got off at the wrong end and gone to look for him, he’d come slowly back along the other side of the carriages on the next line.
+
+It took a long time to do a proper job of looking.
+
+When he came back, Devraj was still there.
+
+“Where on earth have you been?” he’d said. “I’ve got the whole of the bottom left to do and you’ve gone off with my stick.”
+
+Ayaan had retrieved it for him.
+
+The next night he’d hidden it in the same place.
+
+Once, during a week of particularly hard frost, the pipe had leaked and the ferrule had frozen to the ground. They’d had to get Dinesh out of bed to come with a kettle.
+
+“Do you remember,” Ayaan said, “how I used to hide your stick?”
+
+“Do I remember? There’s a perfectly good reason why the bottom six inches are a different colour.”
+
+“You knew, then.”
+
+“Of course I knew. You used to come back with whitewash all down one side.”
+
+Ayaan smiled.
+
+“You were very decent about it, sir. You never asked me why.”
+
+“I knew why.”
+
+“Go on, then.”
+
+“You thought if I had the stick I’d make you go back up to school before you’d finished looking.”
+
+The porter put the sack down and straightened his neck.
+
+“No,” Ayaan said.
+
+Devraj turned.
+
+“I thought you’d go.”
+
+For a while neither of them spoke.
+
+Then Devraj shifted along the bench a little, making room for Ayaan on the folded jacket. For the second time that morning Ayaan felt the old man’s temple come to rest against his own.
+
+They sat there until the next train came in.
+
+Through the bars of the locked gate, away at the far end of the platform, Devraj Vardhan’s walking stick stood by itself.` },
   ],
 
   /* The six roads on the novel page's map. Write about each region's people and culture in about: '...' */
