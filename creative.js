@@ -256,8 +256,8 @@
     const draw = async d => {
       const mine = ++job, nums = shown(), pages = await Promise.all(nums.map(p => doc.getPage(p))); if (gone || mine !== job) return;
       const base = pages[0].getViewport({ scale: 1 }), slots = pair() ? 2 : 1, isFull = document.fullscreenElement === box;
-      const high = isFull ? innerHeight - bar.offsetHeight - 24 : slots === 2 ? Math.max(480, innerHeight - 150) : 1e4;
-      const w = Math.floor(Math.min((box.clientWidth - (isFull ? 24 : 0)) / slots, high * base.width / base.height)), sharp = Math.min(3, Math.max(2, devicePixelRatio || 1));
+      const high = isFull ? box.clientHeight : slots === 2 ? Math.max(480, innerHeight - 150) : 1e4;
+      const w = Math.floor(Math.min(box.clientWidth / slots, high * base.width / base.height)), sharp = Math.min(3, Math.max(2, devicePixelRatio || 1));
       const sheets = await Promise.all(pages.map(async (p, i) => {
         const v = p.getViewport({ scale: w * sharp / base.width }), c = el('canvas'); c.width = v.width; c.height = v.height; c.style.width = w + 'px';
         c.setAttribute('role', 'img'); c.setAttribute('aria-label', `Page ${nums[i]} of the PDF`);
@@ -274,11 +274,12 @@
     home.addEventListener('first-page', () => { if (doc) { at = 1; draw(-1); } });
     const keys = e => { if (e.target.closest && e.target.closest('input,textarea') || e.altKey || e.ctrlKey || e.metaKey) return; if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); turn(e.key === 'ArrowRight' ? 1 : -1); } };
     let wide = 0, timer = 0; const fit = () => { clearTimeout(timer); timer = setTimeout(() => { if (!doc || box.clientWidth === wide && !document.fullscreenElement) return; wide = box.clientWidth; at = first(at); draw(); }, 150); };
-    const screen = () => { full.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen'; wide = 0; fit(); };
+    const screen = () => { full.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen'; full.blur(); bar.classList.remove('show'); wide = 0; fit(); };
+    box.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') bar.classList.toggle('show', e.clientY > innerHeight - 90); }); // full screen: the buttons stay hidden until the mouse reaches the bottom, or a tap
     let sx = 0, sy = 0; const zoomed = () => window.visualViewport && visualViewport.scale > 1.05;
     stage.addEventListener('touchstart', e => { sx = e.touches.length === 1 ? e.touches[0].clientX : NaN; sy = e.touches[0].clientY; }, { passive: true });
     stage.addEventListener('touchend', e => { const x = e.changedTouches[0].clientX - sx, y = e.changedTouches[0].clientY - sy; if (!zoomed() && Math.abs(x) > 45 && Math.abs(x) > Math.abs(y) * 1.6) turn(x < 0 ? 1 : -1); }, { passive: true });
-    stage.addEventListener('click', e => { if (doc && matchMedia('(hover:hover)').matches) { const r = stage.getBoundingClientRect(); turn(e.clientX > r.left + r.width / 2 ? 1 : -1); } });
+    stage.addEventListener('click', e => { if (doc && matchMedia('(hover:hover)').matches) { const r = stage.getBoundingClientRect(); turn(e.clientX > r.left + r.width / 2 ? 1 : -1); } else if (document.fullscreenElement) bar.classList.toggle('show'); });
     addEventListener('keydown', keys); addEventListener('resize', fit); document.addEventListener('fullscreenchange', screen);
     closeBook = () => { gone = true; closeBook = () => {}; removeEventListener('keydown', keys); removeEventListener('resize', fit); document.removeEventListener('fullscreenchange', screen); if (doc) doc.loadingTask.destroy(); };
     (async () => {
