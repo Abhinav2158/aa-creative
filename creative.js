@@ -220,24 +220,26 @@
   let stopRead = () => {};
   const notice = (body, text, again) => { const p = el('p', 'resumed', text + ' '), b = el('button', '', 'Start from the beginning'); b.type = 'button'; b.addEventListener('click', () => { p.remove(); again(); }); p.append(b); body.before(p); };
   const trackText = (body, n) => { // remembers the paragraph at the top of the screen
-    const parts = [...body.querySelectorAll('p,figure')], top = () => $('.bar').offsetHeight, s = places[n]; let raf = 0, busy = true;
+    const parts = [...body.querySelectorAll('p,figure')], top = () => $('.bar').offsetHeight, s = places[n]; let raf = 0, busy = true, far = 0, rest = 0;
     const note = () => {
-      raf = 0; const r = body.getBoundingClientRect(), v = Math.round(100 * Math.max(0, Math.min(1, (top() - r.top) / Math.max(1, r.height - innerHeight + top())))); setPct(v); if (busy) return;
-      let i = parts.findIndex(p => p.getBoundingClientRect().bottom > top() + 8); save(n, { pct: v, at: i < 0 ? 0 : i, pdf: false });
+      raf = 0; const r = body.getBoundingClientRect(), v = Math.round(100 * Math.max(0, Math.min(1, (top() - r.top) / Math.max(1, r.height - innerHeight + top())))); setPct(v); clearTimeout(rest); if (busy || v < 2) return;
+      const mark = () => { const i = parts.findIndex(p => p.getBoundingClientRect().bottom > top() + 8); far = v; save(n, { pct: v, at: i < 0 ? 0 : i, pdf: false }); };
+      if (v >= far) mark(); else if (far < 99) rest = setTimeout(mark, 6000); // scrolling back up only counts if they stay there to read
     };
     const scroll = () => { if (!raf) raf = requestAnimationFrame(note); };
     const jump = () => { const p = parts[s.at]; if (p) scrollTo({ top: scrollY + p.getBoundingClientRect().top - top() - 24, behavior: 'instant' }); };
     addEventListener('scroll', scroll, { passive: true }); addEventListener('resize', scroll);
-    stopRead = () => { stopRead = () => {}; cancelAnimationFrame(raf); removeEventListener('scroll', scroll); removeEventListener('resize', scroll); };
-    const go = started(n) && !s.pdf && s.at > 0, ready = () => { busy = false; note(); };
+    stopRead = () => { stopRead = () => {}; cancelAnimationFrame(raf); clearTimeout(rest); removeEventListener('scroll', scroll); removeEventListener('resize', scroll); };
+    const go = started(n) && !s.pdf && s.at > 0, ready = () => { busy = false; if (go) far = s.pct; note(); };
     if (!go) return requestAnimationFrame(ready);
-    notice(body, `Continued from ${s.pct}%.`, () => scrollTo({ top: 0, behavior: 'instant' }));
+    notice(body, `Continued from ${s.pct}%.`, () => { far = 0; save(n, { pct: 0, at: 0 }); scrollTo({ top: 0, behavior: 'instant' }); });
     const pics = [...body.querySelectorAll('img')]; pics.forEach(i => { i.loading = 'eager'; }); jump(); // pictures above change the height, so settle once they are in
     Promise.race([Promise.all(pics.map(i => i.decode().catch(() => {}))), new Promise(r => setTimeout(r, 2500))]).then(() => { if (!reader.hidden && body.contains(parts[0])) { jump(); ready(); } });
   };
   const showPlaces = () => { // "Read Chapter 1" becomes "Continue Chapter 1"
     const n = started(places.last) && list('novel')[places.last - 1] ? places.last : 0;
-    $$('#site a.go').forEach(a => { a.textContent = n ? `Continue Chapter ${n}` : 'Read Chapter 1'; a.href = `#chapter-${n || 1}${n && places[n].pdf ? '-pdf' : ''}`; });
+    const done = places.last && places[places.last].pct > 98 && list('novel')[places.last] ? places.last + 1 : 1; // finished one? offer the next
+    $$('#site a.go').forEach(a => { a.textContent = n ? `Continue Chapter ${n}` : `Read Chapter ${done}`; a.href = `#chapter-${n || done}${n && places[n].pdf ? '-pdf' : ''}`; });
     $$('.toc > a').forEach((a, i) => { const s = places[i + 1], old = a.querySelector('small'); if (old) old.remove(); if (s && s.pct > 1) a.append(el('small', '', s.pct > 98 ? 'Finished' : `${s.pct}% read`)); });
   };
   let closeBook = () => {};
@@ -309,7 +311,7 @@
     if (asPdf) {
       const s = places[n], from = started(n) && s.page > 1 ? s.page : 1;
       const spot = el('div'); body.append(spot); if (from > 1) notice(body, `Continued from page ${from}.`, () => spot.dispatchEvent(new Event('first-page')));
-      openBook(spot, ch, from, (p, last, all) => { const v = Math.round(100 * last / all); setPct(v); save(n, { pct: v, page: p, pdf: true }); }); body.append(pdfLink(ch));
+      openBook(spot, ch, from, (p, last, all) => { const v = Math.round(100 * last / all); setPct(v); if (p > 1) save(n, { pct: v, page: p, pdf: true }); }); // looking at the cover does not move the saved place body.append(pdfLink(ch));
     }
     else if (page === 'novel') {
       String(ch.text || '').trim().split(/\n\s*\n/).forEach(raw => {

@@ -355,3 +355,4 @@ html.paper-dark{--paper:#0d1b21;--ink:#d3dedd;--soft:#9fb2b4;--mist:#1a2e37}
 .book-view:fullscreen{background:#050e12;overflow:hidden}.book-view:fullscreen .book-bar{position:absolute;left:0;right:0;bottom:0;background:rgba(5,14,18,.92);transform:translateY(100%);visibility:hidden;transition:transform .25s,visibility .25s}
 .book-view:fullscreen .book-bar.show,.book-view:fullscreen .book-bar:has(:focus-visible){transform:none;visibility:visible}
 .spread.two canvas+canvas{border:0;box-shadow:-1px 0 #b9c5c5}
+.toc .ways{margin-bottom:26px}
