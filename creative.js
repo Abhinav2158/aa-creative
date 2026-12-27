@@ -201,8 +201,47 @@
   const site = $('#site'), reader = $('#reader');
   /* PDF pages: two at a time like an open book, one at a time on phones */
   const PDFJS = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/legacy/build/'; // Mozilla's PDF engine
+  /* Reading: page colour, progress, and carrying on where you stopped (kept in this browser only) */
+  const root = document.documentElement, keep = (k, v) => { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } };
+  const places = keep('aa-read') || {}, barLine = el('div', 'progress'), tools = el('div', 'read-tools'), pct = el('span', 'pct');
+  const started = n => { const s = places[n]; return !!s && s.pct > 1 && s.pct < 99; };
+  const setPct = v => { barLine.style.transform = `scaleX(${v / 100})`; barLine.setAttribute('aria-valuenow', v); pct.textContent = v + '%'; };
+  const save = (n, more) => { places[n] = { ...places[n], ...more }; places.last = n; keep('aa-read', places); };
+  const setPaper = k => { root.classList.remove('paper-light', 'paper-sepia', 'paper-dark'); if (k) root.classList.add('paper-' + k); tools.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.paper === k)); };
+  const inky = (src, limit) => { // true for photos and shaded art, which should not be inverted on a dark page
+    try { const c = el('canvas'), x = c.getContext('2d'); c.width = 80; c.height = 80; x.imageSmoothingQuality = 'high'; x.fillStyle = '#fff'; x.fillRect(0, 0, 80, 80); x.drawImage(src, 0, 0, 80, 80); const d = x.getImageData(0, 0, 80, 80).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] * .3 + d[i + 1] * .59 + d[i + 2] * .11 < 150) n++; return n > limit; } catch (e) { return true; }
+  };
+  if (page === 'novel') {
+    barLine.setAttribute('role', 'progressbar'); barLine.setAttribute('aria-label', 'Chapter progress'); barLine.setAttribute('aria-valuemin', 0); barLine.setAttribute('aria-valuemax', 100);
+    const g = el('div', 'papers'); g.setAttribute('role', 'group'); g.setAttribute('aria-label', 'Page colour');
+    ['light', 'sepia', 'dark'].forEach(k => { const b = el('button', '', 'A'), t = k[0].toUpperCase() + k.slice(1) + ' page'; b.type = 'button'; b.dataset.paper = k; b.title = t; b.setAttribute('aria-label', t); b.addEventListener('click', () => { keep('aa-paper', k); setPaper(k); }); g.append(b); });
+    tools.append(g, pct); $('.brand').after(tools); $('.bar').append(barLine);
+  }
+  let stopRead = () => {};
+  const notice = (body, text, again) => { const p = el('p', 'resumed', text + ' '), b = el('button', '', 'Start from the beginning'); b.type = 'button'; b.addEventListener('click', () => { p.remove(); again(); }); p.append(b); body.before(p); };
+  const trackText = (body, n) => { // remembers the paragraph at the top of the screen
+    const parts = [...body.querySelectorAll('p,figure')], top = () => $('.bar').offsetHeight, s = places[n]; let raf = 0, busy = true;
+    const note = () => {
+      raf = 0; const r = body.getBoundingClientRect(), v = Math.round(100 * Math.max(0, Math.min(1, (top() - r.top) / Math.max(1, r.height - innerHeight + top())))); setPct(v); if (busy) return;
+      let i = parts.findIndex(p => p.getBoundingClientRect().bottom > top() + 8); save(n, { pct: v, at: i < 0 ? 0 : i, pdf: false });
+    };
+    const scroll = () => { if (!raf) raf = requestAnimationFrame(note); };
+    const jump = () => { const p = parts[s.at]; if (p) scrollTo({ top: scrollY + p.getBoundingClientRect().top - top() - 24, behavior: 'instant' }); };
+    addEventListener('scroll', scroll, { passive: true }); addEventListener('resize', scroll);
+    stopRead = () => { stopRead = () => {}; cancelAnimationFrame(raf); removeEventListener('scroll', scroll); removeEventListener('resize', scroll); };
+    const go = started(n) && !s.pdf && s.at > 0, ready = () => { busy = false; note(); };
+    if (!go) return requestAnimationFrame(ready);
+    notice(body, `Continued from ${s.pct}%.`, () => scrollTo({ top: 0, behavior: 'instant' }));
+    const pics = [...body.querySelectorAll('img')]; pics.forEach(i => { i.loading = 'eager'; }); jump(); // pictures above change the height, so settle once they are in
+    Promise.race([Promise.all(pics.map(i => i.decode().catch(() => {}))), new Promise(r => setTimeout(r, 2500))]).then(() => { if (!reader.hidden && body.contains(parts[0])) { jump(); ready(); } });
+  };
+  const showPlaces = () => { // "Read Chapter 1" becomes "Continue Chapter 1"
+    const n = started(places.last) && list('novel')[places.last - 1] ? places.last : 0;
+    $$('#site a.go').forEach(a => { a.textContent = n ? `Continue Chapter ${n}` : 'Read Chapter 1'; a.href = `#chapter-${n || 1}${n && places[n].pdf ? '-pdf' : ''}`; });
+    $$('.toc > a').forEach((a, i) => { const s = places[i + 1], old = a.querySelector('small'); if (old) old.remove(); if (s && s.pct > 1) a.append(el('small', '', s.pct > 98 ? 'Finished' : `${s.pct}% read`)); });
+  };
   let closeBook = () => {};
-  const openBook = (home, ch) => {
+  const openBook = (home, ch, from, onPage) => {
     let gone = false, doc = null, at = 1, job = 0;
     const box = el('div', 'book-view'), stage = el('div', 'spread'), bar = el('div', 'book-bar'), count = el('span', 'where', 'Loading the book…');
     count.setAttribute('role', 'status'); stage.append(el('p', 'wait', 'Loading the book…'));
@@ -222,15 +261,17 @@
       const sheets = await Promise.all(pages.map(async (p, i) => {
         const v = p.getViewport({ scale: w * sharp / base.width }), c = el('canvas'); c.width = v.width; c.height = v.height; c.style.width = w + 'px';
         c.setAttribute('role', 'img'); c.setAttribute('aria-label', `Page ${nums[i]} of the PDF`);
-        await p.render({ canvasContext: c.getContext('2d'), viewport: v }).promise; return c;
+        await p.render({ canvasContext: c.getContext('2d'), viewport: v }).promise; if (inky(c, 300)) c.classList.add('art'); return c;
       }));
       if (gone || mine !== job) return;
       stage.classList.toggle('two', sheets.length === 2); stage.replaceChildren(...sheets);
       if (d && !still) stage.animate([{ opacity: .2, transform: `translateX(${d * 26}px)` }, { opacity: 1, transform: 'none' }], { duration: 240, easing: 'ease-out' });
       count.textContent = `${nums.length === 2 ? `Pages ${nums[0]}–${nums[1]}` : `Page ${nums[0]}`} of ${doc.numPages}`;
+      onPage(at, nums[nums.length - 1], doc.numPages);
       back.disabled = at === 1; next.disabled = nums[nums.length - 1] === doc.numPages;
       const after = nums[nums.length - 1] + 1; if (after <= doc.numPages) doc.getPage(after); // fetch ahead
     };
+    home.addEventListener('first-page', () => { if (doc) { at = 1; draw(-1); } });
     const keys = e => { if (e.target.closest && e.target.closest('input,textarea') || e.altKey || e.ctrlKey || e.metaKey) return; if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); turn(e.key === 'ArrowRight' ? 1 : -1); } };
     let wide = 0, timer = 0; const fit = () => { clearTimeout(timer); timer = setTimeout(() => { if (!doc || box.clientWidth === wide && !document.fullscreenElement) return; wide = box.clientWidth; at = first(at); draw(); }, 150); };
     const screen = () => { full.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen'; wide = 0; fit(); };
@@ -245,7 +286,7 @@
         const lib = await import(PDFJS + 'pdf.min.mjs');
         lib.GlobalWorkerOptions.workerSrc = PDFJS + 'pdf.worker.min.mjs';
         const d = await lib.getDocument({ url: new URL(ch.pdf, document.baseURI).href, isEvalSupported: false }).promise;
-        if (gone) return d.loadingTask.destroy(); doc = d; wide = box.clientWidth; await draw();
+        if (gone) return d.loadingTask.destroy(); doc = d; wide = box.clientWidth; at = first(Math.min(from, doc.numPages)); await draw();
       } catch (e) {
         if (gone) return; const p = el('p', 'wait', 'The pages could not be shown here. '), a = el('a', '', 'Open the PDF'); a.href = ch.pdf; a.target = '_blank'; a.rel = 'noopener'; p.append(a); stage.replaceChildren(p); bar.hidden = true;
       }
@@ -254,7 +295,7 @@
   const route = () => {
     if (!reader) return;
     const m = location.hash.match(/^#chapter-(\d+)(-pdf)?$/), n = m && +m[1], ch = m && list(page)[n - 1], open = !!ch && !ch.file, was = !reader.hidden;
-    site.hidden = open; reader.hidden = !open;
+    site.hidden = open; reader.hidden = !open; root.classList.toggle('reading', open); stopRead(); $$('.resumed').forEach(p => p.remove()); if (page === 'novel') { setPaper(open ? keep('aa-paper') || 'light' : ''); setPct(0); if (!open) showPlaces(); }
     if (!open) { closeBook(); if (was) $('.body').closest('section').scrollIntoView({ behavior: 'instant' }); return; }
     $('#r-kind').textContent = page === 'novel' ? `${ch.volume || 'The Seventh Road'}, Chapter ${n}` : `Comic, chapter ${n}`; $('#r-title').textContent = ch.title;
     const body = $('#r-body'); body.className = 'r-' + page; body.replaceChildren();
@@ -264,11 +305,15 @@
       [['Text', '', !asPdf], ['PDF pages', '-pdf', asPdf]].forEach(([t, h, on]) => { const a = el('a', '', t); a.href = `#chapter-${n}${h}`; if (on) a.setAttribute('aria-current', 'true'); s.append(a); });
       body.append(s);
     }
-    if (asPdf) { openBook(body, ch); body.append(pdfLink(ch)); }
+    if (asPdf) {
+      const s = places[n], from = started(n) && s.page > 1 ? s.page : 1;
+      const spot = el('div'); body.append(spot); if (from > 1) notice(body, `Continued from page ${from}.`, () => spot.dispatchEvent(new Event('first-page')));
+      openBook(spot, ch, from, (p, last, all) => { const v = Math.round(100 * last / all); setPct(v); save(n, { pct: v, page: p, pdf: true }); }); body.append(pdfLink(ch));
+    }
     else if (page === 'novel') {
       String(ch.text || '').trim().split(/\n\s*\n/).forEach(raw => {
         const t = raw.trim().replace(/\s*\n\s*/g, ' '), pic = t.match(/^!\[(.*?)\]\((.*?)\)$/);
-        if (pic) { const f = el('figure'), im = el('img'); im.src = pic[2]; im.alt = pic[1]; im.loading = 'lazy'; f.append(im); return body.append(f); }
+        if (pic) { const f = el('figure'), im = el('img'); im.src = pic[2]; im.alt = pic[1]; im.loading = 'lazy'; im.addEventListener('load', () => { if (inky(im, 1200)) im.classList.add('art'); }); f.append(im); return body.append(f); }
         if (t === '✦') { const b = el('p', 'break', '✦'); b.setAttribute('role', 'separator'); return body.append(b); }
         const p = el('p'); t.split(/\*([^*]+)\*/).forEach((s, i) => s && p.append(i % 2 ? el('em', '', s) : s)); body.append(p); // *italic*
       });
@@ -278,7 +323,9 @@
     const nav = $('#r-nav'); nav.replaceChildren();
     [[n - 1, 'Previous chapter'], [n + 1, 'Next chapter']].forEach(([k, label]) => { const c = list(page)[k - 1]; if (!c || c.file) return; const a = el('a', k > n ? 'fwd' : '', label); a.href = `#chapter-${k}`; nav.append(a); });
     scrollTo({ top: 0, behavior: 'instant' });
+    if (page === 'novel' && !asPdf) trackText(body, n);
   };
+  if ('scrollRestoration' in history && page === 'novel' && location.hash.startsWith('#chapter-')) history.scrollRestoration = 'manual';
   addEventListener('hashchange', route); route();
 
   /* ---------- Novel: the map of the six roads ---------- */
