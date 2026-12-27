@@ -25,6 +25,7 @@
     }]
   };
   PARTS.animation = PARTS.music;
+  list('novel').forEach(it => { if (it.file && !it.text) { it.pdf = it.file; delete it.file; } }); // a chapter that is only a PDF opens in the page reader
   const pdfLink = it => { const a = el('a', 'pdf', 'Download PDF'); a.href = it.pdf; a.setAttribute('download', ''); a.setAttribute('aria-label', `Download PDF: ${it.title}`); return a; };
   const make = PARTS[page];
   const tracks = page === 'music' ? list('music').filter(t => t.file).reverse() : []; // newest first
@@ -36,7 +37,8 @@
       a.href = out || `#chapter-${i + 1}`; if (out) { a.target = '_blank'; a.rel = 'noopener'; }
       make[1](a, it, i);
       if (it.volume && it.volume !== (list(page)[i - 1] || {}).volume) w.append(el('h3', '', it.volume));
-      w.append(a); if (it.pdf) w.append(pdfLink(it));
+      w.append(a);
+      if (it.pdf) { const g = el('div', 'ways'), r = el('a', 'pdf', 'Read as PDF'); r.href = `#chapter-${i + 1}-pdf`; g.append(r, pdfLink(it)); w.append(g); }
       if (page === 'animation' && it.file) a.addEventListener('click', e => { // own video file: plays here on the page
         e.preventDefault();
         const v = el('video'), box = el('div'), frame = el('span', 'cover wide');
@@ -197,14 +199,73 @@
 
   /* ---------- Reader: novel.html#chapter-1, comic.html#chapter-2 ---------- */
   const site = $('#site'), reader = $('#reader');
+  /* PDF pages: two at a time like an open book, one at a time on phones */
+  const PDFJS = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/legacy/build/'; // Mozilla's PDF engine
+  let closeBook = () => {};
+  const openBook = (home, ch) => {
+    let gone = false, doc = null, at = 1, job = 0;
+    const box = el('div', 'book-view'), stage = el('div', 'spread'), bar = el('div', 'book-bar'), count = el('span', 'where', 'Loading the book…');
+    count.setAttribute('role', 'status'); stage.append(el('p', 'wait', 'Loading the book…'));
+    const button = (cls, t, f) => { const b = el('button', cls, t); b.type = 'button'; b.addEventListener('click', f); return b; };
+    const pair = () => box.clientWidth >= 760, first = p => pair() && p > 1 ? p - p % 2 : p; // the cover stands alone, then 2-3, 4-5...
+    const shown = () => pair() && at > 1 ? [at, at + 1].filter(p => p <= doc.numPages) : [at];
+    const turn = d => { if (!doc) return; const s = shown(), to = d > 0 ? s[s.length - 1] + 1 : first(Math.max(1, at - 1)); if (to < 1 || to > doc.numPages || to === at) return; at = to; draw(d); };
+    const back = button('', 'Previous', () => turn(-1)), next = button('', 'Next', () => turn(1));
+    const full = button('full', 'Full screen', () => document.fullscreenElement ? document.exitFullscreen() : box.requestFullscreen());
+    if (!box.requestFullscreen) full.hidden = true;
+    bar.append(back, count, next, full); box.append(stage, bar); home.append(box);
+    const draw = async d => {
+      const mine = ++job, nums = shown(), pages = await Promise.all(nums.map(p => doc.getPage(p))); if (gone || mine !== job) return;
+      const base = pages[0].getViewport({ scale: 1 }), slots = pair() ? 2 : 1, isFull = document.fullscreenElement === box;
+      const high = isFull ? innerHeight - bar.offsetHeight - 24 : slots === 2 ? Math.max(480, innerHeight - 150) : 1e4;
+      const w = Math.floor(Math.min((box.clientWidth - (isFull ? 24 : 0)) / slots, high * base.width / base.height)), sharp = Math.min(3, Math.max(2, devicePixelRatio || 1));
+      const sheets = await Promise.all(pages.map(async (p, i) => {
+        const v = p.getViewport({ scale: w * sharp / base.width }), c = el('canvas'); c.width = v.width; c.height = v.height; c.style.width = w + 'px';
+        c.setAttribute('role', 'img'); c.setAttribute('aria-label', `Page ${nums[i]} of the PDF`);
+        await p.render({ canvasContext: c.getContext('2d'), viewport: v }).promise; return c;
+      }));
+      if (gone || mine !== job) return;
+      stage.classList.toggle('two', sheets.length === 2); stage.replaceChildren(...sheets);
+      if (d && !still) stage.animate([{ opacity: .2, transform: `translateX(${d * 26}px)` }, { opacity: 1, transform: 'none' }], { duration: 240, easing: 'ease-out' });
+      count.textContent = `${nums.length === 2 ? `Pages ${nums[0]}–${nums[1]}` : `Page ${nums[0]}`} of ${doc.numPages}`;
+      back.disabled = at === 1; next.disabled = nums[nums.length - 1] === doc.numPages;
+      const after = nums[nums.length - 1] + 1; if (after <= doc.numPages) doc.getPage(after); // fetch ahead
+    };
+    const keys = e => { if (e.target.closest && e.target.closest('input,textarea') || e.altKey || e.ctrlKey || e.metaKey) return; if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); turn(e.key === 'ArrowRight' ? 1 : -1); } };
+    let wide = 0, timer = 0; const fit = () => { clearTimeout(timer); timer = setTimeout(() => { if (!doc || box.clientWidth === wide && !document.fullscreenElement) return; wide = box.clientWidth; at = first(at); draw(); }, 150); };
+    const screen = () => { full.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen'; wide = 0; fit(); };
+    let sx = 0, sy = 0; const zoomed = () => window.visualViewport && visualViewport.scale > 1.05;
+    stage.addEventListener('touchstart', e => { sx = e.touches.length === 1 ? e.touches[0].clientX : NaN; sy = e.touches[0].clientY; }, { passive: true });
+    stage.addEventListener('touchend', e => { const x = e.changedTouches[0].clientX - sx, y = e.changedTouches[0].clientY - sy; if (!zoomed() && Math.abs(x) > 45 && Math.abs(x) > Math.abs(y) * 1.6) turn(x < 0 ? 1 : -1); }, { passive: true });
+    stage.addEventListener('click', e => { if (doc && matchMedia('(hover:hover)').matches) { const r = stage.getBoundingClientRect(); turn(e.clientX > r.left + r.width / 2 ? 1 : -1); } });
+    addEventListener('keydown', keys); addEventListener('resize', fit); document.addEventListener('fullscreenchange', screen);
+    closeBook = () => { gone = true; closeBook = () => {}; removeEventListener('keydown', keys); removeEventListener('resize', fit); document.removeEventListener('fullscreenchange', screen); if (doc) doc.loadingTask.destroy(); };
+    (async () => {
+      try {
+        const lib = await import(PDFJS + 'pdf.min.mjs');
+        lib.GlobalWorkerOptions.workerSrc = PDFJS + 'pdf.worker.min.mjs';
+        const d = await lib.getDocument({ url: new URL(ch.pdf, document.baseURI).href, isEvalSupported: false }).promise;
+        if (gone) return d.loadingTask.destroy(); doc = d; wide = box.clientWidth; await draw();
+      } catch (e) {
+        if (gone) return; const p = el('p', 'wait', 'The pages could not be shown here. '), a = el('a', '', 'Open the PDF'); a.href = ch.pdf; a.target = '_blank'; a.rel = 'noopener'; p.append(a); stage.replaceChildren(p); bar.hidden = true;
+      }
+    })();
+  };
   const route = () => {
     if (!reader) return;
-    const m = location.hash.match(/^#chapter-(\d+)$/), n = m && +m[1], ch = m && list(page)[n - 1], open = !!ch && !ch.file, was = !reader.hidden;
+    const m = location.hash.match(/^#chapter-(\d+)(-pdf)?$/), n = m && +m[1], ch = m && list(page)[n - 1], open = !!ch && !ch.file, was = !reader.hidden;
     site.hidden = open; reader.hidden = !open;
-    if (!open) { if (was) $('.body').closest('section').scrollIntoView({ behavior: 'instant' }); return; }
+    if (!open) { closeBook(); if (was) $('.body').closest('section').scrollIntoView({ behavior: 'instant' }); return; }
     $('#r-kind').textContent = page === 'novel' ? `${ch.volume || 'The Seventh Road'}, Chapter ${n}` : `Comic, chapter ${n}`; $('#r-title').textContent = ch.title;
     const body = $('#r-body'); body.className = 'r-' + page; body.replaceChildren();
-    if (page === 'novel') {
+    const asPdf = page === 'novel' && ch.pdf && (m[2] || !ch.text); closeBook(); reader.classList.toggle('wide', !!asPdf);
+    if (page === 'novel' && ch.pdf && ch.text) {
+      const s = el('div', 'modes'); s.setAttribute('role', 'group'); s.setAttribute('aria-label', 'How to read');
+      [['Text', '', !asPdf], ['PDF pages', '-pdf', asPdf]].forEach(([t, h, on]) => { const a = el('a', '', t); a.href = `#chapter-${n}${h}`; if (on) a.setAttribute('aria-current', 'true'); s.append(a); });
+      body.append(s);
+    }
+    if (asPdf) { openBook(body, ch); body.append(pdfLink(ch)); }
+    else if (page === 'novel') {
       String(ch.text || '').trim().split(/\n\s*\n/).forEach(raw => {
         const t = raw.trim().replace(/\s*\n\s*/g, ' '), pic = t.match(/^!\[(.*?)\]\((.*?)\)$/);
         if (pic) { const f = el('figure'), im = el('img'); im.src = pic[2]; im.alt = pic[1]; im.loading = 'lazy'; f.append(im); return body.append(f); }
