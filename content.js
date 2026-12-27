@@ -8,6 +8,13 @@ window.CREATIVE = {
   /* Put the page images in assets/comic/ and list them in reading order. The first page is the cover.
      { title: 'Chapter name', pages: ['assets/comic/ch1-01.jpg', 'assets/comic/ch1-02.jpg'] }, */
   comic: [
+    { title: 'The Boy Who Couldn’t Leave Anyone Behind', pages: [
+        'assets/comic/ch1-01.jpg', 'assets/comic/ch1-02.jpg', 'assets/comic/ch1-03.jpg', 'assets/comic/ch1-04.jpg',
+        'assets/comic/ch1-05.jpg', 'assets/comic/ch1-06.jpg', 'assets/comic/ch1-07.jpg', 'assets/comic/ch1-08.jpg',
+        'assets/comic/ch1-09.jpg', 'assets/comic/ch1-10.jpg', 'assets/comic/ch1-11.jpg', 'assets/comic/ch1-12.jpg',
+        'assets/comic/ch1-13.jpg', 'assets/comic/ch1-14.jpg', 'assets/comic/ch1-15.jpg', 'assets/comic/ch1-16.jpg',
+        'assets/comic/ch1-17.jpg', 'assets/comic/ch1-18.jpg', 'assets/comic/ch1-19.jpg', 'assets/comic/ch1-20.jpg',
+        'assets/comic/ch1-21.jpg', 'assets/comic/ch1-22.jpg', 'assets/comic/ch1-23.jpg', 'assets/comic/ch1-24.jpg' ] },
   ],
 
   /* Paste the chapter between the backticks. Leave a blank line between paragraphs.

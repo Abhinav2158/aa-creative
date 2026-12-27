@@ -234,7 +234,7 @@ a.go:hover{background:var(--blue);color:#fff}
 .read-head a{font-weight:600;border-bottom:2px solid}.read-head p{margin-top:32px;font-weight:600;color:var(--rose)}
 .read-head h1{font-size:clamp(32px,5.4vw,58px);margin:4px 0 36px;overflow-wrap:anywhere}
 .r-novel p{font:400 20px/1.8 var(--serif);max-width:36em;margin-bottom:1.15em}
-.r-comic img{display:block;width:100%;height:auto;border:3px solid var(--ink);margin-bottom:12px}
+.r-comic img{display:block;width:100%;height:auto;aspect-ratio:auto 9/16;background:#dfe3e6;border:3px solid var(--ink);margin-bottom:12px}
 #r-nav{display:flex;justify-content:space-between;gap:12px;margin-top:44px}
 #r-nav a{background:var(--ink);color:#fff;font-weight:600;padding:13px 22px}#r-nav a:hover{background:var(--blue)}#r-nav a:only-child.fwd{margin-left:auto}
 
