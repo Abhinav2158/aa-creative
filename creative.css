@@ -350,3 +350,5 @@ html.paper-dark{--paper:#0d1b21;--ink:#d3dedd;--soft:#9fb2b4;--mist:#1a2e37}
 .paper-dark .two canvas+canvas{border-color:#dfe5e5}
 @media(max-width:860px){.reading .pct{display:none}.reading .read-tools{gap:0}.paper-dark .bar nav,.paper-sepia .bar nav{--ink:#1a1433;--mist:#eef0fb}}
 @media(max-width:380px){.reading .brand{font-size:17px}}
+@media(prefers-reduced-motion:no-preference){#reader:not(.wide) .resumed{position:fixed;z-index:15;left:50%;bottom:22px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);margin:0;padding:13px 20px;background:var(--ink);color:var(--paper);animation:gone .4s 9s forwards}#reader:not(.wide) .resumed:hover,#reader:not(.wide) .resumed:focus-within{animation:none}}
+@keyframes gone{to{opacity:0;visibility:hidden}}
