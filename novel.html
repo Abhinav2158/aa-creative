@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Seventh Road | AA. Creative</title>
+<meta name="description" content="The Seventh Road, a novel by AA., released chapter by chapter.">
+<link rel="stylesheet" href="fonts.css">
+<script>try{var k=sessionStorage.getItem('aa-enter');if(k&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var r=document.documentElement;r.className='enter enter-'+k;addEventListener('pagereveal',function(e){if(e.viewTransition)e.viewTransition.skipTransition()});setTimeout(function(){r.classList.remove('enter')},2500)}}catch(e){}</script>
+<link rel="stylesheet" href="creative.css">
+</head>
+<body class="novel">
+<header class="bar">
+  <a href="index.html" class="brand">AA. <span>Creative</span></a>
+  <nav aria-label="Main">
+    <i class="slide" aria-hidden="true"></i>
+    <a href="index.html">Home</a>
+    <a href="comic.html">Comic</a>
+    <a href="novel.html" class="on" aria-current="page">Novel</a>
+    <a href="music.html">Music</a>
+    <a href="animation.html">Animation</a>
+    <a href="index.html#upcoming">Upcoming</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="site" class="night">
+  <section class="cover-hero">
+    <img src="assets/novel/the-seventh-road.jpg" width="1024" height="1536" alt="">
+    <canvas id="rain" aria-hidden="true"></canvas>
+    <div class="cover-text"><h1 class="road">The Seventh Road</h1><p>A novel by AA.</p><a class="go" href="#chapters">Chapters</a></div>
+  </section>
+  <section id="chapters" class="block"><div class="wrap shelf">
+    <div class="poster"><img src="assets/novel/the-seventh-road.jpg" width="1024" height="1536" alt="Poster: a boy carries a child in a yellow cloak across a rope bridge in the rain, below a lit mountain fortress"></div>
+    <div>
+      <div class="head"><h2 class="road">Chapters</h2><p class="count"></p></div>
+      <div class="body"><div class="e-road"><strong>Coming soon</strong><p>Chapter 1 will be uploaded here soon.</p></div></div>
+    </div>
+  </div></section>
+</main>
+
+<main id="reader" hidden>
+  <div class="read-head"><a id="r-back" href="#all">All chapters</a><p id="r-kind"></p><h1 id="r-title"></h1></div>
+  <div id="r-body"></div>
+  <div id="r-nav"></div>
+</main>
+
+<footer>© <span id="yr"></span> AA. Creative</footer>
+<script src="content.js"></script>
+<script src="creative.js"></script>
+<script src="fight.js"></script>
+<script src="transitions.js"></script>
+</body>
+</html>

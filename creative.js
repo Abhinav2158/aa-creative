@@ -1,0 +1,269 @@
+/* AA. Creative: fills every page from content.js */
+(() => {
+  const data = window.CREATIVE || {}, list = k => data[k] || [];
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
+  const page = document.body.className, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const NAME = { comic: 'Comic', novel: 'Novel', music: 'Music', animation: 'Animation' };
+  const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`, unit = k => ({ music: 'song', animation: 'animation' })[k] || 'chapter';
+
+  $$('.eq').forEach(e => { for (let i = 0; i < 32; i++) { const b = el('i'); b.style.setProperty('--h', (.3 + .7 * Math.abs(Math.sin(i * 1.7))).toFixed(2)); b.style.animationDelay = `${-(i * 0.37) % 1.4}s`; e.append(b); } });
+
+  /* ---------- Comic, Novel, Music pages (an empty list keeps "Coming soon") ---------- */
+  const PARTS = {
+    comic: ['grid', (a, it, i) => {
+      const c = el('span', 'cover tall'), src = (it.pages || [])[0];
+      if (src) { const im = el('img'); im.src = src; im.alt = ''; c.append(im); } else c.textContent = i + 1;
+      a.append(c, el('b', '', it.title), el('small', '', `Chapter ${i + 1}`));
+    }],
+    novel: ['toc', (a, it, i) => a.append(el('span', '', String(i + 1)), el('b', '', it.title))],
+    music: ['grid', (a, it, i, kindOf = page) => {
+      const c = el('span', 'cover wide'), id = (String(it.url).match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/) || [])[1];
+      if (it.cover) { c.className = kindOf === 'music' ? 'cover square' : 'cover wide'; const im = el('img'); im.src = it.cover; im.alt = ''; c.append(im); }
+      else if (id) c.style.backgroundImage = `url(https://i.ytimg.com/vi/${id}/hqdefault.jpg)`;
+      c.append(el('i', 'play')); a.append(c, el('b', '', it.title)); if (it.note) a.append(el('small', '', it.note));
+    }]
+  };
+  PARTS.animation = PARTS.music;
+  const make = PARTS[page];
+  const tracks = page === 'music' ? list('music').filter(t => t.file).reverse() : []; // newest first
+  if (make && list(page).length && !tracks.length) {
+    $('.count').textContent = plural(list(page).length, unit(page));
+    const w = el('div', make[0]);
+    list(page).forEach((it, i) => {
+      const a = el('a'), out = it.url || it.file;
+      a.href = out || `#chapter-${i + 1}`; if (out) { a.target = '_blank'; a.rel = 'noopener'; }
+      make[1](a, it, i); w.append(a);
+      if (page === 'animation' && it.file) a.addEventListener('click', e => { // own video file: plays here on the page
+        e.preventDefault();
+        const v = el('video'), box = el('div'), frame = el('span', 'cover wide');
+        v.src = it.file; v.poster = it.cover || ''; v.controls = v.autoplay = v.playsInline = true;
+        v.addEventListener('play', () => $$('video').forEach(o => o !== v && o.pause()));
+        frame.append(v); box.append(frame, ...[...a.children].slice(1)); a.replaceWith(box); v.focus();
+      });
+    });
+    $('.body').replaceChildren(w);
+  }
+
+  /* ---------- Music player ---------- */
+  if (tracks.length) {
+    const I = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
+    const ring = d => I(`<g transform="${d}"><path class="st" d="M12 5a8 8 0 1 1-7.6 5.5"/><path d="M13 1v8L7.6 5z"/></g><text x="12" y="16.4">10</text>`);
+    const ICON = {
+      shuffle: I('<path class="st" d="M3 7h3.5c5 0 6 10 11 10H20M3 17h3.5c1.8 0 3-1.300 3.900-2.900M13.800 9.800C14.700 8.300 15.900 7 17.500 7H20"/><path d="M19 3.500 23 7l-4 3.500zM19 13.500l4 3.500-4 3.500z"/>'),
+      prev: I('<path d="M5 5h2.600v14H5zM20 5v14L9 12z"/>'), next: I('<path d="M16.400 5H19v14h-2.600zM4 5v14l11-7z"/>'),
+      back: ring(''), fwd: ring('translate(24) scale(-1 1)'),
+      play: I('<path d="M7 4v16l13-8z"/>'), pause: I('<path d="M6 4h4.200v16H6zM13.800 4H18v16h-4.200z"/>'),
+      loop: I('<path class="st" d="M4 12V9.500A3.500 3.500 0 0 1 7.500 6H18M20 12v2.500a3.500 3.500 0 0 1-3.500 3.500H6"/><path d="M17 2.500 21.500 6 17 9.500zM7 14.500 2.500 18 7 21.500z"/>'),
+      vol: I('<path d="M3 9v6h4l5 4.500v-15L7 9z"/><path class="st" d="M15.500 8.500a5 5 0 0 1 0 7M18 6a8.500 8.500 0 0 1 0 12"/>'), mute: I('<path d="M3 9v6h4l5 4.500v-15L7 9z"/><path class="st" d="m16 9 6 6m0-6-6 6"/>')
+    };
+    const box = el('div', 'player');
+    box.innerHTML = `<div class="screen"><video playsinline preload="metadata"></video></div>
+      <div class="deck"><h2 id="p-title"></h2><p id="p-by"></p>
+        <input id="p-seek" class="range" type="range" min="0" max="1000" value="0" aria-label="Song position">
+        <div class="times"><span id="p-now">0:00</span><span id="p-all">0:00</span></div>
+        <div class="keys">
+          <button data-k="shuffle" aria-pressed="false" aria-label="Shuffle" title="Shuffle">${ICON.shuffle}</button>
+          <button data-k="prev" aria-label="Previous song" title="Previous">${ICON.prev}</button>
+          <button data-k="back" aria-label="Back 10 seconds" title="Back 10 seconds">${ICON.back}</button>
+          <button data-k="play" class="big" aria-label="Play" title="Play">${ICON.play}</button>
+          <button data-k="fwd" aria-label="Forward 10 seconds" title="Forward 10 seconds">${ICON.fwd}</button>
+          <button data-k="next" aria-label="Next song" title="Next">${ICON.next}</button>
+          <button data-k="loop" aria-pressed="false" aria-label="Loop: off" title="Loop: off">${ICON.loop}<i>1</i></button>
+        </div>
+        <div class="vol"><button data-k="mute" aria-label="Mute" title="Mute">${ICON.vol}</button><input id="p-vol" class="range" type="range" min="0" max="100" value="100" aria-label="Volume"></div>
+        <p class="p-err" role="status"></p></div>`;
+    const songs = el('div', 'songs'); songs.append(el('h3', '', plural(tracks.length, 'song')));
+    const ol = el('ol'); songs.append(ol);
+    $('.head').hidden = true; $('.body').replaceChildren(box, songs);
+    const others = list('music').filter(t => !t.file); // YouTube links stay as cards below
+    if (others.length) { const g = el('div', 'grid'); others.forEach((it, i) => { const a = el('a'); a.href = it.url; a.target = '_blank'; a.rel = 'noopener'; PARTS.music[1](a, it, i); g.append(a); }); $('.body').append(g); }
+
+    const v = box.querySelector('video'), seek = $('#p-seek'), vol = $('#p-vol'), key = k => box.querySelector(`[data-k=${k}]`);
+    const time = t => isFinite(t) ? `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}` : '0:00';
+    const fill = r => r.style.setProperty('--p', `${(r.value - r.min) / (r.max - r.min) * 100}%`);
+    const label = (b, t) => { b.setAttribute('aria-label', t); b.title = t; };
+    let cur = 0, shuffle = false, loop = 'off', drag = false, past = [];
+    const rows = tracks.map((t, i) => {
+      const li = el('li'), b = el('button'), im = el('img'), tx = el('span'), d = el('span', 'len');
+      if (t.cover) im.src = t.cover; im.alt = ''; tx.append(el('b', '', t.title), el('small', '', t.note || ''));
+      b.append(im, tx, d); li.append(b); ol.append(li);
+      b.addEventListener('click', () => i === cur ? toggle() : load(i, true));
+      const probe = el('video'); probe.preload = 'metadata'; probe.src = t.file; probe.onloadedmetadata = () => { d.textContent = time(probe.duration); probe.removeAttribute('src'); };
+      return b;
+    });
+    const play = () => v.play().catch(e => { if (e.name !== 'AbortError') $('.p-err').textContent = 'This song could not be played here.'; });
+    const toggle = () => v.paused ? play() : v.pause();
+    const load = (i, go) => {
+      cur = i; const t = tracks[i];
+      $('.p-err').textContent = ''; $('.screen').style.backgroundImage = t.cover ? `url(${t.cover})` : ''; v.poster = t.cover || ''; v.src = t.file; $('#p-title').textContent = t.title; $('#p-by').textContent = t.note || '';
+      seek.value = 0; fill(seek); $('#p-now').textContent = '0:00';
+      rows.forEach((r, n) => n === i ? r.setAttribute('aria-current', 'true') : r.removeAttribute('aria-current'));
+      if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: t.title, artist: 'AA. Music', artwork: t.cover ? [{ src: new URL(t.cover, location.href).href }] : [] });
+      if (go) play();
+    };
+    const step = (dir, auto) => {
+      const n = tracks.length;
+      if (dir < 0 && (v.currentTime > 3 || n === 1)) { v.currentTime = 0; return; }
+      if (dir < 0 && shuffle && past.length) return load(past.pop(), true);
+      if (n === 1) { v.currentTime = 0; if (!auto || loop !== 'off') play(); return; }
+      let to = cur + dir;
+      if (shuffle) { do to = Math.floor(Math.random() * n); while (to === cur); past.push(cur); }
+      else if (auto && to >= n && loop === 'off') return;
+      load((to + n) % n, true);
+    };
+    const skip = s => { v.currentTime = Math.max(0, Math.min((v.duration || 0) - .1, v.currentTime + s)); };
+    const DO = {
+      play: toggle, prev: () => step(-1), next: () => step(1), back: () => skip(-10), fwd: () => skip(10),
+      shuffle: () => { shuffle = !shuffle; past = []; key('shuffle').setAttribute('aria-pressed', shuffle); label(key('shuffle'), `Shuffle: ${shuffle ? 'on' : 'off'}`); },
+      loop: () => {
+        loop = tracks.length === 1 ? (loop === 'off' ? 'one' : 'off') : { off: 'all', all: 'one', one: 'off' }[loop];
+        const b = key('loop'); b.setAttribute('aria-pressed', loop !== 'off'); b.classList.toggle('one', loop === 'one'); label(b, `Loop: ${{ off: 'off', all: 'all songs', one: 'this song' }[loop]}`);
+      },
+      mute: () => { v.muted = !v.muted; }
+    };
+    box.addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (b) DO[b.dataset.k](); });
+    v.addEventListener('click', toggle);
+    ['play', 'pause'].forEach(n => v.addEventListener(n, () => { const on = !v.paused, b = key('play'); b.innerHTML = on ? ICON.pause : ICON.play; label(b, on ? 'Pause' : 'Play'); document.body.classList.toggle('playing', on); }));
+    v.addEventListener('ended', () => { if (loop === 'one') { v.currentTime = 0; play(); } else step(1, true); });
+    v.addEventListener('loadedmetadata', () => { $('#p-all').textContent = time(v.duration); });
+    v.addEventListener('error', () => { $('.p-err').textContent = 'This song could not be loaded.'; });
+    const tick = () => { if (drag || !v.duration) return; seek.value = v.currentTime / v.duration * 1000; fill(seek); $('#p-now').textContent = time(v.currentTime); seek.setAttribute('aria-valuetext', `${time(v.currentTime)} of ${time(v.duration)}`); };
+    v.addEventListener('timeupdate', tick); v.addEventListener('seeked', tick);
+    seek.addEventListener('input', () => { drag = true; fill(seek); $('#p-now').textContent = time(seek.value / 1000 * (v.duration || 0)); });
+    seek.addEventListener('change', () => { drag = false; if (v.duration) v.currentTime = seek.value / 1000 * v.duration; });
+    vol.addEventListener('input', () => { v.volume = vol.value / 100; v.muted = false; });
+    v.addEventListener('volumechange', () => { const off = v.muted || !v.volume; vol.value = v.muted ? 0 : v.volume * 100; fill(vol); key('mute').innerHTML = off ? ICON.mute : ICON.vol; label(key('mute'), off ? 'Unmute' : 'Mute'); });
+    if ('mediaSession' in navigator) [['play', play], ['pause', () => v.pause()], ['previoustrack', DO.prev], ['nexttrack', DO.next], ['seekbackward', DO.back], ['seekforward', DO.fwd]].forEach(([n, f]) => { try { navigator.mediaSession.setActionHandler(n, f); } catch (e) {} });
+    fill(vol); load(0);
+  }
+
+  /* ---------- Home: overview lines and upcoming list ---------- */
+  const FIRST = { comic: 'Chapter 1', novel: 'The Seventh Road, Chapter 1', music: 'First song', animation: 'First animation' };
+  const strip = $('.strip');
+  if (strip) {
+    // Latest work inside each bar
+    ['comic', 'novel', 'music', 'animation'].forEach(k => {
+      const n = list(k).length, it = list(k)[n - 1], d = $('#d-' + k); if (!it) return;
+      if (k === 'novel') { d.querySelector('.status').textContent = `Latest: chapter ${n}, ${it.title}`; return; }
+      d.querySelector('.latest').textContent = it.title;
+      d.querySelector('.status').textContent = k === 'comic' ? `Latest: chapter ${n}` : `Latest ${unit(k)}`;
+      const tmp = el('a'); PARTS[k][1](tmp, it, n - 1, k); d.querySelector('.art').replaceChildren(tmp.querySelector('.cover'));
+    });
+    // Click a bar to open it, click again to minimise it. One stays open at a time.
+    const panels = $$('.panel'), box = $('.drawers'), small = matchMedia('(max-width:860px)');
+    const drawer = p => document.getElementById(p.getAttribute('aria-controls'));
+    const arrange = () => panels.forEach(p => small.matches ? p.after(drawer(p)) : box.append(drawer(p))); // phones: each drawer sits under its own bar
+    arrange(); small.addEventListener('change', arrange);
+    panels.forEach(p => p.addEventListener('click', () => {
+      const open = p.getAttribute('aria-expanded') !== 'true';
+      panels.forEach(q => { const on = q === p && open; q.setAttribute('aria-expanded', on); drawer(q).classList.toggle('open', on); });
+      strip.classList.toggle('open', open);
+      if (open) setTimeout(() => {
+        const t = small.matches ? p : drawer(p), r = t.getBoundingClientRect(), top = $('.bar').offsetHeight;
+        if (small.matches ? r.top < top || r.top > innerHeight * .5 : r.bottom > innerHeight) scrollBy({ top: small.matches ? r.top - top : strip.getBoundingClientRect().top - top, behavior: still ? 'auto' : 'smooth' });
+      }, 620);
+    }));
+  }
+  const ul = $('.next');
+  if (ul) {
+    let next = list('upcoming');
+    if (!next.length) next = ['novel', 'comic', 'music', 'animation'].filter(k => !list(k).length).map(k => ({ type: k, title: FIRST[k] }));
+    if (!next.length) ul.append(el('li', 'none', 'New releases will be announced here.'));
+    next.forEach(u => { const li = el('li'); li.append(el('span', '', NAME[u.type] || u.type), el('b', '', u.title), el('span', '', u.when || 'Date to be announced')); ul.append(li); });
+  }
+
+  /* ---------- Home: news strip, floating drawings, scene ---------- */
+  const run = $('.run');
+  if (run) {
+    const last = k => list(k)[list(k).length - 1], nov = last('novel'), com = last('comic'), ani = last('animation');
+    const news = [
+      ['novel.html', nov ? `The Seventh Road: ${nov.title} is out now` : 'The Seventh Road is coming soon'],
+      ['comic.html', com ? `Comic: ${com.title} is out now` : 'A new comic is on the way'],
+      ['animation.html', ani ? `Animation: ${ani.title} is out now` : 'Animations are coming soon']
+    ];
+    for (let i = 0; i < 8; i++) news.forEach(([href, t]) => { const a = el('a', '', t); a.href = href; if (i) { a.tabIndex = -1; a.setAttribute('aria-hidden', 'true'); } run.append(a); });
+    if (still) $('.scene svg').pauseAnimations();
+    if (!still) {
+      const top = $('.hero-top'), scene = $('.scene');
+      if (matchMedia('(pointer:fine)').matches) addEventListener('pointermove', e => { top.style.setProperty('--mx', (e.clientX / innerWidth - .5) * 2); top.style.setProperty('--my', (e.clientY / innerHeight - .5) * 2); }, { passive: true });
+      const move = () => { const r = scene.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) scene.style.setProperty('--s', (r.top / innerHeight).toFixed(3)); };
+      addEventListener('scroll', move, { passive: true }); move();
+    }
+  }
+
+  /* ---------- Reader: novel.html#chapter-1, comic.html#chapter-2 ---------- */
+  const site = $('#site'), reader = $('#reader');
+  const route = () => {
+    if (!reader) return;
+    const m = location.hash.match(/^#chapter-(\d+)$/), n = m && +m[1], ch = m && list(page)[n - 1], open = !!ch && !ch.file, was = !reader.hidden;
+    site.hidden = open; reader.hidden = !open;
+    if (!open) { if (was) $('.body').closest('section').scrollIntoView({ behavior: 'instant' }); return; }
+    $('#r-kind').textContent = `${page === 'novel' ? 'The Seventh Road' : 'Comic'}, chapter ${n}`; $('#r-title').textContent = ch.title;
+    const body = $('#r-body'); body.className = 'r-' + page; body.replaceChildren();
+    if (page === 'novel') String(ch.text || '').trim().split(/\n\s*\n/).forEach(p => body.append(el('p', '', p.trim().replace(/\s*\n\s*/g, ' '))));
+    else (ch.pages || []).forEach((src, i) => { const im = el('img'); if (i > 1) im.loading = 'lazy'; im.src = src; im.alt = `${ch.title}, page ${i + 1}`; body.append(im); });
+    const nav = $('#r-nav'); nav.replaceChildren();
+    [[n - 1, 'Previous chapter'], [n + 1, 'Next chapter']].forEach(([k, label]) => { const c = list(page)[k - 1]; if (!c || c.file) return; const a = el('a', k > n ? 'fwd' : '', label); a.href = `#chapter-${k}`; nav.append(a); });
+    scrollTo({ top: 0, behavior: 'instant' });
+  };
+  addEventListener('hashchange', route); route();
+
+  /* ---------- Sliding highlight in the navbar ---------- */
+  const links = $$('.bar nav a'), slide = $('.slide'), nav = $('.bar nav');
+  links.forEach(a => { a.dataset.go = a.textContent.trim().toLowerCase(); }); // each link carries its section's colour
+  let over = null; // the highlight previews the link under the mouse, then slides home
+  const place = () => {
+    const a = over || $('.bar nav a.on'); if (!a) return;
+    links.forEach(l => l.classList.toggle('lit', l === a));
+    slide.dataset.go = a.dataset.go; slide.style.width = a.offsetWidth + 'px'; slide.style.transform = `translateX(${a.offsetLeft}px) skewX(-7deg)`;
+  };
+  if (matchMedia('(hover:hover)').matches) {
+    links.forEach(a => a.addEventListener('pointerenter', () => { over = a; place(); }));
+    nav.addEventListener('pointerleave', () => { over = null; place(); });
+  }
+  place(); addEventListener('resize', place);
+
+  /* ---------- Phone menu ---------- */
+  const menu = el('button', 'menu'); menu.type = 'button'; menu.append(el('i'), el('i'), el('i')); nav.id = 'menu'; menu.setAttribute('aria-controls', 'menu');
+  const setMenu = open => { document.documentElement.classList.toggle('menu-open', open); menu.setAttribute('aria-expanded', open); menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); };
+  setMenu(false); nav.before(menu);
+  menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+  links.forEach((a, i) => { a.style.setProperty('--i', i); a.addEventListener('click', () => setMenu(false)); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { setMenu(false); menu.focus(); } });
+  matchMedia('(min-width:861px)').addEventListener('change', () => setMenu(false));
+  if (document.fonts) document.fonts.ready.then(() => { place(); requestAnimationFrame(() => slide.classList.add('ready')); });
+  if (page === 'home') {
+    let lock = null, timer = 0; // after a click the highlight glides straight to its target
+    const unlock = () => { clearTimeout(timer); if (lock) { lock = null; mark(); } };
+    const mark = () => {
+      let cur = lock || 'home';
+      if (!lock) {
+        ['upcoming', 'contact'].forEach(id => { if ($('#' + id).getBoundingClientRect().top < innerHeight * .4) cur = id; });
+        if (scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = 'contact';
+      }
+      links.forEach(a => { const on = a.getAttribute('href') === '#' + cur; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); });
+      place();
+    };
+    $$('a[href^="#"]').forEach(a => a.addEventListener('click', () => { lock = a.getAttribute('href').slice(1); mark(); clearTimeout(timer); timer = setTimeout(unlock, 600); }));
+    ['wheel', 'touchmove'].forEach(e => addEventListener(e, unlock, { passive: true }));
+    addEventListener('scroll', () => { if (lock) { clearTimeout(timer); timer = setTimeout(unlock, 200); } mark(); }, { passive: true });
+    mark();
+  }
+
+  /* ---------- Rain over the novel cover ---------- */
+  const cv = $('#rain');
+  if (cv && !still) {
+    const x = cv.getContext('2d'); let W, H, drops, raf = 0;
+    const size = () => { W = cv.width = cv.offsetWidth; H = cv.height = cv.offsetHeight; drops = Array.from({ length: Math.round(W * H / 6500) }, () => ({ x: Math.random() * W * 1.1, y: Math.random() * H, l: 10 + Math.random() * 18, v: 7 + Math.random() * 7 })); };
+    const draw = () => {
+      x.clearRect(0, 0, W, H); x.strokeStyle = 'rgba(205,225,230,.2)'; x.lineWidth = 1; x.beginPath();
+      for (const d of drops) { x.moveTo(d.x, d.y); x.lineTo(d.x - d.l * .16, d.y + d.l); d.y += d.v; d.x -= d.v * .16; if (d.y > H) { d.y = -d.l; d.x = Math.random() * W * 1.1; } }
+      x.stroke(); raf = requestAnimationFrame(draw);
+    };
+    size(); addEventListener('resize', size);
+    new IntersectionObserver(([e]) => { cancelAnimationFrame(raf); if (e.isIntersecting) draw(); }).observe(cv);
+  }
+
+  $('#yr').textContent = new Date().getFullYear();
+})();
