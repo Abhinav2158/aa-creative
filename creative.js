@@ -322,12 +322,13 @@
       });
       if (ch.pdf) body.append(pdfLink(ch));
     }
-    else (ch.pages || []).forEach((src, i) => { const im = el('img'); if (i > 1) im.loading = 'lazy'; im.src = src; im.alt = `${ch.title}, page ${i + 1}`; body.append(im); });
+    else { if (window.CREATIVE.comicNote) body.append(el('p', 'ai-note', window.CREATIVE.comicNote)); (ch.pages || []).forEach((src, i) => { const im = el('img'); if (i > 1) im.loading = 'lazy'; im.src = src; im.alt = `${ch.title}, page ${i + 1}`; body.append(im); }); }
     const nav = $('#r-nav'); nav.replaceChildren();
     [[n - 1, 'Previous chapter'], [n + 1, 'Next chapter']].forEach(([k, label]) => { const c = list(page)[k - 1]; if (!c || c.file) return; const a = el('a', k > n ? 'fwd' : '', label); a.href = `#chapter-${k}`; nav.append(a); });
     scrollTo({ top: 0, behavior: 'instant' });
     if (page === 'novel' && !asPdf) trackText(body, n);
   };
+  if (page === 'comic' && list('comic').length && window.CREATIVE.comicNote) $('.body').after(el('p', 'ai-note', window.CREATIVE.comicNote));
   if ('scrollRestoration' in history && page === 'novel' && location.hash.startsWith('#chapter-')) history.scrollRestoration = 'manual';
   addEventListener('hashchange', route); route();
 

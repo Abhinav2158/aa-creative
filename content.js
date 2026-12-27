@@ -17,6 +17,9 @@ window.CREATIVE = {
         'assets/comic/ch1-21.jpg', 'assets/comic/ch1-22.jpg', 'assets/comic/ch1-23.jpg', 'assets/comic/ch1-24.jpg' ] },
   ],
 
+  /* Shown on the Comic page and at the top of every comic chapter. Leave '' to hide it. */
+  comicNote: 'Disclaimer: this comic is adapted from the novel The Seventh Road by AA. Its pages were created with Gemini Notebook (formerly NotebookLM), an AI tool.',
+
   /* Paste the chapter between the backticks. Leave a blank line between paragraphs.
      In the text: *word* is italic, ✦ on its own line is a scene break, ![What it shows](assets/novel/picture.png) is a picture.
      { volume: 'Volume 1: The Lantern Academy', title: 'Chapter name', pdf: 'assets/novel/chapter-2.pdf', text: `First paragraph.
