@@ -315,3 +315,17 @@ a.go:hover{background:var(--blue);color:#fff}
 }
 @media(prefers-reduced-motion:reduce){.way{stroke-dashoffset:0}}
 .novel .read-head h1{font:400 clamp(38px,6vw,66px)/1.05 "Forum",Georgia,serif}
+
+/* Novel: PDF page reader */
+.ways{display:flex;flex-wrap:wrap;gap:0 28px}
+#reader.wide{max-width:1240px}
+.modes{display:inline-flex;margin-bottom:34px;border:2px solid var(--ink)}.modes a{padding:9px 18px;font-weight:600}.modes a+a{border-left:2px solid var(--ink)}.modes a:hover{background:var(--mist)}.modes [aria-current]{background:var(--ink)!important;color:#fff}
+.book-view{background:#0b2730;color:#fff;padding:22px 0 0}
+.spread{display:flex;justify-content:center;align-items:center;min-height:320px;touch-action:pan-y pinch-zoom}.spread canvas{display:block;height:auto;background:#fff}
+@media(hover:hover){.spread{cursor:pointer}}
+.two canvas:first-child{box-shadow:inset -20px 0 20px -20px #000}.two canvas+canvas{border-left:1px solid #b9c5c5}
+.r-novel .spread .wait{font:400 19px var(--serif);margin:0;max-width:none}.wait a{border-bottom:2px solid}
+.book-bar{display:flex;align-items:center;justify-content:center;gap:12px 18px;padding:16px 14px;flex-wrap:wrap}.where{min-width:150px;text-align:center;font-variant-numeric:tabular-nums}
+.book-bar button{padding:10px 18px;border:0;background:#f0ad45;color:#031218;font:600 16px var(--text);cursor:pointer}.book-bar button:hover{background:#fff}.book-bar button:disabled{background:#35525a;color:#a9bfc0;cursor:default}.book-bar .full{background:none;color:#fff;border-bottom:2px solid;padding:4px 0}.book-bar .full:hover{background:none;color:#f0ad45}
+.book-view:fullscreen{display:flex;flex-direction:column;justify-content:center;padding:0}
+@media(max-width:860px){.book-view{margin:0 -20px;padding-top:0}.book-bar{gap:10px}.where{min-width:120px;font-size:15px}.book-bar button{padding:12px 14px}}
