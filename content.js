@@ -15,6 +15,13 @@ window.CREATIVE = {
         'assets/comic/ch1-13.jpg', 'assets/comic/ch1-14.jpg', 'assets/comic/ch1-15.jpg', 'assets/comic/ch1-16.jpg',
         'assets/comic/ch1-17.jpg', 'assets/comic/ch1-18.jpg', 'assets/comic/ch1-19.jpg', 'assets/comic/ch1-20.jpg',
         'assets/comic/ch1-21.jpg', 'assets/comic/ch1-22.jpg', 'assets/comic/ch1-23.jpg', 'assets/comic/ch1-24.jpg' ] },
+    { title: 'Three Beds and Four Secrets', pages: [
+        'assets/comic/ch2-01.jpg', 'assets/comic/ch2-02.jpg', 'assets/comic/ch2-03.jpg', 'assets/comic/ch2-04.jpg',
+        'assets/comic/ch2-05.jpg', 'assets/comic/ch2-06.jpg', 'assets/comic/ch2-07.jpg', 'assets/comic/ch2-08.jpg',
+        'assets/comic/ch2-09.jpg', 'assets/comic/ch2-10.jpg', 'assets/comic/ch2-11.jpg', 'assets/comic/ch2-12.jpg',
+        'assets/comic/ch2-13.jpg', 'assets/comic/ch2-14.jpg', 'assets/comic/ch2-15.jpg', 'assets/comic/ch2-16.jpg',
+        'assets/comic/ch2-17.jpg', 'assets/comic/ch2-18.jpg', 'assets/comic/ch2-19.jpg', 'assets/comic/ch2-20.jpg',
+        'assets/comic/ch2-21.jpg', 'assets/comic/ch2-22.jpg', 'assets/comic/ch2-23.jpg', 'assets/comic/ch2-24.jpg' ] },
   ],
 
   /* Shown on the Comic page and at the top of every comic chapter. Leave '' to hide it. */
