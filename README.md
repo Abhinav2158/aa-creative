@@ -5,7 +5,7 @@ Static site: `index.html` (overview), `comic.html`, `novel.html`, `music.html`, 
 ## Add your work
 Edit `content.js` only; each list has an example to copy.
 - Comic: a title and the page images, in reading order, placed in `assets/comic/`.
-- Novel: a title and the chapter text (or a PDF placed in `assets/novel/`).
+- Novel: a volume, a title and the chapter text, with an optional PDF download placed in `assets/novel/`. The regions on the map are the `roads` list.
 - Music: a title, with the song file and cover image placed in `assets/music/`, or a YouTube link.
 - Animation: a title, with the video file and a wide cover image placed in `assets/animation/`, or a YouTube link.
 - Upcoming: a type, a title and a date.

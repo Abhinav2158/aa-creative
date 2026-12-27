@@ -4,8 +4,12 @@
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const store = v => { try { v ? sessionStorage.setItem(KEY, v) : sessionStorage.removeItem(KEY); } catch (e) {} };
   const el = (cls, html) => { const n = document.createElement('div'); n.className = cls; if (html) n.innerHTML = html; return n; };
-  const wait = ms => new Promise(r => setTimeout(r, ms));
-  const move = (n, frames, ms, o) => n.animate(frames, { duration: ms, fill: 'both', easing: 'cubic-bezier(.3,0,.2,1)', ...o }).finished.catch(() => {});
+  /* Speed: 1 is the original two seconds. The first time you open a section it plays at FIRST; after that, at AGAIN. Smaller is faster. */
+  const FIRST = .7, AGAIN = .48;
+  const seen = k => { try { return (sessionStorage.getItem('aa-seen') || '').includes(k); } catch (e) { return false; } };
+  let pace = FIRST;
+  const limit = ms => new Promise(r => setTimeout(r, ms)), wait = ms => limit(ms * pace);
+  const move = (n, frames, ms, o) => n.animate(frames, { fill: 'both', easing: 'cubic-bezier(.3,0,.2,1)', ...o, duration: ms * pace, delay: ((o && o.delay) || 0) * pace }).finished.catch(() => {});
   const layer = cls => { const n = el('tr ' + cls); n.setAttribute('aria-hidden', 'true'); root.append(n); return n; };
   const RAD = Math.PI / 180, INK = '#1a1433';
 
@@ -26,7 +30,7 @@
       out: async () => {
         star.style.opacity = 0;
         ps.forEach((n, i) => move(n, [{ transform: `translate(${PANELS[i].from[0]}%,${PANELS[i].from[1]}%) scale(1.3)` }, { transform: 'none' }], 230, { delay: i * 105, easing: 'cubic-bezier(.5,0,1,.6)' }));
-        [230, 335, 440, 545].forEach(t => setTimeout(() => l.animate([{ transform: 'none' }, { transform: 'translate(7px,-6px)' }, { transform: 'translate(-5px,4px)' }, { transform: 'none' }], 110), t));
+        [230, 335, 440, 545].forEach(t => setTimeout(() => l.animate([{ transform: 'none' }, { transform: 'translate(7px,-6px)' }, { transform: 'translate(-5px,4px)' }, { transform: 'none' }], 110), t * pace));
         await wait(500); star.style.opacity = 1;
         await move(star, [{ transform: 'scale(0) rotate(-40deg)' }, { transform: 'scale(1.25) rotate(6deg)', offset: .6 }, { transform: 'scale(1) rotate(-5deg)' }], 330); await wait(140);
       },
@@ -89,7 +93,7 @@
     const back = layer('tr-anim'), cv = document.createElement('canvas'); cv.className = 'tr tr-cast'; root.append(cv);
     const g = cv.getContext('2d'), dpr = Math.min(devicePixelRatio || 1, 2), W = innerWidth, H = innerHeight, size = Math.min(H * .36, W * .42), s = size / 46, floor = H * .84;
     cv.width = W * dpr; cv.height = H * dpr;
-    const run = (ms, f) => new Promise(done => { const t0 = performance.now(); const tick = now => { const t = Math.max(0, now - t0), q = Math.min(1, t / ms); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H); f(q, t / 1000); q < 1 ? requestAnimationFrame(tick) : done(); }; requestAnimationFrame(tick); });
+    const run = (ms, f) => new Promise(done => { ms *= pace; const t0 = performance.now(); const tick = now => { const t = Math.max(0, now - t0), q = Math.min(1, t / ms); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H); f(q, t / 1000); q < 1 ? requestAnimationFrame(tick) : done(); }; requestAnimationFrame(tick); });
     const puff = (x, t) => { g.fillStyle = 'rgba(255,255,255,.75)'; for (let i = 0; i < 5; i++) { const q = (t * 2.6 + i * .2) % 1; g.globalAlpha = 1 - q; g.beginPath(); g.arc(x + (10 + q * 34) * s * .5 + i * 3, floor - q * 9 * s * .5, (2.4 + q * 2.6) * s * .5, 0, 7); g.fill(); } g.globalAlpha = 1; };
     const place = (x, tilt) => { body.style.transform = `translateX(${x}px) rotate(${tilt}deg)`; };
     return {
@@ -126,9 +130,9 @@
     const a = e.target.closest && e.target.closest('a[href]'); if (!a || a.target || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     const m = a.getAttribute('href').match(/^(comic|novel|music|animation)\.html$/); if (!m || a.dataset.pass) return;
     if (body.className.split(' ')[0] === m[1]) return; // already there
-    e.preventDefault(); if (busy) return; busy = true; root.classList.add('going');
+    e.preventDefault(); if (busy) return; busy = true; pace = seen(m[1]) ? AGAIN : FIRST; root.classList.add('going');
     const go = () => { store(m[1]); a.dataset.pass = 1; a.click(); delete a.dataset.pass; };
-    Promise.race([KIND[m[1]]().out(), wait(1900)]).catch(() => {}).then(go);
+    Promise.race([KIND[m[1]]().out(), limit(1900)]).catch(() => {}).then(go);
     setTimeout(() => { if (busy) { busy = false; clean(); } }, 6000); // if the next page never loads, give this one back
   });
   document.querySelectorAll('a[href$=".html"]').forEach(a => a.addEventListener('pointerenter', () => { const h = a.getAttribute('href'); if (!document.querySelector(`link[rel=prefetch][href="${h}"]`)) { const l = document.createElement('link'); l.rel = 'prefetch'; l.href = h; document.head.append(l); } }, { once: true }));
@@ -136,8 +140,9 @@
   /* Arriving */
   const from = (root.className.match(/enter-(\w+)/) || [])[1]; store(null);
   if (from && KIND[from] && !still) {
+    pace = seen(from) ? AGAIN : FIRST; try { sessionStorage.setItem('aa-seen', (sessionStorage.getItem('aa-seen') || '') + ' ' + from); } catch (e) {}
     const t = KIND[from](); if (from === 'animation') body.style.transform = `translateX(${innerWidth * 2}px)`;
-    root.classList.remove('enter'); requestAnimationFrame(() => requestAnimationFrame(() => Promise.race([t.in(), wait(2200)]).catch(() => {}).then(clean)));
+    root.classList.remove('enter'); requestAnimationFrame(() => requestAnimationFrame(() => Promise.race([t.in(), limit(2200)]).catch(() => {}).then(clean)));
   } else clean();
   addEventListener('pageshow', e => { if (e.persisted) { busy = false; clean(); } }); // browser Back button
 })();

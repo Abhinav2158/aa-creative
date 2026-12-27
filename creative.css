@@ -272,3 +272,46 @@ a.go:hover{background:var(--blue);color:#fff}
 }
 @media(max-width:860px){.player{grid-template-columns:1fr}.screen{max-width:440px;width:100%;margin:0 auto}.deck h2,#p-by{text-align:center}.deck button{width:42px;height:42px}.deck .big{width:68px;height:68px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.eq i{transform:scaleY(var(--h))}}
+
+/* Novel: story, characters, world, details, note */
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}.alt{font-weight:600;border-bottom:2px solid;padding-bottom:2px}.alt:hover{color:#f0ad45}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:start}
+.night .story h2{font-size:clamp(38px,4.9vw,70px)}.story em{font-style:normal;color:#f0ad45}
+.prose p,.lore p,.note p{font:400 19px/1.7 var(--serif)}.prose p+p,.lore p+p{margin-top:1.05em}.prose .go{margin-top:30px}
+.mist{background:#dbe5e4;color:#0c2229}.night .mist h2{margin-bottom:38px}
+.people{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,34px)}
+.face{aspect-ratio:4/5;background:#fff;overflow:hidden}.face img,.face svg{display:block;width:100%;height:100%;object-fit:cover}
+.people h3{font:400 29px/1.1 "Forum",serif;margin-top:18px}.people .age{font-weight:600;color:#a63a24;margin:2px 0 8px}.people p{font-size:17px;line-height:1.55}
+.sheet-art{display:block;width:100%;height:auto;margin-top:clamp(44px,6vw,76px)}
+.world-head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px clamp(28px,5vw,70px);align-items:end;margin-bottom:34px}.world-head p{font-size:18px;color:#c3d2d1}
+.atlas{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:clamp(22px,3vw,44px);align-items:start}
+.map{display:block;width:100%;height:auto;background:#0b2730}
+.sea{fill:#06323f}.coast{fill:none;stroke:#7fa6ab;stroke-width:3}.wave{fill:none;stroke:#3f7886;stroke-width:2.5;stroke-linecap:round}
+.land{fill:#0b2730;stroke:#7e9ea1;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}.thin{fill:none;stroke:#57787d;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}.dots-w{stroke:#6f8f93;stroke-width:3;stroke-linecap:round}
+.ties{stroke:#9db0b8;stroke-width:3.4}.stop{fill:#0b2730;stroke:#e6eeec;stroke-width:3}.home{fill:#f0ad45}
+.rd-high,.rb-high{--c:#f0ad45}.rd-red,.rb-red{--c:#ec6051}.rd-white,.rb-white{--c:#fff}.rd-green,.rb-green{--c:#62bd7d}.rd-iron,.rb-iron{--c:#9db0b8}.rd-tide,.rb-tide{--c:#58b8e6}
+.way{fill:none;stroke:var(--c);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;transition:stroke-width .3s,opacity .3s;stroke-dasharray:1;stroke-dashoffset:1}
+.drawn .way{animation:walk .55s linear forwards}.drawn .rd-red .way{animation-delay:.5s}.drawn .rd-white .way{animation-delay:1s}.drawn .rd-green .way{animation-delay:1.5s}.drawn .rd-iron .way{animation-delay:2s}.drawn .rd-tide .way{animation-delay:2.5s}
+@keyframes walk{to{stroke-dashoffset:0}}
+.hit{fill:none;stroke:transparent;stroke-width:44;cursor:pointer}.chosen .rd:not(.on) .way{opacity:.38}.rd.on .way{stroke-width:12}
+.names text{font:30px "Forum",serif;fill:#e6eeec;text-anchor:middle;letter-spacing:1px;cursor:pointer;paint-order:stroke;stroke:#0b2730;stroke-width:8px;stroke-linejoin:round}.names .on{fill:#f0ad45}
+.lamp{fill:#fff3d6;stroke:#f0ad45;stroke-width:5;filter:drop-shadow(0 0 9px #f0ad45);pointer-events:none}
+.road-list button{display:grid;grid-template-columns:16px 58px 1fr auto;gap:12px;align-items:baseline;width:100%;padding:12px 10px;border:0;border-top:1px solid rgba(230,238,236,.22);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;transition:background .2s}
+.road-list button:hover,.road-list [aria-pressed=true]{background:#0f3541}.road-list i{width:14px;height:14px;border-radius:50%;background:var(--c);align-self:center}.road-list small{font-size:15px;color:#c3d2d1;font-variant-numeric:tabular-nums}
+.road-info{border-top:1px solid rgba(230,238,236,.22);padding:18px 10px 0;min-height:190px}.road-info .song{font:400 25px/1.25 "Forum",serif;color:#f0ad45}.road-info p+p{margin-top:10px}.road-info .far{font-size:15px;color:#c3d2d1}
+.lore{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(44px,6vw,80px) clamp(28px,5vw,76px);align-items:center;margin-top:clamp(64px,8vw,104px)}
+.lore h3{font-weight:400;font-size:clamp(32px,3.7vw,48px);margin-bottom:18px}.ink{background:#fff;padding:14px}.ink img{display:block;width:100%;height:auto}.low{padding:34px 22px}
+.facts{display:grid;grid-template-columns:minmax(0,330px) 1fr;gap:clamp(28px,6vw,90px);align-items:center}.book{display:block;width:100%;height:auto}
+.facts dl div{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:14px 0;border-top:1px solid rgba(12,34,41,.28)}.facts dt{font-weight:600}.facts dd{font:400 19px/1.5 var(--serif)}
+.note{max-width:860px}.night .note h2{margin-bottom:30px}.note p{font-size:clamp(21px,2.3vw,27px);line-height:1.6}.note p+p{margin-top:.9em}.note .sign-off{color:#f0ad45}
+.chapters{background:#0b2730}.toc h3{font:400 26px/1.2 "Forum",serif;color:#f0ad45;margin-bottom:6px}
+.toc .pdf,.r-novel .pdf{display:inline-block;padding:0 0 2px;margin-top:18px;border:0;border-bottom:2px solid;font:600 16px var(--text)}.toc .pdf:hover{padding-left:0}
+.r-novel figure{margin:2.2em 0}.r-novel figure img{display:block;width:100%;height:auto}.r-novel .break{text-align:center;color:var(--rose);margin:2em auto}.r-novel .pdf{margin-top:28px}.r-novel .pdf:hover{color:var(--blue)}
+@media(max-width:1000px){.atlas{grid-template-columns:1fr}.road-info{min-height:150px}.people{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){
+  .night .cover-text .cta{display:none}.night .cover-text{top:5.5%;bottom:5%;display:flex;flex-direction:column;justify-content:space-between}.story,.world-head,.lore,.facts{grid-template-columns:1fr}.lore .ink.low{order:0}.book{max-width:260px}.world-head{align-items:start}
+  .map{margin:0 calc(-1*clamp(20px,4vw,48px));width:calc(100% + 2*clamp(20px,4vw,48px))}.names text{font-size:44px;letter-spacing:0}.way{stroke-width:11}.rd.on .way{stroke-width:17}.stop{r:10px}.lamp{r:17px}.thin,.wave{display:none}
+  .facts dl div{grid-template-columns:120px 1fr}.people h3{font-size:25px}.people p{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.way{stroke-dashoffset:0}}
+.novel .read-head h1{font:400 clamp(38px,6vw,66px)/1.05 "Forum",Georgia,serif}

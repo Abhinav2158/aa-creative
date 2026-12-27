@@ -25,6 +25,7 @@
     }]
   };
   PARTS.animation = PARTS.music;
+  const pdfLink = it => { const a = el('a', 'pdf', 'Download PDF'); a.href = it.pdf; a.setAttribute('download', ''); a.setAttribute('aria-label', `Download PDF: ${it.title}`); return a; };
   const make = PARTS[page];
   const tracks = page === 'music' ? list('music').filter(t => t.file).reverse() : []; // newest first
   if (make && list(page).length && !tracks.length) {
@@ -33,7 +34,9 @@
     list(page).forEach((it, i) => {
       const a = el('a'), out = it.url || it.file;
       a.href = out || `#chapter-${i + 1}`; if (out) { a.target = '_blank'; a.rel = 'noopener'; }
-      make[1](a, it, i); w.append(a);
+      make[1](a, it, i);
+      if (it.volume && it.volume !== (list(page)[i - 1] || {}).volume) w.append(el('h3', '', it.volume));
+      w.append(a); if (it.pdf) w.append(pdfLink(it));
       if (page === 'animation' && it.file) a.addEventListener('click', e => { // own video file: plays here on the page
         e.preventDefault();
         const v = el('video'), box = el('div'), frame = el('span', 'cover wide');
@@ -199,15 +202,48 @@
     const m = location.hash.match(/^#chapter-(\d+)$/), n = m && +m[1], ch = m && list(page)[n - 1], open = !!ch && !ch.file, was = !reader.hidden;
     site.hidden = open; reader.hidden = !open;
     if (!open) { if (was) $('.body').closest('section').scrollIntoView({ behavior: 'instant' }); return; }
-    $('#r-kind').textContent = `${page === 'novel' ? 'The Seventh Road' : 'Comic'}, chapter ${n}`; $('#r-title').textContent = ch.title;
+    $('#r-kind').textContent = page === 'novel' ? `${ch.volume || 'The Seventh Road'}, Chapter ${n}` : `Comic, chapter ${n}`; $('#r-title').textContent = ch.title;
     const body = $('#r-body'); body.className = 'r-' + page; body.replaceChildren();
-    if (page === 'novel') String(ch.text || '').trim().split(/\n\s*\n/).forEach(p => body.append(el('p', '', p.trim().replace(/\s*\n\s*/g, ' '))));
+    if (page === 'novel') {
+      String(ch.text || '').trim().split(/\n\s*\n/).forEach(raw => {
+        const t = raw.trim().replace(/\s*\n\s*/g, ' '), pic = t.match(/^!\[(.*?)\]\((.*?)\)$/);
+        if (pic) { const f = el('figure'), im = el('img'); im.src = pic[2]; im.alt = pic[1]; im.loading = 'lazy'; f.append(im); return body.append(f); }
+        if (t === '✦') { const b = el('p', 'break', '✦'); b.setAttribute('role', 'separator'); return body.append(b); }
+        const p = el('p'); t.split(/\*([^*]+)\*/).forEach((s, i) => s && p.append(i % 2 ? el('em', '', s) : s)); body.append(p); // *italic*
+      });
+      if (ch.pdf) body.append(pdfLink(ch));
+    }
     else (ch.pages || []).forEach((src, i) => { const im = el('img'); if (i > 1) im.loading = 'lazy'; im.src = src; im.alt = `${ch.title}, page ${i + 1}`; body.append(im); });
     const nav = $('#r-nav'); nav.replaceChildren();
     [[n - 1, 'Previous chapter'], [n + 1, 'Next chapter']].forEach(([k, label]) => { const c = list(page)[k - 1]; if (!c || c.file) return; const a = el('a', k > n ? 'fwd' : '', label); a.href = `#chapter-${k}`; nav.append(a); });
     scrollTo({ top: 0, behavior: 'instant' });
   };
   addEventListener('hashchange', route); route();
+
+  /* ---------- Novel: the map of the six roads ---------- */
+  const map = $('.map'), roads = list('roads');
+  if (map && roads.length) {
+    const box = $('.road-list'), info = $('.road-info'), lamp = map.querySelector('.lamp'), ways = [...map.querySelectorAll('.way')];
+    const total = roads.reduce((s, r) => s + r.km, 0), from = i => roads.slice(0, i).reduce((s, r) => s + r.km, 0);
+    let where = 0, raf = 0;
+    const spot = km => { let i = 0; while (i < roads.length - 1 && km > roads[i].km) km -= roads[i++].km; const w = ways[i], p = w.getPointAtLength(w.getTotalLength() * km / roads[i].km); lamp.setAttribute('cx', p.x); lamp.setAttribute('cy', p.y); };
+    const go = km => { // the lantern walks to the end of the chosen road
+      cancelAnimationFrame(raf); const a = where, t0 = performance.now(), ms = still ? 0 : 500 + Math.abs(km - a) * 2.2;
+      const step = t => { const k = ms ? Math.min(1, (t - t0) / ms) : 1, e = k < .5 ? 2 * k * k : 1 - (2 - 2 * k) ** 2 / 2; where = a + (km - a) * Math.max(0, e); spot(where); if (k < 1) raf = requestAnimationFrame(step); };
+      step(t0);
+    };
+    const btns = roads.map((r, i) => { const b = el('button', 'rb-' + r.road.toLowerCase()); b.type = 'button'; b.append(el('i'), el('b', '', r.road), el('span', '', r.region), el('small', '', `${r.km} km`)); b.addEventListener('click', () => pick(i)); box.append(b); return b; });
+    const pick = i => {
+      const r = roads[i], end = from(i) + r.km; map.classList.add('chosen');
+      btns.forEach((b, n) => b.setAttribute('aria-pressed', n === i));
+      map.querySelectorAll('[data-road]').forEach(n => n.classList.toggle('on', +n.dataset.road === i));
+      info.replaceChildren(el('p', 'song', r.song)); if (r.about) info.append(el('p', '', r.about));
+      info.append(el('p', 'far', `${end} of ${total} km from the academy`)); go(end);
+    };
+    map.addEventListener('click', e => { const n = e.target.closest('[data-road]'); if (n) pick(+n.dataset.road); });
+    info.append(el('p', 'song', 'The academy’s shoe song has one line for each road.'));
+    new IntersectionObserver((es, o) => { if (es[0].isIntersecting) { map.classList.add('drawn'); o.disconnect(); } }, { threshold: .25 }).observe(map);
+  }
 
   /* ---------- Sliding highlight in the navbar ---------- */
   const links = $$('.bar nav a'), slide = $('.slide'), nav = $('.bar nav');
