@@ -80,7 +80,32 @@ h1,h2{font-family:var(--display);font-weight:400;line-height:1.04;text-wrap:bala
 .stage i:nth-child(1){left:8%;top:82%}.stage i:nth-child(2){left:22%;top:32%}.stage i:nth-child(3){left:36%;top:82%}.stage i:nth-child(4){left:49%;top:45%}.stage i:nth-child(5){left:62%;top:82%}.stage i:nth-child(6){left:73%;top:58%}.stage i:nth-child(7){left:84%;top:82%}
 @keyframes hop{0%{left:8%;top:82%;transform:scale(1.25,.75)}4%{transform:none}14%{left:22%;top:32%;animation-timing-function:ease-in}28%{left:36%;top:82%;transform:scale(1.25,.75)}32%{transform:none}41%{left:49%;top:45%;animation-timing-function:ease-in}54%{left:62%;top:82%;transform:scale(1.2,.8)}64%{left:73%;top:58%;transform:none;animation-timing-function:ease-in}74%{left:84%;top:82%;transform:scale(1.12,.88)}80%,96%{left:84%;top:82%;transform:none;opacity:1}100%{left:84%;top:82%;opacity:0}}
 .e-anim strong{margin-top:30px}
-.animation .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+
+/* Animation theatre */
+@property --a{syntax:"<color>";inherits:true;initial-value:#12a78c}@property --b{syntax:"<color>";inherits:true;initial-value:#27c9a9}
+.theatre{position:relative;overflow:hidden;color:#fff;background:repeating-conic-gradient(from 4deg at 50% 38%,var(--a) 0 9deg,var(--b) 9deg 18deg);transition:--a .6s,--b .6s;border-bottom:3px solid var(--ink)}
+.theatre .head{margin-bottom:26px}.theatre.light{color:var(--ink)}
+.room{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);border:4px solid var(--ink);background:var(--ink);color:#fff;outline:5px solid #fff}
+.big-screen{aspect-ratio:16/9;background:#000;align-self:center}.big-screen iframe,.big-screen video,.big-screen img{display:block;width:100%;height:100%;border:0;object-fit:cover}
+.poster{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;overflow:hidden}
+.poster img{transition:transform .5s var(--ease)}.poster:hover img{transform:scale(1.03)}
+.poster .play{position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;border:4px solid var(--ink);background:var(--sun);transition:transform .25s var(--ease)}
+.poster .play::before{content:"";position:absolute;left:50%;top:50%;translate:-38% -50%;border:solid transparent;border-width:19px 0 19px 30px;border-left-color:var(--ink);width:0;height:0}
+.poster .play::after{content:none}.poster:hover .play{transform:scale(1.1)}
+.now{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(22px,2.6vw,36px)}
+.now h3{font:400 clamp(28px,3vw,42px)/1.05 var(--display);text-wrap:balance;margin:6px 0 12px}.now .meta{font-weight:600;color:var(--sun)}.now .blurb{color:#dcd8ee}
+.acts{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:24px}
+.btn-next{border:0;background:var(--sun);color:var(--ink);font:700 16px/1.3 var(--text);padding:13px 20px;text-align:left;cursor:pointer;transition:background .2s}.btn-next:hover{background:#fff}
+.acts a{font-weight:600;padding:5px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}.acts a:hover{color:var(--sun)}
+.eps{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:30px 26px;margin-top:44px}
+.eps button{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.thumb{position:relative;display:block;aspect-ratio:16/9;margin-bottom:11px;border:3px solid var(--ink);outline:3px solid #fff;background:var(--ink);transition:transform .3s var(--ease)}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}.thumb em{position:absolute;right:6px;bottom:6px;padding:1px 7px;background:var(--ink);color:#fff;font:600 14px/1.5 var(--text)}
+.eps button:hover .thumb{transform:translateY(-6px) rotate(-1deg)}.eps [aria-current] .thumb{outline:6px solid var(--sun)}.light .eps [aria-current] .thumb{outline-color:var(--rose)}
+.eps small{display:block;font-size:15px;font-weight:600}.eps b{display:block;font-weight:700;font-size:19px;line-height:1.25}
+@media(max-width:900px){.room{grid-template-columns:1fr}}
+@media(max-width:560px){.eps{grid-template-columns:1fr 1fr;gap:20px 16px}.eps b{font-size:17px}.poster .play{scale:.75}}
+.theatre .head{flex-wrap:wrap}
 .p-music{background:var(--rose);color:#fff}
 .disc{transform-origin:100px 100px;animation:spin 7s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 .vinyl{fill:var(--ink)}.groove{fill:none;stroke:#443b6b;stroke-width:2}.shine{fill:none;stroke:#8d84bd;stroke-width:4;stroke-linecap:round}.label{fill:var(--sun)}.hole{fill:var(--ink)}
