@@ -235,17 +235,19 @@
   const ad = $('.ad');
   if (ad) {
     const sl = $$('.slide-ad'), dots = $$('.ad-nav button'), lines = data.overheard || [], q = $('.ad-novel blockquote'), src = $('.ad-novel a');
-    let at = -1, k = 0, timer = 0, hold = false, seen = false;
+    let at = -1, k = 0, timer = 0, hold = false, seen = false, film = null;
     $('#ad-count').textContent = `${plural(list('animation').length, 'episode')}, out now`;
     const talk = () => { const it = lines[k++ % lines.length]; if (!it) return; q.replaceChildren(...it.say.map((t, i) => { const p = el('p', '', t); p.style.setProperty('--i', i); return p; })); src.href = `novel.html#chapter-${it.chapter}`; src.textContent = `Read Chapter ${it.chapter}`; };
-    const show = n => { at = n; if (n === 1) talk(); sl.forEach((e, i) => { e.inert = i !== n; }); ad.style.setProperty('--at', n); dots.forEach((d, i) => d.setAttribute('aria-current', i === n)); wait(); };
-    const wait = () => { clearTimeout(timer); if (!still && !hold && seen) timer = setTimeout(() => show((at + 1) % sl.length), 7000); };
+    const show = n => { at = n; if (n === 1) talk(); sl.forEach((e, i) => { e.inert = i !== n; }); ad.style.setProperty('--at', n); dots.forEach((d, i) => d.setAttribute('aria-current', i === n)); if (film && n === 0) film.restart(); run(); wait(); };
+    const run = () => { if (film) film[seen && at === 0 ? 'play' : 'pause'](); };
+    const wait = () => { clearTimeout(timer); if (!still && !hold && seen) timer = setTimeout(() => show((at + 1) % sl.length), at === 0 && film ? film.length : 7000); };
     dots.forEach((d, i) => d.addEventListener('click', () => show(i)));
     ['pointerenter', 'focusin'].forEach(n => ad.addEventListener(n, e => { if (e.pointerType === 'touch') return; hold = true; wait(); }));
     ['pointerleave', 'focusout'].forEach(n => ad.addEventListener(n, () => { hold = false; wait(); }));
     let x0 = null; ad.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
     ad.addEventListener('touchend', e => { const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 45) show((at + (d < 0 ? 1 : sl.length - 1)) % sl.length); }, { passive: true });
-    new IntersectionObserver(es => { seen = es[0].isIntersecting; ad.classList.toggle('moving', seen); wait(); }).observe(ad);
+    new IntersectionObserver(es => { seen = es[0].isIntersecting; run(); wait(); }, { threshold: .3 }).observe(ad);
+    const near = new IntersectionObserver(es => { if (!es[0].isIntersecting || !window.stickChase) return; near.disconnect(); $('.ad-fight').classList.add('staged'); film = stickChase($('.chase'), still); film.ready.then(() => { if (at === 0) { film.restart(); run(); wait(); } }); ad.film = film; }, { rootMargin: '700px' }); near.observe(ad);
     show(0);
   }
 
