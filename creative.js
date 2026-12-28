@@ -39,6 +39,14 @@
       if (it.volume && it.volume !== (list(page)[i - 1] || {}).volume) w.append(el('h3', '', it.volume));
       w.append(a);
       if (it.pdf) { const g = el('div', 'ways'), r = el('a', 'pdf', 'Read as PDF'); r.href = `#chapter-${i + 1}-pdf`; g.append(r, pdfLink(it)); w.append(g); }
+      const yt = page === 'animation' && it.url && (it.url.match(/(?:v=|youtu\.be\/)([\w-]{11})/) || [])[1];
+      if (yt) a.addEventListener('click', e => { // YouTube video: the player loads here only when asked
+        e.preventDefault();
+        const f = el('iframe'), box = el('div'), frame = el('span', 'cover wide');
+        f.src = `https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0&playsinline=1`; f.title = it.title; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin';
+        f.style.cssText = 'width:100%;height:100%;border:0;display:block';
+        frame.append(f); box.append(frame, ...[...a.children].slice(1)); a.replaceWith(box); f.focus();
+      });
       if (page === 'animation' && it.file) a.addEventListener('click', e => { // own video file: plays here on the page
         e.preventDefault();
         const v = el('video'), box = el('div'), frame = el('span', 'cover wide');
