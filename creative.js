@@ -29,7 +29,7 @@
   const pdfLink = it => { const a = el('a', 'pdf', 'Download PDF'); a.href = it.pdf; a.setAttribute('download', ''); a.setAttribute('aria-label', `Download PDF: ${it.title}`); return a; };
   const make = PARTS[page];
   const tracks = page === 'music' ? list('music').filter(t => t.file).reverse() : []; // newest first
-  if (make && list(page).length && !tracks.length) {
+  if (make && list(page).length && !tracks.length && page !== 'animation') {
     $('.count').textContent = plural(list(page).length, unit(page));
     const w = el('div', make[0]);
     list(page).forEach((it, i) => {
@@ -39,23 +39,49 @@
       if (it.volume && it.volume !== (list(page)[i - 1] || {}).volume) w.append(el('h3', '', it.volume));
       w.append(a);
       if (it.pdf) { const g = el('div', 'ways'), r = el('a', 'pdf', 'Read as PDF'); r.href = `#chapter-${i + 1}-pdf`; g.append(r, pdfLink(it)); w.append(g); }
-      const yt = page === 'animation' && it.url && (it.url.match(/(?:v=|youtu\.be\/)([\w-]{11})/) || [])[1];
-      if (yt) a.addEventListener('click', e => { // YouTube video: the player loads here only when asked
-        e.preventDefault();
-        const f = el('iframe'), box = el('div'), frame = el('span', 'cover wide');
-        f.src = `https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&rel=0&playsinline=1`; f.title = it.title; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin';
-        f.style.cssText = 'width:100%;height:100%;border:0;display:block';
-        frame.append(f); box.append(frame, ...[...a.children].slice(1)); a.replaceWith(box); f.focus();
-      });
-      if (page === 'animation' && it.file) a.addEventListener('click', e => { // own video file: plays here on the page
-        e.preventDefault();
-        const v = el('video'), box = el('div'), frame = el('span', 'cover wide');
-        v.src = it.file; v.poster = it.cover || ''; v.controls = v.autoplay = v.playsInline = true;
-        v.addEventListener('play', () => $$('video').forEach(o => o !== v && o.pause()));
-        frame.append(v); box.append(frame, ...[...a.children].slice(1)); a.replaceWith(box); v.focus();
-      });
     });
     $('.body').replaceChildren(w);
+  }
+
+  /* ---------- Animation theatre: one big screen, a strip of episodes, and the section takes each episode's colours ---------- */
+  if (page === 'animation' && list('animation').length) {
+    const eps = list('animation'), sec = $('.block'), info = data.animationInfo || {};
+    const idOf = it => (String(it.url).match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/) || [])[1];
+    const pic = it => it.cover || (idOf(it) ? `https://i.ytimg.com/vi/${idOf(it)}/hqdefault.jpg` : '');
+    const img = it => { const m = el('img'); m.src = pic(it); m.alt = ''; m.decoding = 'async'; return m; };
+    sec.classList.add('theatre');
+    if (info.title) $('.head h2').textContent = info.title;
+    $('.count').textContent = [info.season, plural(eps.length, 'episode')].filter(Boolean).join(', ');
+    const scr = el('div', 'big-screen'), say = el('div', 'now'), h = el('h3'), meta = el('p', 'meta'), blurb = el('p', 'blurb'), acts = el('div', 'acts'), next = el('button', 'btn-next'), strip = el('ol', 'eps');
+    next.type = 'button'; say.setAttribute('aria-live', 'polite');
+    let at = 0;
+    const play = () => {
+      const it = eps[at], id = idOf(it), n = el(id ? 'iframe' : 'video');
+      if (id) { n.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`; n.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; n.allowFullscreen = true; n.referrerPolicy = 'strict-origin-when-cross-origin'; }
+      else { n.src = it.file; n.poster = pic(it); n.controls = n.autoplay = n.playsInline = true; }
+      n.title = it.title; scr.replaceChildren(n); n.focus();
+    };
+    const show = (i, start) => {
+      at = i; const it = eps[i], b = el('button', 'poster');
+      sec.style.setProperty('--a', (it.colors || [])[0] || '#12a78c'); sec.style.setProperty('--b', (it.colors || [])[1] || '#27c9a9');
+      sec.classList.toggle('light', !!it.light);
+      b.type = 'button'; b.setAttribute('aria-label', `Play ${it.title}`); b.append(img(it), el('i', 'play')); b.addEventListener('click', play); scr.replaceChildren(b);
+      h.textContent = it.title; meta.textContent = [`Episode ${i + 1}`, it.time].filter(Boolean).join(', '); blurb.textContent = it.blurb || it.note || '';
+      next.textContent = i + 1 < eps.length ? `Next: ${eps[i + 1].title}` : 'Back to episode 1';
+      [...strip.children].forEach((li, k) => { const q = li.firstChild; if (k === i) q.setAttribute('aria-current', 'true'); else q.removeAttribute('aria-current'); });
+      if (start) { play(); const r = scr.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight) window.scrollTo({ top: scrollY + r.top - 90, behavior: still ? 'auto' : 'smooth' }); }
+    };
+    eps.forEach((it, i) => {
+      const li = el('li'), b = el('button'), c = el('span', 'thumb'); b.type = 'button';
+      c.append(img(it)); if (it.time) c.append(el('em', '', it.time));
+      b.append(c, el('small', '', `Episode ${i + 1}`), el('b', '', it.title)); b.addEventListener('click', () => show(i, true)); li.append(b); strip.append(li);
+    });
+    next.addEventListener('click', () => show((at + 1) % eps.length, true));
+    acts.append(next);
+    for (const [label, url] of info.links || []) { const a = el('a', '', label); a.href = url; a.target = '_blank'; a.rel = 'noopener'; acts.append(a); }
+    say.append(meta, h, blurb, acts);
+    const room = el('div', 'room'); room.append(scr, say);
+    $('.body').replaceChildren(room, strip); show(0);
   }
 
   /* ---------- Music player ---------- */
