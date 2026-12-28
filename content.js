@@ -3160,6 +3160,1477 @@ Then Devraj shifted along the bench a little, making room for Ayaan on the folde
 They sat there until the next train came in.
 
 Through the bars of the locked gate, away at the far end of the platform, Devraj Vardhan’s walking stick stood by itself.` },
+    { volume: 'Volume 1: The Lantern Academy', title: 'The Price of a Name', pdf: 'assets/novel/the-seventh-road-chapter-4.pdf', text: `At nineteen minutes past six on Thursday evening Ayaan was asked to take his father’s name off a piece of paper.
+
+The young man who asked him had a very good opinion of Sonam Rai.
+
+“She can do it in about ten seconds,” he said.
+
+“I’m sure she can.”
+
+“Without leaving a mark also.”
+
+“Would you like to come back when she’s here?”
+
+“When’s that?”
+
+“She’s next on duty after her brother’s wedding.”
+
+The young man looked at the clock.
+
+Since taking charge of the photocopy shop at six, Ayaan had sold a sheet of brown paper, lent somebody a pair of scissors which he was beginning to think he ought to have taken a deposit on, and done a considerable amount of damage to a photograph of the junior hockey team.
+
+He put the photograph aside.
+
+“Show me.”
+
+The young man unfolded a sheet of foolscap on the counter. He had come up the hill in a hurry. A dark triangle of sweat showed through the front of his pale blue shirt.
+
+“There. Where she’s put the pencil.”
+
+He moved a finger.
+
+*Loss of sealed property in transit*
+
+Below that, in smaller type, inside a long thin pencil loop, it said *The case of Arvind Rathore*.
+
+Ayaan was glad of the counter. He could do what he liked with his hands down there.
+
+“Just that line?”
+
+“Please. Keep the space. They have to write something in it.”
+
+“How many?”
+
+“Forty. Both sides. Staple one to each of these.”
+
+He dumped a packet of green forms beside the machine.
+
+“And I’ll need a bill, bhai. Last time I went back without a bill she made me come all the way up here for it and you know what they’re charging for petrol.”
+
+“Who’s she?”
+
+“Farida Ali. From the roadways union. Will you be long?”
+
+“Ten minutes.”
+
+“Lovely. Where do you get those things with the potato inside?”
+
+“Down the steps, turn right. Ask him to wrap them separately or he’ll put both in the same leaf.”
+
+The young man thanked him and went out.
+
+Ayaan turned the sheet over.
+
+There was a drawing of a bus.
+
+For quite a long time he stood looking at the drawing, taking in such useful particulars as the position of the spare wheel and the provision of a folding seat beside the driver for a second man on long journeys.
+
+Then the three girls who’d been waiting behind the young man decided he must be free.
+
+One of them wanted to know what he’d done with the hockey team. He’d seen Farida Ali’s name for the first time that afternoon with his left ear pressed to the counter in Records.
+
+“You can come round this side, you know,” the clerk had said.
+
+Ayaan had straightened up too quickly and struck the top of his head on the little window.
+
+At nine he’d learnt to get the file number out before this man could slide that window shut. It had never occurred to him that the man might let him in.
+
+“You let people come round?”
+
+“For the book, certainly.”
+
+“How long have you been letting people come round?”
+
+The clerk thought.
+
+“I came here in ’ninety-eight.”
+
+The door at the end of the counter was waist high and swung both ways. There was a kettle behind it, a damp newspaper spread out to dry on a chair and, on the wall out of sight of the public, a photograph of a handsome young man astride a large red motorbike.
+
+It was the clerk. Ayaan recognised the hands.
+
+“Mind your elbow,” the clerk said.
+
+There was tea in the cup.
+
+The daybook went back to the first of April. He’d asked for the previous volume and been told to finish this one first. By the second week of May he’d got the hang of running a fingernail down the column of file numbers, pausing only at the long ones with a stroke in the middle.
+
+He found his father on the last page.
+
+At ten past three, while Ayaan was asleep in the infirmary with his mouth open and a cold pack on his hip, a woman called Farida Ali had signed for his father’s file. Eleven minutes later she’d signed it back in.
+
+He checked the clock. It was four.
+
+“Did you see which way she went?”
+
+“Downstairs, I imagine.”
+
+“Does she come here often?”
+
+“Every year when they do the hill drivers. You’ve missed her, I’m afraid.”
+
+“Is she a Wayfarer?”
+
+“Used to be.”
+
+“Then how did she get to read it?”
+
+“She’s in it, Rathore. She can read the pages with her name on them.”
+
+He got out his phone.
+
+“No photographs, please.”
+
+“Can I write it down?”
+
+“You can write down anything you could have remembered if you’d been blessed with a better head.”
+
+He borrowed the clerk’s pencil.
+
+On the way out, with his hand on the swinging door, he’d asked how long you could have a report for once you got your licence.
+
+“Until half past four.”
+
+“And if you haven’t finished?”
+
+“Come back in the morning. We’ll keep your place.”
+
+He’d gone down the stairs thinking about a slip of paper sticking out of a file overnight to mark the place where he, Ayaan Rathore, had got to.
+
+He’d been looking forward to telling Mira that.
+
+Now, under the girls’ hostel stairs, he read the front of the sheet.
+
+*You are carrying a sealed leather satchel from the district office at Nerava to the river depot. At the junction you are joined by a senior officer of the Passage. You have met him on two previous occasions. He knows you by name.*
+
+*It is raining heavily. The officer asks you to come down from the bus to identify an item of luggage.*
+
+*What do you take with you?*
+
+Below the question were four empty lines.
+
+He went over the page again. There was nothing else. A bus with its roof off, drawn from above. Two doors, a narrow gangway, a long seat across the back.
+
+He’d known about the rain.
+
+He read the sheet once more, then opened the long drawer under the till and found a strip of white paper about the right width.
+
+It took him three goes to get the strip to lie still when he lowered the lid. On the first copy the tail of the R in Rathore showed underneath it. On the second there was a fine black line where he’d folded the end over to give himself something to hold.
+
+On the third his father came away clean.
+
+He keyed in thirty-nine.
+
+Halfway through, his phone rang.
+
+“How are you getting on?” Sonam asked.
+
+“Fine. How much is both sides?”
+
+“Three. Have you sold anything?”
+
+“A hundred and twenty rupees’ worth.”
+
+There was a brief silence.
+
+“Have you got a fellow there in a blue shirt?”
+
+“He’s gone for bondas.”
+
+“Get the money before you give him the bill.”
+
+“Right.”
+
+“Has my cousin been?”
+
+“No.”
+
+“Good. You know how you said you were fine?”
+
+“Yes.”
+
+“You’re doing that thing with your voice.”
+
+“What thing?”
+
+“Where you sound exactly like the person you’re talking to.”
+
+Once, taking a visiting choir round Lantern, he’d got all the way to the bell tower in a beautiful low contralto.
+
+“Did you know what he was bringing up?” he asked.
+
+“Has he brought the one about your father?”
+
+“Yes.”
+
+“Last time he came up it was a fire in a tunnel. They do a different one each night. Ayaan, I wouldn’t have asked you.”
+
+“I know. Where do they do it?”
+
+“The old wool hall. Down by the bus stand.”
+
+“Can anybody go?”
+
+“If you pay, I suppose. My father went when he got his minibus. Why?”
+
+He could see the young man coming back up the steps with a newspaper parcel in each hand.
+
+“I’ll tell you when you get back.”
+
+“Listen. If you want to shut early, pull the shutter down hard on the right. The left’ll come by itself.”
+
+“You needn’t lose money.”
+
+“I’m standing in front of a man who says I can have a refund if I bring him a signed letter from my brother explaining why he’s getting married. I’d quite like to hear about somebody having a good evening.”
+
+The young man set a parcel down in front of Ayaan.
+
+“He says this one’s yours. He says you’re getting thin.”
+
+“He’s been saying that since I was six.”
+
+“Must be fond of you.”
+
+“I owe him for most of August.”
+
+Ayaan finished stapling, made out the bill and kept a thumb on it until the money was in the till. The young man inspected the first copy.
+
+“Lovely job.”
+
+“Why does she want the name off?”
+
+“Oh, the old hands know that one. Soon as they see the name they’ll tell the whole room how he did it.”
+
+When he was small, Ayaan had been rather proud of the way a whole table of drivers at the tea stall would break off in the middle of a story to ask him how he was doing at school.
+
+It had taken him years to notice that nobody waited for the answer.
+
+“How did he do it?”
+
+“Come and see. You studying up here?”
+
+“Yes.”
+
+“Bring your card. Half price for students.”
+
+The young man folded the original and slipped it into his breast pocket.
+
+“Eight fifteen. Get there a bit early if you want a go on the bus.”
+
+✦
+
+At seven o’clock a girl came in to get a copy of her birth certificate reduced to the size of a playing card. At seven ten the scissors came back. At a quarter past, Kabir arrived with a steel plate under an upturned steel plate and his hands done up like a pair of boxing gloves.
+
+“Don’t ask me to take the top off,” he said. “It took two people to get it on.”
+
+Underneath were three chapatis, a helping of cabbage, two green chillies and a small glazed bowl of kheer sunk into the middle of the cabbage.
+
+“Mrs Roy?”
+
+“Ravi. His mother thinks you’re in bed.”
+
+“Why would she think that?”
+
+“I may have given her to understand that you were in bed.”
+
+Ayaan pulled up the spare stool with his foot. Kabir sat down sideways on it. Everybody sat sideways on that stool once they’d tried to get up off it facing forwards.
+
+“How’s sir?” Ayaan asked.
+
+“Got his stick back. Got his knee strapped up. Got the sister in quite a temper by asking her to go down on the floor with him and look at the bottom of a bench.”
+
+“She didn’t go?”
+
+“She got a mirror out of the bathroom. He wants you to come up after breakfast and show him where you found the nut. She’s got a woman in that bed now.”
+
+“Anything else?”
+
+“He says you snore.”
+
+“He was talking in his sleep.”
+
+“What did he say?”
+
+“‘I’ll have the other two fried.’”
+
+Kabir considered this.
+
+“Could’ve been dreaming about us.”
+
+Ayaan divided the kheer with the edge of his spoon. He’d thought he could get the whole story out easily enough if he kept busy with the food. In the event he got as far as the woman in Records and had to wait for Kabir to stop trying to pick up a chilli.
+
+“Here,” he said, and held it by the stalk while Kabir took a bite.
+
+By the time he’d finished, the other boy had gone quite still.
+
+“What?” Ayaan said.
+
+“I’ve done it.”
+
+“Done what?”
+
+“The bus.”
+
+A girl on the stairs above them dropped something heavy. They listened to it bounce all the way down and roll past the open door. It was a perfectly good onion.
+
+“When?”
+
+“Last summer. My uncle put me on the night service for six weeks. You’ve got to do the course if you want to take registered bags.”
+
+“You never told me.”
+
+“I told you about the night service. You sent me that picture of the dog sitting in the driver’s seat.”
+
+“About my father, Kabir.”
+
+“I know what you meant.”
+
+Somebody came down the steps, picked up the onion and went back up.
+
+“Did you get the one with his name on?”
+
+“No. She told us at the end.”
+
+“And?”
+
+“And I went out and was sick behind a bus.”
+
+Ayaan put his spoon down.
+
+“Sorry,” Kabir said. “I’d worked all night. I’d had two plates of chow mein at four in the morning. It may have had very little to do with your father.”
+
+“Was she there?”
+
+“Yes. She takes the class herself.”
+
+“No. Was she there when he did it?”
+
+Kabir looked at him.
+
+“Yes.”
+
+All afternoon he’d been hoping to find somebody who’d been there. For a moment he’d have given a good deal to hear Kabir say she’d been at home with a cold.
+
+He’d often thought about what he’d do if he met somebody who’d been there. He’d imagined meeting them at a desk, mostly. He’d have his page with him, in the stiff plastic folder he kept it in. There were three places where a line ran out at the right-hand edge and didn’t come back on the left. He’d start with those.
+
+He had never imagined having to buy a ticket.
+
+“What did he do to her?”
+
+“Do you want me to tell you?”
+
+“Yes.”
+
+“Broke her arm.”
+
+“By accident?”
+
+“She said he did it to get the bag.”
+
+Ayaan looked down at the cabbage. A thin blue vein of ink ran along the side of his thumb where he’d tried the ballpoint before writing out the bill.
+
+“How?”
+
+“I’ll come with you.”
+
+“How did he break it?”
+
+“I can’t show you with these on.”
+
+“You could use words, yaar.”
+
+Kabir got up and pulled the shutter down to the level of his shoulders. He pushed his stool against the handle to keep the shutter from coming all the way down.
+
+“Give me your arm,” he said.
+
+Ayaan did.
+
+“No, your left.”
+
+He drew Ayaan’s forearm across the counter, palm up, until the elbow was just clear of the edge. With the heel of one bandaged hand he touched the inside of the joint. The other he laid very gently on Ayaan’s wrist.
+
+“Here,” he said. “On the sill of the bus window.”
+
+Ayaan took his arm back.
+
+Out in the passage two girls were deciding whether the shop was shut. One of them bent double and looked in.
+
+“Five minutes,” Kabir said.
+
+They went away.
+
+“Did you think I’d go and break hers?” Ayaan asked.
+
+“No.”
+
+“Then why didn’t you tell me?”
+
+“Because we were going back to school on the Monday. We’d got those rooms at the end with the balcony. I’d got a pan, you’d got a stove. We were going to make omelettes.”
+
+Ayaan waited.
+
+“I wanted to have my omelette,” Kabir said.
+
+They’d eaten on the balcony sitting on a trunk, with the pan between them and a folded towel under it to protect the paint. Kabir had bought twelve eggs on the way up and broken eight against the buckle of his bag. It had been a very large omelette.
+
+Ayaan had enjoyed it thoroughly.
+
+He got up and pushed the shutter back.
+
+The two girls wanted their admission forms stapled together. He did them for nothing.
+
+“Where’s Mira?” he asked when they’d gone.
+
+“Down at the baths. She’s trying to get the black off her face before her mother rings.”
+
+“Does she know?”
+
+“No.”
+
+“Go and get her, will you?”
+
+“Right.”
+
+Kabir picked up the plates.
+
+“Leave those. I’m still eating.”
+
+He put them down again. At the door he stopped.
+
+“Do you want me to come back?”
+
+Ayaan wanted, quite badly, to let him go all the way down to the baths wondering.
+
+“Yes,” he said. “I’ve got to get the shutter down.”
+
+✦
+
+Sonam got back at ten to eight. She’d got enough of a refund to buy half a kilo of cashews for the wedding and a signed statement from the booking clerk to the effect that she’d never get another.
+
+“Go,” she said. “You’ve got time to go through the bazaar.”
+
+Ayaan gave her the cake of soap he’d bought on the way up and went out to join the other two.
+
+For the first time in days the sky had cleared. The red light of the hotel sign lay in the wet wheel ruts and along the backs of the fish on the ice outside the fishmonger’s. Men in vests stood up on the roofs turning television aerials a few inches at a time to a great deal of conflicting advice from below. Somewhere up the hill a wedding band had got the first six bars of a song right and was having them again while the going was good.
+
+At the corner where the buses turned, Mira bought a paper cone of hot peanuts and a pair of blue plastic hair slides with miniature fried eggs on them.
+
+“My niece,” she said when Ayaan looked at her.
+
+“You haven’t got a niece.”
+
+“I might have one day.”
+
+She slid one into her hair just above her ear. The other she offered to Kabir, who bent his head to let her put it in.
+
+“Did he tell you?” Ayaan asked.
+
+“Yes.”
+
+“And?”
+
+“I’m trying to think how many things I know about you that he doesn’t.”
+
+“Got very far?”
+
+“I’m up to the time you went to the fancy dress as a table.”
+
+“I know about the table,” Kabir said.
+
+“You know about the table. You don’t know who was underneath it with him.”
+
+They walked a few yards in silence.
+
+“Arre, come on,” Kabir said.
+
+In spite of himself Ayaan laughed.
+
+The wool hall stood at the bottom of the old town, where the hill gave up so abruptly that you could go in off the road through the clock tower and come out at street level three floors down.
+
+They came in at the bottom between two enormous wooden scales. A smell of warm sheep had survived fifteen years of public meetings, roller skating and, for a brief period during which the municipality had a great deal of money, indoor tennis.
+
+On the old auction floor stood the front half of a bus.
+
+The back half, according to the young man from the shop, was in use as a smoking room at the depot in Upper Kedar.
+
+![The front half of an old bus on the wool hall’s auction floor, with steps up into its open back](assets/novel/half-bus.jpg)
+
+“Twenty each with your cards. Keep your tickets if you’re coming back tomorrow for the hill start.”
+
+He waved them through.
+
+In the steep benches where the wool buyers used to sit, thirty or forty men and women in various shades of roadways blue were filling in the green forms on their knees. Down on the floor a stout woman in a printed cotton kurta was fitting a windscreen wiper to the bus.
+
+She had the blade between her teeth.
+
+Ayaan knew her.
+
+It came as such a relief that he sat down on the nearest bench and watched her struggle with the spring. She was the woman who did the road conditions on the local news in winter. She’d stand in a borrowed pair of gumboots in the middle of a landslide and explain, with great patience, why the man in the small white car behind her was going to have to go all the way back to Kedar in reverse.
+
+He’d always liked her.
+
+“Is that her?” he asked, just to be sure.
+
+Kabir nodded.
+
+“Good evening,” she said, when she had the wiper on. “How many of you have brought the rule book?”
+
+A fair number of hands went up.
+
+“Good. Will one of you put it under this wheel?”
+
+The bus rocked when she got in.
+
+Wooden steps led up into the open back, just behind the third row of seats. The passenger door was on the left, towards the clock tower. On the side nearest Ayaan the driver had a door of his own.
+
+She put the lights on. The wiper made a slow, dry journey across the glass.
+
+“Wonderful. Last night that opened the door.”
+
+She got out with a microphone.
+
+“Right. You’ve all had a chance to read it. What are you taking down with you?”
+
+“The bag,” said a dozen people.
+
+“The keys,” somebody said.
+
+“Your conductor.”
+
+“My conductor,” said a man in the front row, “would be down there already finding out if there’s any money in it.”
+
+Ayaan felt a hand on his sleeve. Mira passed him a green form with the question sheet on top. Somebody had drawn a moustache on the bus.
+
+“Where’d you get this?”
+
+“Man at the door.”
+
+“I made these.”
+
+“I know. You’ve put your thumb on every one.”
+
+There was a black oval where he’d held the corner flat.
+
+“Anybody taking a passenger down?” Farida asked.
+
+Nobody was.
+
+“Let’s find out how you get on. I need a courier. Who’s got something expensive on that they’d like to take off?”
+
+Ayaan’s hand went up.
+
+“Lad in the red jacket. Come along.”
+
+He’d got one foot down on the next tier when Mira caught the back of his belt.
+
+“Are you going to tell her who you are?”
+
+“Yes.”
+
+“When?”
+
+He looked back at her.
+
+“Before she tells me anything she wouldn’t want me to know.”
+
+Mira let go.
+
+On the floor the light was considerably brighter than he’d expected. He could make out the fried egg in Kabir’s hair and very little of the head it was attached to.
+
+“Anything in your pockets that’ll hurt you if you land on it?”
+
+He took out his phone, his keys, Sonam’s ballpoint, his loose change and his father’s compass. The young man from the photocopy shop held out a saucer for them.
+
+“Watch?”
+
+“No, ma’am.”
+
+“Any injuries?”
+
+He started at the bottom and worked up.
+
+By the time he got to the chin she’d put the microphone down.
+
+“Menon still teaching holds at Lantern?”
+
+“Yes, ma’am.”
+
+“Good. You’ll know when to let go.”
+
+She handed him a leather satchel the size of a school atlas. A yellow cord held the flap shut, its ends pressed together in a disc of soft lead.
+
+She showed him both sides of the disc. A wheel on one face. On the other a clean impression of the number eight.
+
+![A leather satchel, its cord held by a lead seal stamped with an eight](assets/novel/lead-seal.jpg)
+
+“Pawan, give him a wave.”
+
+The young man raised the saucer. Ayaan’s keys slid off.
+
+“That’s your driver,” Farida said as Pawan bent to pick them up. “He wants tea. I’ll give him a minute to get it and come back. You’ve got till the second bell. In the meantime you’re in charge of the bus. You can go anywhere you like inside the yellow line.”
+
+They’d laid blue gym mats all the way round the bus. A strip of yellow tape marked the outer edge, six feet from the wheels.
+
+“Outside the line you’re safe. Inside it we play rough. Two taps and we stop. Happy?”
+
+He nodded.
+
+“Job?”
+
+“Get the bag to the river depot.”
+
+“In what condition?”
+
+“Seal intact.”
+
+“And if that becomes difficult?”
+
+He’d had this one in class.
+
+“Come home in whatever condition you can manage.”
+
+“Good. We’ve got a boy from Lantern, everybody. We can have the blinds up.”
+
+There was a cheer. Pawan put the saucer on the timekeeper’s table, climbed into the driving seat and pulled a cord. The bamboo blinds on both sides flew up, rolling themselves into tight brown sausages against the roof.
+
+Six people sat looking out.
+
+There was a woman with a pot of marigolds in her lap. A man asleep against the window with his mouth open. Two girls in the blue coats of apprentice mechanics sharing a set of earphones. A thin, elderly man in a woollen cap. And in the seat immediately behind the driver, a big fellow with a wrestler’s ears, peeling the cellophane off a packet of biscuits.
+
+Ayaan went up the back steps and sat beside the big fellow.
+
+“Have one,” the man said.
+
+“Thanks.”
+
+“Don’t get any crumbs on the seat. We have to give this back.”
+
+Farida rang a bicycle bell.
+
+Pawan took the key out of the ignition, stepped down through the driver’s door and went off whistling in search of tea.
+
+Farida, in a peaked cap now, leant in at the driver’s window.
+
+“Beta, will you come down a minute? We’ve got a trunk off the roof here with two different labels.”
+
+“Which one’s ours?” he asked.
+
+“That’s what I want you to come and tell me.”
+
+“Have to wait for the driver, aunty.”
+
+“Aunty,” said the big fellow appreciatively.
+
+“By the time he comes the other bus’ll be gone.”
+
+“Where’s it going?”
+
+“Dharak.”
+
+“Let it go. We haven’t got anything for Dharak.”
+
+Somebody in the benches called out, “How do you know?”
+
+“I’ve just decided,” Ayaan said.
+
+He’d expected the laugh. What he hadn’t expected was how very difficult it was, while people were laughing at something clever you’d said, to keep from looking up to see if your friends were among them.
+
+In the time it took him to look up, the man beside him put an arm round his neck.
+
+The biscuits went everywhere.
+
+Ayaan tucked his chin. A wrist ground across his mouth. He tasted blood.
+
+He planted both feet against the steel partition behind the driver’s seat and shoved. The big man’s head hit the window hard enough to rattle the glass. His arm slackened and Ayaan slipped backwards into the aisle.
+
+The woman with the marigolds lifted her feet to let him go by.
+
+Farida blew her whistle.
+
+“Both all right?”
+
+They nodded.
+
+“Carry on.”
+
+He’d lost the biscuit. He still had the bag.
+
+Through the windscreen he saw Farida hurrying round the bonnet to cut him off at the passenger door. He scrambled out the open back with the big man at his heels.
+
+He missed the last step and went down on one knee. From the benches came a great deal of useful advice about getting up.
+
+He got up.
+
+Farida was coming down the passenger side to meet him. He ran up the driver’s side, swung in behind the wheel and pushed the lock down.
+
+In the wing mirror a pair of black boots went by, turned and went back again.
+
+He zipped the satchel inside his jacket and reached for the switch to close the passenger door.
+
+The wiper went on.
+
+“Oh, very good,” he heard Kabir say.
+
+He tried the next switch. The door folded shut just as Farida got to it.
+
+He got a knee up on the seat and turned to watch the open back.
+
+Five perfectly respectable passengers looked back at him. The big man had disappeared.
+
+The one in the woollen cap pointed at the wing mirror.
+
+There was Pawan in front of the tea stall, a steel tumbler of tea in his hand, just outside the yellow line. He was looking towards the back steps.
+
+Ayaan slapped the side of the bus.
+
+“Here!”
+
+He pulled the lock up. Pawan turned, saw him and came running across the mat.
+
+Pawan had the door halfway open when the big man came up from behind the front wheel. There was a flurry of pale blue at the window. Then the man got a handful of Ayaan’s jacket and took him clean out of the bus.
+
+For a horrible second his foot caught between two pedals.
+
+Then his boot came free and he was sliding down the man’s shirt front with the zip cutting into his throat. He hooked a leg round the man’s knee. They hit the mat together, Ayaan’s shoulder first.
+
+The bicycle bell rang a second time.
+
+For several breaths neither of them moved.
+
+“Yaar,” said the big man at last, “what have you got in there?”
+
+“Bag.”
+
+“Feels like a sewing machine.”
+
+He rolled off and sat up.
+
+Ayaan got the zip down with some difficulty.
+
+The bag was still there. The cord was tight across the flap. He turned the lead disc over. There was a small wheel stamped in dust on the front of his shirt.
+
+“Eight,” he said, holding it up.
+
+The benches broke into applause. Up near the back somebody was producing a piercing whistle at a pitch very few people in Ayaan’s experience could sustain for long.
+
+Mira had once kept it up for three stops on a tram to see if she could get a man to put his headphones back on.
+
+Farida gave him a hand up.
+
+“Let’s have a look at you.”
+
+She took a clean handkerchief out of her pocket. Ayaan dabbed at his lip and looked at the blood.
+
+“Sorry,” the big man said. “I went high.”
+
+“I went a bit hard on the window.”
+
+“Bit, he says.”
+
+They shook hands.
+
+“Did I get it there?” Ayaan asked Farida.
+
+“Your bag got there. Come round here a minute.”
+
+She went round the front of the bus, beckoning to him to follow.
+
+Pawan lay on the floor by the front wheel, his eyes shut, one arm flung out. The tumbler lay on its side a few inches from his fingers. Tea was collecting in a join between two mats.
+
+On his pale blue shirt, just over the heart, was a fat streak of red chalk.
+
+Ayaan looked at the big man’s hands.
+
+There was chalk on the outside edge of the right one.
+
+“Just before he pulled you out,” Pawan said without opening his eyes. “I got it straight across here. Then you kicked me in the ear.”
+
+“I’m sorry.”
+
+“That bit you can leave out when you tell them.”
+
+Farida handed Ayaan the microphone.
+
+“Where was Pawan when you last saw him?”
+
+“Coming back with the tea.”
+
+“Can you put him where he was?”
+
+Pawan got up. Ayaan walked him back along the side of the bus until he had the stall in the right place behind him.
+
+“There.”
+
+“Look at his feet.”
+
+Both shoes stood on the bare boards.
+
+From the benches came a long, delighted groan.
+
+“What did you say to him?”
+
+“Here,” Ayaan said.
+
+“Why did you go, Pawan?”
+
+“He was sitting four feet higher up than me. I thought he knew a safe way in.”
+
+The big man came up and stood between them.
+
+“From down there,” he said, “I couldn’t see him at all. Very decent of you to call out.”
+
+Pawan went to fetch a cloth for the tea.
+
+“Right,” she said. “Before we do it again. Young man, will you read out what you’ve got at the top of your sheet?”
+
+Ayaan bent to the microphone.
+
+“Loss of sealed property in transit.”
+
+“And what have we lost?”
+
+He could see Mira now. She had the paper on her knee, the blue pen poised over the empty line.
+
+“Our driver,” he said.
+
+“Put his name in the space, please. Pawan Gurung. He’s twenty-six. He’s got a daughter of four and he owes me a hundred rupees.”
+
+“Aunty, I gave you that on Tuesday.”
+
+“Then why haven’t you got a receipt?”
+
+There was a scramble for pens.
+
+Ayaan looked along the rows of bent heads. He’d been at some pains to get that space clean for them.
+
+“Ma’am,” he said, with his hand over the head of the microphone. “Can I have a word before you go on?”
+
+“Of course.”
+
+He told her.
+
+She had to ask him to say it again. He’d been so anxious that the microphone shouldn’t pick it up that he’d very nearly kept her from hearing it too.
+
+Then she took the microphone out of his hand.
+
+“Pawan,” she said. “Do the break now, please.”
+
+“We’ve only just started.”
+
+“I know. I want a cup of tea.”
+
+He looked at the floor.
+
+“I’ll get you a fresh one,” he said.
+
+✦
+
+There was a room under the benches where they’d once kept the good wool under lock and key. It was furnished now with a camp bed, a broken fridge and a long table laid for tea. The cups were upside down on their saucers. Through the boards overhead Ayaan could see the soles of people’s shoes.
+
+Farida shut the door.
+
+“Have you come to ask me to stop teaching this one?”
+
+“No.”
+
+“Good. I’d have said no and we’d have got off to a bad start.”
+
+She took out a chair for him.
+
+“Will you get your things before somebody walks off with them?”
+
+He went and got the saucer. Mira was waiting for him at the bottom of the steps with his ticket and the sheet of paper folded up inside it.
+
+“Do you want us?”
+
+“I don’t know yet.”
+
+“We’ll be here.”
+
+She put the heel of her hand briefly against his shoulder, the one he’d landed on.
+
+“Move that about a bit while it’s still warm.”
+
+When he got back Farida had turned two of the cups the right way up. She was trying to get the cellophane off a packet of rusks with a safety pin.
+
+“Is it all right now?” he asked.
+
+“What?”
+
+“Your arm.”
+
+“More or less. I can’t do this with it.”
+
+She held her right hand out, palm down, and turned it over as if to take change. Then she tried it with the left. The hand went round until the thumb was uppermost and stopped there.
+
+“Here,” she said. “You have a go.”
+
+He thought she meant the hand. She gave him the rusks.
+
+“I read your name in the daybook,” he said. “Up at the school.”
+
+“Oh, dear. Did you have to go through a lot of it?”
+
+“All the way from April.”
+
+“Next time start at the back.”
+
+It was such a sensible suggestion that he was obliged to spend a moment on the rusks.
+
+“I’d like to know what happened to you,” he said.
+
+“How much do you know already?”
+
+He told her about the single page, about what Kabir had seen last summer, about the circumstances under which he’d come to be in possession, briefly, of forty copies of the first paragraph.
+
+“Is that why you came up when I asked for a volunteer?”
+
+“I thought I might get to see how he did it.”
+
+“Ah.”
+
+“I’m sorry.”
+
+“I used to show them,” she said. “Then a pair of idiots tried it on the last bus home and I had to go and explain myself to a magistrate.”
+
+She pulled the pin out of the packet and closed it against the table with the ball of her thumb.
+
+“How old are you?”
+
+“Nineteen.”
+
+“I was thirty-five. I’d got a loose tooth here, at the back. See where the gold one is? I’d packed the hole with a bit of cotton wool dipped in clove oil. When I think about that night the first thing I want to do is spit.”
+
+A pair of heavy boots went up the steps overhead. Dust sifted down onto the table.
+
+“We’d been sitting at that junction for nearly an hour. There was water over the road further on. We’d got two buses in under the awning at the petrol pump, ours and the one with the children. They’d got one umbrella between them for going to the toilet. They’d come back under it two at a time and the next two would take it off them.”
+
+Ayaan could see them doing it.
+
+“Were you going to the same place?”
+
+“As far as the river, yes. We were carrying the bags for both buses. Post, pay packets, two tins of film for a cinema downriver. You’d have had a job finding a seat for a passenger.”
+
+“And Papa was on the other bus?”
+
+“He was when I first saw him. Standing on the step with one foot in the wet, peeling the paper off a bar of soap.”
+
+“What sort of soap?”
+
+She looked at him.
+
+“Sorry,” he said. “Go on.”
+
+“It was the brown stuff in the blue paper. He was going to rub it on the inside of the windscreen to keep it clear.”
+
+He’d forgotten you could do that. There used to be half a cake in the glove box of the old jeep, with three of his mother’s hairpins stuck in it.
+
+“I knew him a bit. He’d come out with us twice from the district office. The second time he brought his own lunch because he’d found out what they gave you at the depot. He was very nice to me on both occasions.”
+
+She said it firmly, as though she’d had trouble getting people to accept it.
+
+“He came round to my window. Would I come down and have a look at a trunk? I said I’d got a bad tooth and if he brought the trunk round to my side I’d look at it through the glass.”
+
+In the hall somebody gave the bicycle bell an experimental ring.
+
+“He laughed. Then he said, ‘Farida, I need that brown bag you’ve got under your feet.’ Just like that. I thought he’d got the order for it. I picked it up and held my hand out for the chit.”
+
+She rested her left forearm on the edge of the table.
+
+“He took my wrist and pulled. I came up out of my seat and hit the glass. I had the loop of the bag over this wrist. I’d put it there to leave my fingers free. He got the bag through the window and he couldn’t get it off my hand.”
+
+Ayaan looked at the white cloth on the table. Somebody had put a great deal of work into the edging, a row of open yellow flowers with a knot of brown thread in the middle of each.
+
+“I told him to wait. I could get it off if he’d let me get my other hand out. I’d got my shoulder up against the bit of glass that doesn’t slide.”
+
+She paused.
+
+“He heard me. He said he couldn’t wait.”
+
+She put her right hand across her left, just below the elbow. For an instant he saw Kabir’s white bandages against the dark wood of the counter.
+
+“Then he put his weight on it.”
+
+Ayaan had thought he’d want to know if there’d been a noise.
+
+It turned out he was perfectly happy never to know.
+
+He was still looking at the flowers when he heard himself say, “He must have thought you were going to pull it back in.”
+
+“I was going to pull it back in.”
+
+He looked up.
+
+“It was my bag,” she said.
+
+“Yes.”
+
+He felt his face go hot. He’d got as far as bringing a woman back to the night somebody broke her arm and within half a minute he’d started in on her about the difficulties the fellow had been having.
+
+“I’m sorry, Farida ma’am.”
+
+She nodded. For a while the two of them listened to the boots going up and down.
+
+“Where was your driver?”
+
+“Coming round the front with a wheel spanner. I imagine that’s why he couldn’t wait.”
+
+“Did he get him?”
+
+“No. My driver got me down out of the bus. He made a sling out of my dupatta and put me in the office at the pump. I was making a terrible row. There was a man in there trying to do his accounts.”
+
+She rubbed the place on her wrist where the loop had been.
+
+“By the time I got my breath back the other bus was gone.”
+
+“And yours?”
+
+“Still there in the morning. Somebody had to come out from the depot to drive it back.”
+
+“Did he get the bag?”
+
+“Yes.”
+
+“What was in it?”
+
+“Registered post for the river depot.”
+
+“Money?”
+
+“The money went in a steel box. That bag had a single article in it. I weighed it myself at the office. Hundred and eighty grams.”
+
+She took a piece of rusk, broke it and dropped the two halves back on the plate.
+
+“You’ll want to know who sent it. I’ve got a number for you if you’ve got a pen.”
+
+He took Sonam’s ballpoint off the saucer and turned the bus drawing over. She dictated a long string of figures in pairs, without once having to stop and think. He wrote them on the empty line above the question.
+
+“Will they still have the book?”
+
+“At the district office in Nerava? They had it in March. I got as far as looking at it through the wire. Apparently you have to be the sender or the addressee.”
+
+“Or?”
+
+“Or you have to know a better class of people than I do.”
+
+Pawan came in backwards with a tray. He pushed the door shut with his heel, set a pot of tea between them and took a rusk.
+
+“Five minutes,” he said.
+
+“Give them ten.”
+
+“They’ve gone out for cigarettes. If you give them ten they’ll go up to the hotel and order dinner.”
+
+“All right, five.”
+
+He glanced at Ayaan. On the pale blue shirt there was a wet patch where he’d washed the chalk out. He’d missed a bit right up against the seam of the pocket.
+
+“Your friends are saving your seat,” he said and went out.
+
+Ayaan took a long drink of tea. The hot edge of the cup hurt his lip.
+
+“Why do you go back and read the report every year?”
+
+“I put in for a correction every year. I like to see if they’ve made it.”
+
+“Have they?”
+
+“No.”
+
+“About your arm?”
+
+“Good heavens, no. I’ve got half a page to myself. They’ve even got the tooth in.”
+
+She put the lid back on the pot. It sat slightly crooked. She turned it through half a circle and it dropped into place.
+
+“Your father was supposed to have driven that bus away himself. Did you know that?”
+
+“No.”
+
+“Well. That’s what I’d like them to take out.”
+
+“Why?”
+
+“Because the man at the pump saw my driver get in behind the wheel.”
+
+Ayaan waited.
+
+“The pump fellow came back into the office to tell me. He was put out because we’d left our bus right up against the pump and he couldn’t get at the diesel. He wanted to know when my fellow would be back to move it.”
+
+“When did he come back?”
+
+Farida looked towards the door.
+
+“Will you do me a favour? Will you let me find out how much of this I can tell you?”
+
+It was such a familiar point in a conversation that he’d begun to thank her and get up before he realised what she meant.
+
+“Who are you going to ask?”
+
+She called out, “Pawan!”
+
+The door opened at once.
+
+“Were you listening?”
+
+“Yes.”
+
+“Well?”
+
+“Does he know about me?”
+
+“No.”
+
+“Right. Give us a minute, aunty.”
+
+She got up. On her way out she took the rusk out of his hand.
+
+“You’ve had six,” she said.
+
+✦
+
+Pawan came over to the table and poured what was left in the pot into Farida’s cup.
+
+“Do you still want to know when he came back?”
+
+“No,” Ayaan said.
+
+“Good.”
+
+He sat down.
+
+“My father’s name is Madan Gurung. He was thirty-eight. He had two daughters and a son. If you’re going to ask me what he was doing driving your father’s bus, we’ve been trying to find out since I was in ninth standard.”
+
+Outside, Farida had got them all back into their seats. She was asking a woman from the night service to take charge of the satchel. The loudspeaker was bolted to the other side of the wall. The teaspoon in Pawan’s cup rattled when she spoke.
+
+“Did you know who I was up at the shop?” Ayaan asked.
+
+“No. Aunty told me while the kettle was on. If I’d known I’d have had a good look at you.”
+
+“You’re having one now.”
+
+“Yes.”
+
+Ayaan let him.
+
+Funny the things you could get completely wrong. He’d been feeling sorry for the small boy in the wet at the petrol pump, waiting to be taken across to the toilet. He’d had no difficulty whatever imagining what it must have been like for Farida in that office with the man trying to do his accounts.
+
+He’d given very little thought to where a man might have been expected for dinner after he’d moved his bus.
+
+“Have you got the same page as me?” Pawan asked.
+
+“I don’t know. What does yours say?”
+
+“We haven’t got one. That’s why I’m asking.”
+
+“Oh.”
+
+“According to the depot he got out of a vehicle on duty, left the keys in it and went away. My mother had to go to the district office for his last month’s pay. They’d taken out the cost of sending that other driver down.”
+
+“They can’t do that.”
+
+“They can. There was a boy in the office who showed her how they did it.”
+
+Ayaan touched the tender place inside his lip with his tongue.
+
+“Did the man at the pump tell the inquiry?”
+
+“He told the police. By the time the Passage got round to holding an inquiry the pump had changed hands. Farida aunty’s got a copy of what he said. Every year she takes it in and they write something very decent back to her about how she couldn’t possibly have seen the other bus from where she was sitting.”
+
+“But she’s got the man’s statement.”
+
+“Yes,” said Pawan. “If you’re going to do this you’ll have to get used to having the first bit of the conversation quite a few times.”
+
+Through the boards a woman shouted, “Get your own bloody tea!”
+
+There was a roar of approval.
+
+Ayaan looked up.
+
+“She’s got him sussed,” Pawan said.
+
+“Who’s driving?”
+
+“Fellow with the biscuits. I’ve got till they want him to start hitting people again.”
+
+He made no move to go.
+
+“Can I ask you something?” he said.
+
+“Yes.”
+
+“Do they pay for you up there?”
+
+“Who?”
+
+“The Passage. Fees and all that.”
+
+“Yes.”
+
+“Food?”
+
+“Yes.”
+
+“Even your clothes?”
+
+“Most of them.”
+
+Pawan sat back in his chair.
+
+“Both my sisters are going to be very pleased with me,” he said.
+
+“Why?”
+
+“I told them that was rubbish. I said if they’d paid for anybody they’d have paid for us.”
+
+There was a bit of damp rusk on the table beside his hand. He rolled it about with the tip of one finger until it came apart.
+
+“My eldest sister got into Lantern,” he said. “Did you know that?”
+
+Ayaan shook his head.
+
+“First go. You know that picture on the cover of the prospectus? The woman bringing a man down a rope in a sling? My sister made one out of a bedsheet on our roof.”
+
+“Did it work?”
+
+“Going down, beautifully. We had a hell of a time getting her back up.”
+
+“Which year?”
+
+“The following July. My mother went to see them about the fees. They told her they’d used up the last of the money for children of missing staff. We found out later where they’d used it.”
+
+“I was eight,” Ayaan said. “I wasn’t at school there then.”
+
+“No?”
+
+“I’d gone back down to town. I didn’t go up properly till I was eleven.”
+
+“Oh,” Pawan said.
+
+He was quiet for a bit.
+
+“I owe you an apology, then.”
+
+“It’s all right.”
+
+“I’ve said some pretty rotten things about you over the years.”
+
+“I expect I’d have said them too.”
+
+“Yes, but I’ve had some of mine printed.”
+
+Ayaan looked at him. Then Pawan started to laugh. It took him a while to get going, almost as if he had to wind something up inside his chest, and by the time he got a proper laugh out Ayaan was laughing too.
+
+“Where?” he asked.
+
+“Union magazine. Letters page. Don’t look it up, please. I was sixteen. I’d just discovered the word *outrageous*.”
+
+He wiped his nose on the back of his hand.
+
+“Anyway,” he said. “Somebody got the money.”
+
+Ayaan thought of a needle going in and out of his shirt in the big square hands of the man who’d taken him in for the winter.
+
+He’d have to ask.
+
+“Where were you living?” he asked Pawan.
+
+“Then? Down on the Green Road. About an hour this side of Nerava. You know the place where they sell the guavas with the pink insides?”
+
+“I’ve never been.”
+
+“You should go. Whole bus smells of them for the next sixty kilometres.”
+
+“Will you give me the address?”
+
+Pawan’s face closed up so quickly that Ayaan wished he could have the question back.
+
+“I mean if I go through there. I’ll be coming down on the Walk. If we get our names up tomorrow.”
+
+“My mother’s still there.”
+
+“I won’t go to the house.”
+
+“See that you don’t. She’s got a shop now. Things are going well for her.”
+
+“All right.”
+
+“You could ring me.”
+
+“I’d like that.”
+
+They got their phones out. Pawan rang him so he’d have the number and waited while Ayaan put it in.
+
+“Have you got a photograph?” Ayaan asked.
+
+“Of Papa?”
+
+“Yes.”
+
+Pawan went into his phone. Ayaan heard a second or two of a very small girl singing the alphabet at speed.
+
+“Sorry. Hang on.”
+
+He found one.
+
+Four people stood against a low wall in hard sunlight. Two girls in matching checked skirts, a boy of thirteen or fourteen making a poor job of a moustache and, behind them, a man in a faded khaki bush jacket with the same anxious eyebrows as his son. There was a white plastic comb in his breast pocket. One of the girls had got a hand up behind his head to give him a pair of horns.
+
+Ayaan knew at once what he’d have done if he’d seen that man getting off the nine twelve.
+
+He’d have run to meet him.
+
+He’d spent the better part of a winter watching for a man of just that height and build, in just that sort of jacket. He’d got as far as the tea stall with one of them before the man turned round.
+
+“Will you send it to me?”
+
+“What for?”
+
+“I want to show it to somebody who used to wait for the trains with me.”
+
+Pawan considered.
+
+“I’ll send you the bit with him in.”
+
+“Thanks.”
+
+“Have you got one of yours?”
+
+Ayaan had several. The one he usually showed people was the official photograph taken when his father got his licence, the familiar one from the papers, a handsome young man, clean shaven and serious, in a jacket two sizes too big for him.
+
+He went past it.
+
+In the one he chose, Arvind Rathore was asleep on his back on the floor of the blue house with a small boy asleep on top of him. Somebody had arranged six stainless steel bowls in a line from the man’s forehead to the seat of the little boy’s pants.
+
+![Arvind asleep on the floor with small Ayaan asleep on his chest, six steel bowls in a line along them](assets/novel/six-steel-bowls.jpg)
+
+Pawan took the phone.
+
+“My mother,” Ayaan said. “She was trying to see how many she could get on before one of us woke up.”
+
+“Did she get any more on?”
+
+“Seven. There’s one more picture but it’s mostly floor.”
+
+Pawan spread two fingers to bring the face closer.
+
+“Can I keep this?”
+
+“Yes.”
+
+“With you in it?”
+
+“Yes.”
+
+Ayaan sent it.
+
+In the hall the bicycle bell rang twice.
+
+“Just a minute,” Pawan called.
+
+He stood up, then bent to look at the screen again.
+
+“Your father wore glasses?”
+
+“Only to read. He used to fall asleep with them on.”
+
+“Mine wouldn’t wear his in front of us. He’d put them on in the bathroom to read the paper. You could hear him turning the pages.”
+
+He put his phone in his pocket.
+
+“Listen, Ayaan. Can I get a copy of that page of yours?”
+
+He ought to ask Devraj first. The letter that had come with it said *For the use of the family only*. Devraj had let him keep it on the understanding that he’d take good care of it.
+
+“Which family?” he said.
+
+“Sorry?”
+
+“Nothing. Yes. I’ll do you one in the morning.”
+
+“Thanks. There was a fellow at the depot once who said he could get us the page with our father’s name on it. He wanted three thousand rupees just to let us look.”
+
+“Did you pay him?”
+
+“My sister did. She was working by then.”
+
+“And?”
+
+“It was the page where they’d stopped his wages.”
+
+The door opened. Farida put her head in.
+
+“They’re asking me who the officer was,” she said to Ayaan. “Ordinarily I tell them. You’re welcome to stay.”
+
+He’d forgotten there was still that to come.
+
+“Will you tell them about Mr Gurung?”
+
+“I always do.”
+
+He looked at Pawan.
+
+“Will you come and sit with us for that bit?”
+
+Pawan seemed surprised.
+
+“What, up there?”
+
+“Yes.”
+
+“I usually go out for a smoke.”
+
+“You can go out for a smoke if you like.”
+
+Farida went back to the floor. Ayaan emptied the saucer into his pockets and started up the steps. After a moment he heard Pawan behind him.
+
+Kabir had saved their places by the simple expedient of sitting with his legs apart. He got up to let them in, saw the state of Ayaan’s mouth and handed him a steel bottle with the top already loose.
+
+“Did you do all right?” he asked.
+
+“I don’t know.”
+
+“Anything you need?”
+
+“Breakfast tomorrow.”
+
+Kabir looked at him.
+
+“I’ll get the eggs,” Ayaan said.
+
+“Get bread also.”
+
+Ayaan had to take a drink of water before he could look at him again.
+
+Farida read out the question again. She gave the date, the name of the junction and the number of the bus.
+
+“Arvind Rathore,” she said.
+
+Somewhere behind Ayaan a man said, quite conversationally, “That bastard.”
+
+He felt Kabir begin to get up. He put his hand on Kabir’s knee.
+
+She told them about the bag. It was a shorter account than the one she’d given him. She left out the soap and the cotton wool and the fact that his father had been nice to her twice.
+
+When she got to the driver she gave his name in full.
+
+Beside him Pawan took a long breath in through his nose and held it.
+
+Ayaan waited for somebody to say something.
+
+Nobody did.
+
+He could feel the hard round knob of Pawan’s knee through the cloth of his trousers. It was some time before he realised he’d put a hand there too.
+
+They stayed till the end.
+
+Outside, while Kabir and Mira were helping a woman get a pot of marigolds onto the back of a scooter, Ayaan felt his phone go in his pocket.
+
+From halfway across the square Pawan lifted a hand to him.
+
+Ayaan opened the photograph.
+
+Pawan had sent the whole family.` },
   ],
 
   /* The six roads on the novel page's map. Write about each region's people and culture in about: '...' */

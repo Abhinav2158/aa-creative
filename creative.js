@@ -218,8 +218,8 @@
     const last = k => list(k)[list(k).length - 1], nov = last('novel'), com = last('comic'), ani = last('animation');
     const news = [
       ['novel.html', nov ? `The Seventh Road: ${nov.title} is out now` : 'The Seventh Road is coming soon'],
-      ['comic.html', com ? `Comic: ${com.title} is out now` : 'A new comic is on the way'],
-      ['animation.html', ani ? `Animation: ${ani.title} is out now` : 'Animations are coming soon']
+      ['animation.html', ani ? `Animation: ${ani.title} is out now` : 'Animations are coming soon'],
+      ['comic.html', com ? `Comic: ${com.title} is out now` : 'A new comic is on the way']
     ];
     for (let i = 0; i < 8; i++) news.forEach(([href, t]) => { const a = el('a', '', t); a.href = href; if (i) { a.tabIndex = -1; a.setAttribute('aria-hidden', 'true'); } run.append(a); });
     if (still) $('.scene svg').pauseAnimations();
