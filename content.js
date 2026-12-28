@@ -6272,6 +6272,1909 @@ After a minute he drew a line down from the window to the narrow strip of ground
 He looked round at them.
 
 “Have either of you got a spoon?”` },
+    { volume: 'Volume 1: The Lantern Academy', title: 'A Flower That Shouldn’t Grow Here', pdf: 'assets/novel/the-seventh-road-chapter-6.pdf', text: `The spoon cost them a hundred and twenty rupees and they had to eat a family pack of ice cream to get it.
+
+There was a cutlery shop two doors down from the dairy. Ayaan pointed this out to Kabir on the way back.
+
+“I know,” he said. “I saw it.”
+
+They finished the ice cream sitting on the wall by the milk gate. Mira washed the spoon under the tap and gave it to Kabir, who turned it over a couple of times in his hands and gave it back to her.
+
+“Will you do it?”
+
+She got down off the wall.
+
+“Show me where.”
+
+It took him a while to settle on a tree. There were three of much the same size between the corner of the laundry and the first of the shuttered windows. He went from one to the next, feeling the bark, and once he went back out through the gate and came in again at a run.
+
+“That one,” he said, quite out of breath.
+
+“How do you know?”
+
+“You could get from the gate to it before the light came on.”
+
+Ayaan looked up. There was a lamp on a long iron bracket above the gate.
+
+“Does it still work?”
+
+“I hope so. We’re going to be here till dark with that spoon.”
+
+The ground was soft for the first two inches. After that Mira had to work her way round a number of flat white stones, all of which, according to Kabir, he remembered putting there himself. When she’d got enough of them out to pave a small courtyard she sat back on her heels.
+
+“Sen.”
+
+“Yes.”
+
+“How big were you?”
+
+He held a hand out level with the top of her head.
+
+“And you carried that one?”
+
+They looked at the stone. A thick white root had grown right round it.
+
+“Try a bit to the left,” he said.
+
+She gave Ayaan the spoon. He winced as the handle caught the rope burns on his fingers.
+
+By the time he found the tin they’d bent the handle nearly double. He got it out with a good deal of the hillside still attached and handed it up to Kabir.
+
+It had been a round tin of boot polish. The butterfly key at the side came away between his fingers.
+
+“Here.”
+
+Mira worked the end of her nail file under the lid.
+
+Inside, on a bed of very fine black mud, lay a two-rupee coin.
+
+She turned the tin upside down over Ayaan’s palm. He broke the mud up with his thumb. They went through it a second time on the white lid of the ice-cream box.
+
+“That’s it,” he said.
+
+Kabir had sat down rather suddenly against the tree.
+
+For a moment Ayaan thought he was going to be sick.
+
+Then he saw his face.
+
+“Arre,” he said. “You knew.”
+
+“No.”
+
+“You did. Look at you.”
+
+“I hoped.”
+
+He took the coin. Mira sat down beside him, pulled her knees up and laid her chin on them.
+
+“What was the arrangement?” she asked.
+
+“If you ever came back you were to take your share out.”
+
+“And leave the other one?”
+
+“Yes.”
+
+“Which was yours?”
+
+“Mine had a hole in it.”
+
+Ayaan took his hand by the wrist and tipped it towards the light. Just inside the rim, through the top of the figure two, was a hole hardly big enough to take a needle.
+
+![Kabir leans back against a tree, laughing at the two-rupee coin in his bandaged hand](assets/novel/his-share.jpg)
+
+“My aunt used to sew my bus money into my shorts,” Kabir said.
+
+“How did you pay the conductor?”
+
+“The conductor had a very small pair of scissors.”
+
+“Of course he did,” Mira said.
+
+For a while the three of them sat under the tree. Ayaan could hear the men in the laundry beating the water out of a rug. Every so often one of them would get ahead of the other and there’d be a short, furious discussion inside.
+
+“Could’ve been the next morning,” Kabir said.
+
+“What?”
+
+“He could’ve come down the very next morning and taken it out. I went first. I don’t know how long he stayed.”
+
+“Yes,” said Mira.
+
+“Could’ve been ten minutes after I left.”
+
+“Yes.”
+
+Kabir rubbed the coin on his trousers.
+
+“Still,” he said.
+
+Mira put her head on his shoulder.
+
+The light came on at a quarter past five, while Ayaan was putting the stones back. It stayed on for about three seconds. Somewhere in the laundry a man shouted, “It’s gone again, bhai,” and down by the gate a small boy in a vest came out of a cupboard with a screwdriver.
+
+On the way up, Kabir stopped at the cutlery shop.
+
+He bought Mira a very good spoon.
+
+✦
+
+At twenty to five on Saturday morning somebody pushed a piece of paper under Ayaan’s door.
+
+*If you’re awake, cough.*
+
+He coughed.
+
+There was a second piece.
+
+*Is he?*
+
+Ayaan got out of bed and opened the door.
+
+Mira was sitting cross-legged on the landing in a navy pullover, cutting up the back of an old timetable with the scissors on her nail file.
+
+“Why don’t you knock?”
+
+“I did. You said come in and then you went on sleeping.”
+
+“Did you come in?”
+
+“Yes. You’d got your foot in a glass of water.”
+
+He looked down. His left sock was wet.
+
+“I’ve taken it out for you.”
+
+“Thank you.”
+
+“Is he up?”
+
+From the next room came the sound of a man trying to clear a very large obstruction from his throat.
+
+“I’d say so.”
+
+“Good. I need you to tell me if I’m being stupid about something.”
+
+He sat down on the step below her.
+
+“Just a minute,” she said.
+
+She went to Kabir’s door and tapped on it with the handle of the scissors.
+
+“Sen? Are you decent?”
+
+“From the waist up.”
+
+“Which half of the door shall I open?”
+
+He appeared a minute later in his green pullover and a pair of trousers with the belt hanging loose. He’d managed to get a clean dressing on one hand. Mira did the other for him while he did up the belt.
+
+“Right,” she said. “Have a look.”
+
+She took a thin brown exercise book out from under her arm and opened it across his knees.
+
+On the first page, held down by two strips of paper at the stem, was a pressed flower. There was very little of it left. A scattering of rusty crumbs lay in the fold.
+
+“Don’t blow,” she told Ayaan.
+
+He shut his mouth.
+
+Under the flower she’d written a date and, in the careful round hand she’d had in their first year, *Veyra. Red Road.*
+
+She turned the page.
+
+A spray of tiny white bells, each on a separate thread of stem.
+
+*Kharan. White Road.*
+
+On the third page a big flat purple thing with a centre like the sole of a boot.
+
+“I know that one,” Kabir said. “You get them on the guava trees. They’ll take a whole branch down if you let them.”
+
+“Where?”
+
+“Outside Nerava. My aunt used to make me get up on the roof of the bus with a bamboo and knock them off before we went in under the trees.”
+
+Mira lifted a corner of the paper she’d laid over the writing.
+
+*Green Road. East bank?*
+
+“Which side of the river?”
+
+“The one with the cinema.”
+
+She put a small tick beside *East*.
+
+“Where did you get these?” Ayaan asked.
+
+“One a year since I was seventeen.”
+
+He looked at the dates again.
+
+“Oh,” he said.
+
+“Yes.”
+
+Kabir turned the page himself.
+
+The fourth flower was yellow. It had six narrow petals and a long, bent neck. At the bottom of the stem was a pair of thick round leaves, one tucked inside the other like two spoons in a drawer.
+
+There was no writing underneath it.
+
+“Well?” Mira asked.
+
+“Dharak,” Ayaan said.
+
+“Why?”
+
+“Because I can do the shoe song.”
+
+“That’s what I put. You can still see where I rubbed it out.”
+
+Kabir had brought the book up close to his nose.
+
+“Where’s the paper it came in?”
+
+She brought the folded sheet out of her pocket. The two holes where she’d sewn it shut were still there.
+
+He took it by the edges and held it sideways to the bulb over the stair.
+
+“Did it leave a stain? A brown one, like tea?”
+
+“Yes.”
+
+“Show me.”
+
+Mira opened the letter.
+
+Ayaan, who’d spent a fair bit of the previous morning being pleased with himself for having resisted the temptation to do this very thing, found himself looking straight at it.
+
+There were eleven words in blue ink.
+
+*Happy birthday, baby. I’d like a letter from you this time.*
+
+Below them Tara had drawn a small, extremely accurate picture of a mosquito playing the violin.
+
+“On the other side,” Kabir said.
+
+Mira turned it over.
+
+“Here.”
+
+He ran a finger round the brown stain.
+
+“Tide cup,” he said. “You can buy a string of them on the sea wall at Varuna. They’ll do your name in them if you’ve got a short name.”
+
+Mira shut the book.
+
+“How much?”
+
+“What?”
+
+“For a string.”
+
+“I don’t know.”
+
+“Roughly.”
+
+“Depends what time you go.”
+
+She gave him a long look.
+
+“Thank you,” she said.
+
+He got up and went in to put his shoes on.
+
+Ayaan waited until the door had closed.
+
+“Is that what you wanted me to tell you?”
+
+“No. I know I’m right about him.”
+
+“About the flower, then?”
+
+“No.”
+
+She turned the letter round so he could read it properly.
+
+“What would you do if somebody sent you that?”
+
+“Write back.”
+
+“Where to?”
+
+He looked at the mosquito.
+
+“Have you tried the violin?”
+
+“I have had that mosquito up on the wall in the drawing office six feet high.”
+
+“How did he look?”
+
+“She. The females bite. She’s got one foot too many and a very good bowing arm.”
+
+A door opened on the floor above. Two boys in running shorts came down sideways past them, each trying to get the other one to go first.
+
+“Good morning, Das didi.”
+
+“Morning. If you’re going round the reservoir, the dogs are out.”
+
+They went back up.
+
+Ayaan reached round his door for his shoes.
+
+Mira folded the letter along its old creases.
+
+“I made an arrangement with a man,” she said. “I’m beginning to wish I hadn’t.”
+
+“What sort of arrangement?”
+
+“He’s going to get me a piece of paper.”
+
+“Does it belong to him?”
+
+“No.”
+
+“Does it belong to you?”
+
+“Some of it.”
+
+Kabir came out carrying his shoes.
+
+“Right,” he said, sitting down between them. “Start again from the man.”
+
+His hands were still sore enough for Mira to have to pull the backs of his shoes up over his heels. By the time she’d decided where to start, she’d tied one of Kabir’s laces round a spindle of the banister.
+
+✦
+
+The academy cricket teams had a stretch of wall to themselves in the passage outside the swimming baths.
+
+In the photograph of Tara’s eleven, the captain had the cup and Tara had the bat. She’d managed to hide half her face behind it. The eye you could see was screwed up against the sun.
+
+Some of the photographs in the passage had a fine black line painted round them. The man who did the work was very good. He could get the line exactly the same width all the way round without once taking his brush off the glass.
+
+The morning he’d done Tara’s, Mira had gone down with a bottle of nail-polish remover and a ball of cotton wool.
+
+By lunchtime he’d done it again.
+
+In the end the two of them had settled for a black line round the edge of the frame where she could take the photograph out without having to touch it.
+
+Ayaan had been there for the negotiations. He’d stood on the end of a bench holding a towel up to the window because the sun was getting in the man’s eyes.
+
+The academy had sent two people down to tell her parents Tara had died on her first passage as a qualified guide. One had come back on the evening train. The other had stayed three days to help with the people who kept arriving at the house.
+
+Between them they’d brought home a watch in a little clear bag.
+
+Until that morning Ayaan had never known what was in any of the letters.
+
+“Does your mother know Tara wants an answer?” he asked.
+
+“No.”
+
+They were taking the steps down through the old town. The first car of the morning wouldn’t leave the monastery for another half-hour and Mira wanted to be at the flower market when the iron gates opened at six.
+
+“Does she know about the others?”
+
+“She’s got copies. Papa keeps his in his phone case.”
+
+“What did she say when the first one came?”
+
+“She asked me if the postman had seen who put it in the postbox.”
+
+“And had he?”
+
+“He said, ‘Sushma, in twenty-eight years of married life have you ever once seen me sitting inside a postbox?’”
+
+Ayaan stopped on the step.
+
+“Your father delivered it?”
+
+“He was doing our street that week.”
+
+She turned to look at him.
+
+“Have I really never told you any of this?”
+
+“No.”
+
+“Oh.”
+
+They went down another flight.
+
+“Did they show it to the people who’d come to the house?”
+
+“Papa went up to the office with it that afternoon. They said she could’ve written it before she went away. Which was true.”
+
+“And the second one?”
+
+“Same. Then last year she told me to tell Papa she liked his new front teeth.”
+
+Ayaan turned round.
+
+“He had them done in December. In January there was a photograph in the paper of him getting his medal for thirty years’ service. He’d smiled like this.”
+
+She showed him all her teeth.
+
+“What did they say to that?”
+
+“They took the black line off the frame.”
+
+“Did you know my father was a postman?”
+
+“Yes, Mira.”
+
+“Good.”
+
+At the bottom of the steps the bread man was getting the first tray out of his oven. Kabir bought three hot buns and had the man cut them open and put a piece of butter in each. They stood over the drain to eat them.
+
+“Does your father still wind up her watch?” Kabir asked.
+
+Mira looked at Ayaan.
+
+“I told him,” he said.
+
+“Every night for two years,” she said. “Then he got fed up with the noise. He spent three evenings with the back off it trying to make it tick more quietly.”
+
+“Could he?”
+
+“Yes. He put it in a sock.”
+
+Ayaan remembered telling him. They’d been in the queue for haircuts, a couple of weeks after it happened. He’d told him about the winding and the way Mira’s father used to sit up in bed waiting for the exact second to turn the key.
+
+He’d never heard the rest of it.
+
+“Anyway,” Mira said, licking butter off the heel of her hand, “Papa’s been through every sorting office between here and the sea. That mark on the back, the one you got blown up for me, he could’ve told me in five minutes if it’d been one of theirs.”
+
+“Where did the letters get posted?”
+
+“Kedar. All four.”
+
+Kabir folded up the paper his bun had come in.
+
+“Why are we only getting to this now?”
+
+“Because if I tell you a thing in the wrong order, Sen, you go off and do something about it before I’ve got to the end.”
+
+He considered this.
+
+“Fair enough.”
+
+She gave him the enlargement.
+
+“Have a look at the bit between the teeth. The black bit.”
+
+“Leaf,” he said.
+
+“That’s what I thought. Now turn it upside down.”
+
+He did.
+
+“A fish?”
+
+“Try again.”
+
+“An extremely small pair of trousers.”
+
+She took it away from him.
+
+“It’s half a pair of scissors. I saw the other half yesterday on the paper round the flowers they sent up for the headmaster.”
+
+“Yesterday when?”
+
+“Before the bells. I went to see how he was.”
+
+“How is he?”
+
+“He wants to know if there’s a limit to the number of times a man can be given a bunch of gladioli in a day.”
+
+She fished a crumpled square of waxed paper out of her bag. Across one corner, in a row of uneven little dents, somebody had pressed a pair of open scissors. Each handle was shaped like a leaf.
+
+Ayaan laid the enlargement beside it.
+
+The gap in the teeth was in exactly the same place.
+
+“Who sent the flowers?”
+
+“The Kedar Wholesale Flower Market. He’s been letting them use the bottom field on the girls’ side for parking.”
+
+“And the man?” Kabir asked.
+
+“He buys their old paper.”
+
+“Since yesterday morning you’ve found the man who buys their old paper?”
+
+“No,” she said. “Since February.”
+
+The week after her birthday in February, Girdhari Lal had sold her a sack containing eleven kilos of envelopes, wedding invitations, unpaid bills and the entire private correspondence of a gentleman who’d been trying to get a refund on a ceiling fan since 2019.
+
+“He said if the mark was being made in Kedar we’d find another one eventually. I’ve been getting a sack a week.”
+
+“Where do you keep eleven kilos a week?” Ayaan asked.
+
+“First you put it under the bed. Then you sell it back to him at half the price.”
+
+“Very nice,” Kabir said. “Has he got any vacancies?”
+
+“It’s worked out quite cheap. I’ve had two hundred and seventy rupees in cash out of the envelopes and a voucher for a free eye test.”
+
+She’d rung him that evening. Yes, he bought the waste from the flower market. Yes, he knew the machine. A great heavy thing with a foot pedal. There were only two places in town where they still used one and the other was the maternity home.
+
+He’d explained what it did.
+
+“At the market you can put a card in with your flowers,” Mira said. “They put the card in a little paper bag, then they put the bag and two copies of the bill under the machine and tread on it. The teeth go through all three. You get one copy and they keep the other.”
+
+“Why?”
+
+“Otherwise you can buy two rupees’ worth of loose petals and pin your card to somebody else’s six hundred rupee wreath.”
+
+“Arre, who’d do that at a funeral?”
+
+“Apparently it was quite a problem.”
+
+She’d asked him what they did with the old bills.
+
+The loose ones went for scrap every week, he’d told her. The office kept the others till the end of the year. By the time they’d finished talking he’d agreed to get her the sheet for the day her letter was posted. She’d have to come early. On Saturdays they cleared the office for the man who came to spray for silverfish.
+
+“How much?” Kabir asked.
+
+“Eight hundred.”
+
+He whistled.
+
+“Will they let him take it?” Ayaan asked.
+
+“I didn’t ask.”
+
+“Why not?”
+
+She licked a crumb off her thumb. “Because I want it.”
+
+“What made you begin to wish you hadn’t?”
+
+“He rang me at four this morning to ask which bus I’d be on.”
+
+“And?”
+
+“I told him I was walking. He said, ‘Very good, then you won’t have to carry it in front of the conductor.’”
+
+They’d come out at the head of a steep lane paved with round stones. A drain ran down the middle of it, full of fast brown water and pink rosebuds.
+
+“Eight hundred for one sheet of paper,” Mira said. “I’d like to know what he thinks I’m getting for my money.”
+
+✦
+
+The first person they met at the flower market was a woman with a beard of white jasmine.
+
+She had one end of a length of string between her teeth and the other tied to the handle of a door. She was adding flowers to it at a rate of about two a second. A small man on the other side of the glass was waiting patiently to be let out.
+
+“Is Girdhari Lal here yet?” Mira asked.
+
+The woman shook her head.
+
+“Do you know when he’ll be in?”
+
+She lifted five fingers.
+
+“Five minutes?”
+
+A nod.
+
+“Thank you.”
+
+As they went past, the man behind the glass held up both hands twice.
+
+“Give me ten rupees,” Kabir said.
+
+“Why?”
+
+“I’d like a bunch of flowers.”
+
+Across the yard, under an expanse of patched green canvas, a boy with his hair tied up in a red cloth was chalking prices on a board. Behind him, tier upon tier of wet orange marigolds went up a flight of wooden steps to the level of the first-floor windows.
+
+Kabir bought the smallest bunch.
+
+“Card?”
+
+“Yes, please.”
+
+“Happy birthday, get well soon, congratulations, deepest sympathy, all the best for the future?”
+
+“Get well soon.”
+
+“Five extra for the one that stands up.”
+
+“I’ll have that.”
+
+He held out his hand to Mira again.
+
+The boy produced a card from under the counter. Folded out, it made a small pink bed with a lady in it. A slot at the foot of the bed allowed you to insert the appropriate head.
+
+“Male or female?”
+
+“Male.”
+
+“Moustache?”
+
+“Full beard, if you’ve got it.”
+
+The boy went through the heads with a wet thumb.
+
+“Sorry. You could draw it on.”
+
+“We’ve got somebody who can do that.”
+
+He gave Kabir the card, a small paper bag and a pencil on the end of a string. Kabir put all three in front of Mira.
+
+“Go on, then. He’ll be pleased to have a change.”
+
+She drew Devraj’s beard, his glasses and, after looking at him for a moment, a thermometer sticking out of one ear.
+
+“Where’s it going?” the boy asked.
+
+“Lantern. Infirmary. Devraj Vardhan.”
+
+“Bed number?”
+
+“Just ask which one’s been giving trouble,” Kabir said.
+
+The boy took them round the end of the counter to a high desk where a woman was eating poha out of the lid of a steel tiffin. She had a thick plait, grey from the ears up and black for the last six inches, which she’d tucked into the pocket of her apron to keep it out of her breakfast.
+
+She wrote the particulars down twice, once on the bag and once in a book. There was a piece of black paper under the page she was writing on.
+
+Ayaan watched the letters coming up in blue on the sheet underneath.
+
+“Your name?”
+
+“Kabir Sen.”
+
+“Address?”
+
+“East Dorm, Lantern Academy.”
+
+“Do you want an answer?”
+
+All three of them looked at her.
+
+She pushed the lid of the tiffin a little further up the desk.
+
+“Have I got something in my teeth?”
+
+“What sort of answer?” Mira asked.
+
+“Usually they say thank you.”
+
+“And how do they send it?”
+
+“Give it to the boy. Or bring the bag back here if they want time to think.”
+
+“How much?”
+
+“Ten rupees up to the school. Fifteen if he has to go down the other side.”
+
+“And if you’re further away?”
+
+“How much further?”
+
+“Varuna.”
+
+The woman put her spoon down.
+
+“Is this about the headmaster?”
+
+“No,” Mira said. “Sorry. Will you have a look at something for me?”
+
+Ayaan expected her to get the letter out.
+
+Instead she opened the exercise book to the last page and turned it across the desk.
+
+The woman took a pair of spectacles off a nail, hooked one arm over her ear and held the other in place with a finger.
+
+“Where did you get my flower?”
+
+Mira’s hand came down hard on the book.
+
+“Yours?”
+
+“Yes. See there?”
+
+She pointed to the bent neck.
+
+“Something’s been at it just where the stalk goes soft. Go out by the steps and bring me the white pot with the handle on it.”
+
+The boy in the red cloth went out.
+
+“You can’t grow those here,” Kabir said.
+
+“I’m very glad to hear it. I’ve spent six years trying to get rid of them.”
+
+He came back carrying an enamel chamber pot.
+
+A quantity of black, evil-smelling mud had been put in it. Out of the mud grew a dozen little plants with fat round leaves, and on the end of a stalk bent almost double, a single yellow flower.
+
+Kabir picked up the pot and looked underneath.
+
+“What are you expecting to find?” the woman asked.
+
+“The sea.”
+
+She liked that. She showed him the small grey snails that slept under the rolled rim in the daytime and came down at night to eat her flowers.
+
+“Where do you get the salt water?” he asked.
+
+“Same place as you get the salt for your dal. It’s the warm they want. Put them on the pipes from the laundry in winter and you can have a garden full.”
+
+“Do you sell them?” Mira asked.
+
+“Who’ll pay for a flower that shuts at ten in the morning?”
+
+“Where did you get the first one?”
+
+“Dharak.”
+
+Kabir set the pot down.
+
+Ayaan felt Mira’s shoe come down on his. He kept very still.
+
+“Which part of Dharak?” she asked.
+
+“Old wheel works. Do you know it?”
+
+“No.”
+
+“Behind the works there’s a row of houses where the salt trains used to come in. My sister’s got the end one. When we were girls the stuff used to fall out of the wagons all the way down the siding. By the time they stopped running, there was a quarter of a mile of sea flowers growing up between the rails.”
+
+“Do the snails get at them down there too?”
+
+“Come free with the mud, beti.”
+
+Mira took her foot off Ayaan’s.
+
+“Would you have a look at the date on that page?”
+
+The woman did. She looked up at Mira, then back down at the book.
+
+“This year?”
+
+“Yes.”
+
+“Were you twenty?”
+
+Mira nodded.
+
+“And did you like your roses?”
+
+“I got quite a lot that year. I was in hospital.”
+
+“Yellow ones. A dozen in a biscuit tin. You’re Mira Das, aren’t you?”
+
+“Yes. But I didn’t get any roses.”
+
+“Raju,” the woman called.
+
+The boy was halfway up the steps with a bucket in each hand.
+
+“What?”
+
+“Go and ask your father what he did with this girl’s roses.”
+
+“He gave them to the woman who does the injections.”
+
+“You seem very sure.”
+
+“I was there. She gave him two.”
+
+“Two what?”
+
+“Injections. He went to get the dressing changed and she saw what he’d done to his foot.”
+
+For the first time since they’d got there Mira looked at Ayaan.
+
+He was very glad to see that she was as far behind as he was.
+
+“Can we start,” she said, “with who you are?”
+
+✦
+
+Her name was Lata Negi. In the winter she and her husband ran a laundry in the two rooms behind the market office. In summer, when you could dry a shirt in Kedar by hanging it out of a window for the time it took you to put the other one on, they packed flowers for the hotels up the line.
+
+All year round they did the post for the women who went down the six roads with the picking gangs.
+
+“There’ll be two hundred of us in a place for three weeks,” Mrs Negi said. “Then somebody rings up to say the roses have opened early and will we come tonight. By the time your husband gets round to telling you his mother’s coming to stay, she’s been and gone.”
+
+“Very good system,” Kabir said.
+
+“Excellent. My mother-in-law lived with us for nineteen years. I missed her very badly when she died.”
+
+“Sorry, Aunty.”
+
+“So was I. I had to start doing the books.”
+
+Letters went down in the empty baskets and came home with the flowers. If a woman had moved on, whoever had paid her off knew where to send her post.
+
+“How would my mother know where to start?” Mira asked.
+
+“You’d give her one of these.”
+
+She slid Kabir’s bill and the bag with his card in it under the iron press. The pedal went down with a clunk and a little dry cough.
+
+A pair of scissors had opened its blades across the corner of the bill.
+
+“Turn it over,” she told Kabir.
+
+*Reply paid*, in blue, and a number. She stamped the bag to match.
+
+“That’s ten more,” she said.
+
+“I haven’t said I want one yet.”
+
+“You will. I’ve seen the card.”
+
+Mira took the folded letter out of her pocket.
+
+“Mine hasn’t got a number.”
+
+“Yours was on the bag tied to the roses.”
+
+“Then how did I get the scissors on my letter?”
+
+“It was in the bag when I put it through the press.”
+
+Mira pressed the heels of her hands to her eyes.
+
+“Oh, no.”
+
+“What?” Ayaan asked.
+
+“Do you remember what they did with the flowers?”
+
+In February the district hospital had banned flowers from the women’s ward.
+
+“We went down two days after you had your appendix out,” he said. “There was a whole bucket of them at the nurses’ station.”
+
+“Do you know where they took them after that?”
+
+“No.”
+
+“Round the corner to the men’s surgical ward. They put a card on each one saying it was from the ladies opposite.”
+
+Ayaan remembered something else.
+
+“Was that how you got the offer of marriage?”
+
+“Two offers. One of them sent a photograph of his land.”
+
+Kabir was looking thoughtfully at the small pink bed.
+
+“Lady at the infirmary knows him, doesn’t she?”
+
+“Put his name on the pillow to be on the safe side,” Mira said.
+
+Mrs Negi called her husband.
+
+He arrived with two glasses of tea and a limp which had survived the attentions of the woman who did the injections.
+
+“The yellow roses? I went to the school first,” he said. “They sent me down to the hospital. Sister said she’d see you got them.”
+
+“And the letter?” Mira asked.
+
+“Took it out and posted it, same as the other years. I wasn’t leaving that with anybody. She might have read it.”
+
+He set the glasses down.
+
+“Didn’t you get the roses?”
+
+“No, Uncle.”
+
+His face fell.
+
+“Did you know they were from my sister?” Mira asked.
+
+“Is that who it was?”
+
+“Yes,” Mira said.
+
+“Well,” he said, after a moment. “That’s a pity about the roses.”
+
+He’d gone to the trouble of putting the cut ends through holes in the lid of the tin so that even if she couldn’t get up to see them she could have them on the floor beside the bed.
+
+Mira listened to him tell her how to do it. He drew her a picture on the back of a bill.
+
+“Could I have another slip?” she asked when he’d finished.
+
+“Of course. Give me the book, Lata.”
+
+“I can do it. You go and have your tea.”
+
+He went.
+
+Mrs Negi took a key off the string at her waist and opened a deep drawer in the desk.
+
+Ayaan saw the expression on her face.
+
+Mira saw it too.
+
+“Oh, God,” she said.
+
+At the far end of the yard a man in a clean white shirt was coming towards them, steering a bicycle by the saddle. There was a square brown parcel strapped to the carrier.
+
+He saw Mira and lifted his hand.
+
+“Is that him?” Ayaan asked.
+
+“Yes.”
+
+The man stopped. His eyes went past her to the open drawer.
+
+“February,” Mrs Negi said. “Somebody’s taken February.”
+
+She pulled the drawer the rest of the way out. A box of drawing pins fell out of the back and hit the floor.
+
+The man swung a leg over the bicycle.
+
+“Girdhari bhai!” Mira called.
+
+He put his head down and pedalled hard for the gates.
+
+“Which way does he turn?” she asked.
+
+Ayaan could see over the baskets. “Left.”
+
+Downhill, back the way they’d come. To get there by the gate you had to go the length of the yard and double back along the outside wall.
+
+“Sen, will you stay with her?”
+
+“Go.”
+
+Mira took off up the wooden steps, two at a time.
+
+Ayaan went after Mira.
+
+At the top of the steps a man was on his knees threading a long needle through the ears of a sack. Mira cleared him with a foot to spare. Ayaan, coming up behind her, had to wait for the needle to come back.
+
+“Sorry, Uncle.”
+
+“Any more coming?”
+
+“No.”
+
+“Good.”
+
+The steps ended at a narrow loading door through which Ayaan could see, rather further down than he’d have liked, the lane with the drain in the middle of it.
+
+Mira had gone.
+
+![Mira runs across the tin roofs above the lane as a man on a bicycle rides away below](assets/novel/above-the-flower-market.jpg)
+
+He got a hand on either side of the door and looked out.
+
+To the left, a foot below the sill, the sloping roof of a row of shops ran all the way down to a public urinal. At the far end of it Mira was lowering herself onto the flat top of a water lorry.
+
+Below her Girdhari Lal went past with his feet off the pedals.
+
+Ayaan ran.
+
+The first three shops had roofs of corrugated iron screwed down at the edges. The fourth had a tarpaulin over a collection of objects which gave under his feet with a series of soft, expensive cracks.
+
+He came off the last roof onto the lorry just in time to see the back wheel of the bicycle go out from under Girdhari Lal.
+
+He’d tried to take the turn at the urinal with one hand on the brake and the other on the parcel. The front wheel went into the drain. The rest of the bicycle came round and hit the wall.
+
+Mira dropped from the cab.
+
+By the time Ayaan got down, Girdhari Lal was up again. He had his back to the wall and the bicycle between him and Mira. One leg of his white trousers was wet to the knee.
+
+“Have you got the money?” he asked her.
+
+“Yes.”
+
+“Give it here.”
+
+“Give me the book.”
+
+“Eight hundred.”
+
+“I’ll give you eight hundred. Just put it down.”
+
+He looked at Ayaan.
+
+“You said you’d come alone.”
+
+“I told you I was walking.”
+
+“Tell him to go.”
+
+There was blood on his chin. Ayaan could see where an end of the handlebar had gone through his shirt.
+
+“I’ll go up there,” Ayaan said, pointing to the front of the lorry. “All right?”
+
+“Further.”
+
+He went as far as the back wheel.
+
+Mira took her purse out.
+
+“Where did you get the key, Girdhari bhai?”
+
+He laughed.
+
+“You’ve seen that desk?”
+
+“Yes.”
+
+“Go round the back of it some time.”
+
+He held out his hand. She counted four notes into it.
+
+“Now give me the book.”
+
+He put the money in his shirt.
+
+“Go on up the hill,” he said. “I’ll bring you your page as soon as I’ve had a chance to sit down somewhere and take it out.”
+
+“You said you didn’t want me carrying it on the bus.”
+
+“I’ve had another offer since then.”
+
+“From whom?”
+
+He got a foot on the pedal.
+
+Mira took hold of the carrier.
+
+It was a very small movement. She reached out and closed her fingers round the steel bar behind the parcel, the way she might have done to steady a child learning to ride.
+
+He hit her across the face with the back of his hand.
+
+Ayaan was halfway to him when the bicycle came at him front wheel first.
+
+He tried to knock it aside. The end of the axle caught him just above the kneecap and his leg folded. He went down on one hand in the drain.
+
+Girdhari Lal stepped over the frame and caught him in the mouth with the toe of his shoe.
+
+For a second or two he could hear quite beautifully. The bicycle bell, still going from the fall. A tap running in the urinal. The squeak of a rubber sole coming round on wet stone.
+
+He got his head out of the way of the second kick.
+
+The heel took him high on the shoulder. He closed both arms round the leg and stood up with it.
+
+Girdhari Lal went backwards against the lorry. His elbow came down on the back of Ayaan’s neck, once, twice. On the third Ayaan got in close enough to put the side of his face against the man’s shirt and drove him along the tank till his standing foot met the kerb.
+
+They went over together.
+
+Ayaan landed on top. He had enough breath for one word.
+
+“Mira.”
+
+“Here.”
+
+“Book.”
+
+“I’ve got it.”
+
+Girdhari Lal went still underneath him.
+
+It took Ayaan a moment to realise why.
+
+The string round the parcel was still tied to the bicycle.
+
+Mira was sitting in the gutter with the book across her knees. There was a long cut down the middle of the brown paper and a good deal of blood on the white strings. She had the scissors of her nail file open in her hand.
+
+“Get off him,” she said.
+
+He did, with some difficulty.
+
+“And move away from him, please.”
+
+He backed up against the lorry.
+
+At the other end of the lane the driver had got down from his cab. A man in a vest came out of the urinal doing up his trousers. Behind him came another.
+
+Girdhari Lal sat up.
+
+“You’ve torn the cover,” he said.
+
+He wiped his chin on his shoulder.
+
+“You keep your page,” he said. “Give me the rest and I’ll split it with you.”
+
+Mira looked at him.
+
+“Do you know how much they’ll give me for that book?”
+
+“No.”
+
+“Three thousand. Just for the pages with the thumbprints on.”
+
+The man in the vest said, “Who will?”
+
+Girdhari Lal saw him.
+
+“Oh,” he said.
+
+He lay down again.
+
+✦
+
+The man in the vest was the secretary of the flower market.
+
+“Stay here,” he told Mira. “I’ll send somebody down with the first-aid box.”
+
+He and his brother took Girdhari Lal back up the lane, the brother wheeling the bicycle. The driver let Ayaan and Mira sit on the step of his cab and ran a little water out of the tank into a steel mug for them.
+
+For the first two mouthfuls Ayaan spat red. The third was nearly clear.
+
+“Are they all there?” he asked.
+
+“Show me.”
+
+He did.
+
+“Top ones too.”
+
+He lifted his lip.
+
+“Yes. There’s a bit of road in there. Shall I get it out?”
+
+“What with?”
+
+She showed him the tweezers on her nail file.
+
+“I’ll keep it.”
+
+The left side of her face was coming up in a fine red print. He could make out the flat square of a ring beside her ear.
+
+“Can you hear me on that side?”
+
+“I can hear you on both sides. I’d quite like a minute off.”
+
+He took the mug back to the driver.
+
+When he came round again, Mira was trying to turn a page of the book with the side of her thumb. A corner of the paper had stuck to the cut in her hand.
+
+“Here.”
+
+He eased it away for her.
+
+It was a wages book.
+
+Across the top of the page, in Mrs Negi’s tidy writing, were the names of three gardens, the rate for a full basket at each and the amount to be allowed for the weight of rain. Below, in a long column, ran the names of the women. Beside each name was a sum of money, a date and a thumbprint in violet ink.
+
+In the last column, under the heading *Send to*, somebody had written out a full postal address.
+
+One of the women had sent her money to the headmistress of a school in Veyra. Another to a savings account at the post office at Lower Cut. Four, in a row, to the same man.
+
+“Looks like he’s doing all right,” Ayaan said.
+
+“He lends them the fare up,” Mira said. “My mother used to do these accounts for the apple people. They come up owing him the fare. Then they owe him the price of a blanket and something for the woman who got them the work. By the time they’ve paid all that he’s down at the gate with a bus to take them home.”
+
+“And if you go home on your own?”
+
+“You’d want him to have trouble finding you.”
+
+She let the cover fall shut.
+
+There was a strip of brown paper pasted down the spine. On it, quite clearly, was written *February*.
+
+“Do you think he knew?” Ayaan asked.
+
+“That it was worth three thousand rupees? He didn’t last night.”
+
+“How do you know?”
+
+“Because I got him down from nine hundred to eight.”
+
+She put the book on the step between them and bent over till her forehead rested on her knees.
+
+Ayaan could see a small patch of scalp where the weight of her hair pulled it away from the parting.
+
+“I gave him the idea,” she said.
+
+“You asked him for a bill.”
+
+“I told him how to find it.”
+
+“You didn’t tell him to steal the wages book.”
+
+“He said he could have a look in the sacks. I said I wanted the one they kept with the addresses. And if there were other people on the page he could cut them off with a ruler.”
+
+She lifted her head.
+
+“I actually sat there and explained to him how you do it with a ruler.”
+
+Up the hill a door banged. Somebody called to the driver to get his lorry out of the way. He leaned out of the cab and told them, at some length, where he’d be delighted to put it.
+
+“Do you want to look?” Ayaan asked.
+
+She ran a finger along the edges of the pages.
+
+“Yes.”
+
+He waited.
+
+“Very badly.”
+
+She closed the book and laid her good hand flat on the cover.
+
+They were still sitting like that when Raju came down with the first-aid box.
+
+On the way back they found out what Ayaan had put his foot through on the roof of the fourth shop.
+
+Papads.
+
+“How many?” he asked.
+
+The woman spread her arms to indicate the extent of the damage.
+
+“Will you take a hundred and fifty?”
+
+“I’ll take two hundred and you can take the broken ones.”
+
+He paid her. She emptied them into a large paper bag.
+
+“On the way down next time,” she said, “keep to the ridge.”
+
+✦
+
+They found Kabir on the wrong side of the desk with his sleeves rolled up, taking money for flowers.
+
+A woman in a motorcycle helmet was explaining to him that she’d been coming here for nine years and had never once been asked to pay for the string.
+
+“Neither have you today, Aunty. That’s my phone number.”
+
+She put her helmet back on properly and had another look.
+
+“Are you here in the evenings?”
+
+“Only till I get my degree.”
+
+She went away with his number.
+
+He saw them.
+
+“Sit down,” he said.
+
+There was something in his voice that sent both of them straight to the bench.
+
+He went through the gate, put his hands on either side of Mira’s face and turned it gently to the light.
+
+“Teeth?”
+
+“Yes.”
+
+“Ear?”
+
+“Yes.”
+
+“Hand?”
+
+“The scissors slipped.”
+
+“Rathore?”
+
+“Same. Except the scissors.”
+
+“He’s been kicked in the head,” Mira said.
+
+“So I see. How’s your hip?”
+
+Ayaan had forgotten about his hip. It took the opportunity to remind him.
+
+“Fine.”
+
+“Good. Jaya ma’am’s on her way down.”
+
+“Why?”
+
+“Because I rang her up.”
+
+“Why?”
+
+“Because the secretary’s gone to get a policeman and the two of you are sitting here looking like the photographs they put up at the level crossing.”
+
+He went back to the desk and came out with two little packets of frozen peas from a bag under it.
+
+“Laundry, flowers, post office,” Ayaan said. “What else do they do?”
+
+“Cold store at the gate. I bought them when I saw the state of the bicycle.”
+
+Mira put the peas against her cheek.
+
+“Where’s Mrs Negi?”
+
+“In the office. She’s putting the back on the desk.”
+
+✦
+
+Mira told Mrs Negi everything.
+
+She did it once in the office, sitting on a sack of starch with a little white dog asleep against her leg, and again half an hour later at a table in the yard with Jaya Menon on one side of her and a policewoman on the other.
+
+The second time was harder. The policewoman wrote very slowly. Every few minutes she’d read a bit back and Mira would have to sit there and listen to herself arranging to buy a page out of a stolen book.
+
+At the bit about the ruler, Jaya got up and walked away.
+
+Through the open gates Ayaan could see her standing on the kerb with her hands deep in the pockets of her raincoat.
+
+“Has she had anything to eat?” he asked Kabir.
+
+“I offered her a bun.”
+
+“And?”
+
+“She said she’d like to see me try.”
+
+Ayaan had already given his account. The policewoman had been particularly interested in the distance between the front and back wheels of the water lorry. She’d taken him down to the lane to show her exactly how far he’d had to come to get into the fight.
+
+He’d been thinking about that distance ever since. He’d walked it at Girdhari Lal’s request and left her there.
+
+The policewoman turned her book round for Mira to sign. While she was blotting the page, Ayaan leaned over.
+
+“Did you want me to go?” he asked.
+
+“When?”
+
+“When he told me to.”
+
+“I’d have told you to go,” Mira said.
+
+He watched her pick a white thread out of the dressing on her hand.
+
+“I’d have liked you to ask, though.”
+
+The policewoman sent a boy to fetch Jaya. They had a short conversation. Jaya signed something, collected the three of them and took them round to the back of the office.
+
+“Right,” she said. “Who’s going to tell me what the hell I’m to do with you?”
+
+“I’d have gone through his pockets,” Kabir said.
+
+She stared at him.
+
+“I’m sorry, ma’am. I thought you meant about the eight hundred.”
+
+Ayaan sat down on an upturned bucket.
+
+After a moment Jaya sat down on another.
+
+“You’ll both go to the hospital,” she said. “I’ve got a car coming. Das, your father’s meeting us there.”
+
+Mira nodded.
+
+“If they want to keep you in, you stay. If the doctor says you can go, you come straight up to school. You’ll come and see me at six this evening with your medical books.”
+
+“Are we off the list?” Mira asked.
+
+“On medical grounds? I’ll know at six.”
+
+“On the other grounds.”
+
+Jaya took a bit of marigold off the toe of her boot.
+
+“Did either of you know what she was going to do?”
+
+“I knew she was buying a piece of paper,” Ayaan said.
+
+“So did I,” said Kabir.
+
+“Did you think it was likely to be hers?”
+
+They looked at each other.
+
+“No, ma’am,” Kabir said.
+
+“And you came down to help?”
+
+“Yes.”
+
+Mira started to say something. Jaya held a hand up.
+
+“I’d like you to think about that next time you’re making plans, Das. If you’d asked either of these two to come down here this morning and rob the State Bank, you’d have been halfway home with the money before one of them thought to ask what you wanted it for.”
+
+“Ma’am,” said Ayaan.
+
+“What?”
+
+“She did ask us. On the stairs. She asked me if I thought she was being stupid.”
+
+“What did you say?”
+
+He’d put his shoes on.
+
+He couldn’t remember having said anything at all.
+
+From the yard came two short blasts on a horn.
+
+“Go and have your heads seen to,” Jaya said. “All three of you.”
+
+Mrs Negi was waiting by the car.
+
+“Have you got a minute?”
+
+Jaya looked at her watch.
+
+“One.”
+
+The policewoman had the wages book in a clear plastic bag under her arm. In Mrs Negi’s hand was a much smaller book, long and narrow, with a bit of elastic round it.
+
+“Did you get a look at what you paid for?” she asked Mira.
+
+“One page.”
+
+“Which end did you open it?”
+
+“The front.”
+
+“You wanted the back. We do the wages from one end and the post from the other. All goes on the same account when we settle up with the gardens.”
+
+She held out a pink slip of paper.
+
+“I copied yours across before she took it away.”
+
+Mira kept both hands in her lap.
+
+“Is there anyone else’s name on there?”
+
+“Mine.”
+
+She took it.
+
+“Has anybody tried to use the other one?”
+
+“No. I’d have had to put a date against it if they had.”
+
+“Could I ask you something, Aunty?”
+
+“Yes.”
+
+“If I’d come in here yesterday with the letter and asked you for this, would you have given it to me?”
+
+“Yesterday? No.”
+
+“Why?”
+
+“Friday I’m at the laundry. You’d have had to come back today.”
+
+She slid the door shut for them.
+
+✦
+
+At half past five that evening the three of them went up the stairs to Jaya’s office with a quarter of a kilo of broken papads, two medical books and a large brown suitcase.
+
+Nobody was in.
+
+They put the case down. Kabir sat on it. Ayaan held the bag open for Mira to take a piece of papad. She broke a corner off, put it in her mouth on the good side and handed him the rest.
+
+“Needs frying,” she said.
+
+“I know.”
+
+They’d been allowed back up at four. Ayaan had a stitch inside his lip and instructions to stay with somebody who could be relied on to notice if he became unusually drowsy. The doctor had looked at Kabir, who’d been asleep in the chair beside the examination table, and written *preferably a member of staff*.
+
+Mira had had her ear looked at, her hand cleaned and closed with three narrow strips of tape, and a long, private conversation with her father on the verandah outside X-ray.
+
+When she came back in she asked to borrow Kabir’s phone.
+
+She’d rung Mrs Negi.
+
+Now, for about the tenth time since they’d got there, she took the pink slip out of the pocket of her pullover and turned it over.
+
+“Anything new?” Kabir asked.
+
+“Yes. I’ve worked out what the six is.”
+
+“Go on.”
+
+“It’s a G.”
+
+She handed it to Ayaan.
+
+*DHK / WHEEL COLONY / G*
+
+Below it, in the space allowed for a name, somebody had drawn three small circles with a short line going down from each.
+
+“Lemon soda,” he said.
+
+“Could be.”
+
+He took his pen out and joined the three circles across the top, very lightly, in the air.
+
+“Three people holding hands?”
+
+“Possibly.”
+
+“Or you could tell us what Mrs Negi said and we could all go and have something to eat.”
+
+“She said if she let the girls put their own names on the outside of the letters they’d be lucky to get one in five. Half the women on a picking line are called Sunita. You get somebody to draw you a mark when you join, and you keep it as long as you’re working.”
+
+“So she’s picking flowers in Dharak?”
+
+“No. That’s where somebody last knew what to do with a letter for her. In February.”
+
+“And the G?”
+
+“Girls’ quarters. The old wheel works had a hostel for apprentices. There’s a woman there who takes the post.”
+
+“Mrs Negi’s sister?”
+
+“I asked her that.”
+
+“And?”
+
+“By then she said I’d had my minute.”
+
+She tucked the slip into the back of her book.
+
+“She did tell me where the other letters came from. Last year’s came up from the east bank. The year before that she had to pay the man on the Kharan bus because the girl who was bringing it up got off to be sick and the driver left her behind.”
+
+“Veyra?”
+
+“She didn’t remember.”
+
+Ayaan opened the exercise book at the beginning. He turned the three pages, very slowly, and went back and did it again.
+
+Beside the yellow flower, in the space where she’d rubbed out *Dharak*, Mira had put it back in ink.
+
+The rain had started again. Directly opposite the landing window was the end of the gutter from the gymnasium roof. It poured onto the tin shade over Jaya’s window with a din which had obliged a great many boys over the years to repeat an apology.
+
+Mira leaned over and took the slip back.
+
+“I’m going to get off at Dharak,” she said.
+
+The noise went on.
+
+“During the Walk?” Ayaan asked.
+
+“Yes.”
+
+“For how long?”
+
+“I don’t know. I’ll have to find the hostel first.”
+
+Kabir got up off the suitcase.
+
+“Then what?”
+
+“Then I’m going to knock on the door and ask the woman if she’ll tell my sister where I am.”
+
+“And we wait?”
+
+“No. You go on.”
+
+“With the passenger?”
+
+“Yes.”
+
+“And at Varuna when they count us?”
+
+“I know.”
+
+“Do you?”
+
+“I can count to three, Sen.”
+
+He went to the window and stood watching the water come down.
+
+Ayaan had once seen a team come home from the Walk a man short. They’d got their passenger to the harbour with eleven hours to spare. The third boy, who’d gone back for a bag at the junction, had come in on the following train.
+
+At the supper afterwards the three of them had been given seats with their year and the passenger had stood up on a chair to say how well they’d looked after him. Ayaan could remember the man bringing his hands together over his head and bowing to each of them in turn.
+
+All three had had to apply again the following January.
+
+“Why did you wait till today to tell us?” he asked.
+
+“Until about six this morning I thought I’d be getting off at Varuna with everybody else.”
+
+He looked at the case.
+
+“What’s in there?”
+
+“I’ll show you in a minute.”
+
+“How long have you known about the flowers?”
+
+“Since the third one.”
+
+“And when were you going to tell us about those?”
+
+“Monday.”
+
+“Why Monday?”
+
+“Because I wanted Sunday.”
+
+Kabir turned round.
+
+“I still do,” she said.
+
+He came back and sat down on the floor in front of her.
+
+“Das, I’ve put down a deposit of four hundred rupees on tomorrow. You’re getting Sunday if I have to carry you round it in that thing.”
+
+She put a hand over her mouth.
+
+“It hurts when I laugh.”
+
+“Good.”
+
+The door at the foot of the stairs opened. Somebody shook an umbrella out in the passage.
+
+“Can I say something before she gets here?” Ayaan asked.
+
+“Quickly.”
+
+“I want to stop at Nerava.”
+
+Mira took her hand away from her face.
+
+“There’s a book at the district office with a number in it. Farida Aunty’s been trying to get a look at it for twelve years. I told her if I got down that far I’d have a go.”
+
+“Did you?” Kabir said.
+
+Ayaan looked down at his hands.
+
+“No. I’ve been practising saying that to you since Thursday night.”
+
+“What did you tell her?”
+
+“Nothing.”
+
+The footsteps were halfway up the stairs.
+
+“I want to go, though.”
+
+“You two,” Kabir said, with considerable feeling, “are going to have to learn to run a good deal faster.”
+
+Jaya came round the turn of the stair.
+
+She had a wet umbrella, a packet of milk and the pink bed.
+
+“Headmaster says thank you. He’d like to know if you can do one of the night sister.”
+
+✦
+
+At six twenty they came out of her office.
+
+Ayaan had a bed in the infirmary for the night. Mira had a note for the secretary of the market and an appointment at five the following Saturday morning to put backs on the rest of the desks in the yard.
+
+“Suppose we’re away?” she’d asked.
+
+“Then he’ll have the pleasure of your company when you get back.”
+
+“So we’re going?”
+
+“You’re on the list, Das. I’ve spent most of today finding out what that entitles me to do to you. As far as I can make out, until the whistle goes you’re free to make as big a fool of yourself as any other member of the public.”
+
+She’d opened the door for them.
+
+“After the whistle,” she said, “you’re mine.”
+
+On the landing Kabir had asked Mira for her book. He opened it at the back and wrote something on a clean page.
+
+“Nerava to the district office,” he said. “Dharak to the wheel works. I’ll get the timings. How long do you want when you get there?”
+
+“An hour,” Ayaan said.
+
+“Two,” said Mira.
+
+He put those in too. Then he drew a line above both entries and left a space at the top.
+
+“What’s that for?” Ayaan asked.
+
+“On the off chance,” Kabir said, “that the passenger would like to go somewhere.”
+
+Mrs Negi had said to be at the market by seven if they wanted to catch the night van. They had a little under forty minutes.
+
+Jaya came with them. She’d left her umbrella in the office and took one end of the case. At the first bend Kabir took the other end from Ayaan, whose bruised knee was beginning to give him trouble on the slope. They made it in twenty-six minutes.
+
+This time they took the road.
+
+The gates were shut. On the other side of them the great wet yard had been swept clean of every leaf and petal. There was a cricket match in progress under the green canvas and Mr Negi, batting in his vest, had just put the ball through the window of his own office.
+
+He let them in with a finger to his lips.
+
+“Go round by the laundry,” he whispered. “If she asks, it was like that when you came in.”
+
+The laundry was lovely and warm. Sheets swung from the ceiling on long bamboo poles. There was a radio playing somewhere among them and a good smell of hot cotton. At the end of the room, by a pair of open glass doors, Mrs Negi sat with her feet in a basin of water, shelling peas into her lap.
+
+“You’ll have to take them out,” she said when she saw the case. “I can’t send leather. They get very funny about it at the other end.”
+
+“It’s all right,” Mira said. “I’ve brought a bag.”
+
+She took the pink slip out and laid it on the table. “How do I pay you?”
+
+“First half kilo’s paid for. I’ll have to see about the rest.”
+
+“Scales are there.”
+
+Kabir put the case on the table.
+
+“Would you like us to go outside?” Ayaan asked.
+
+“No. You’ll have to help me pack.”
+
+She undid the two catches and opened it.
+
+Ayaan had helped carry that suitcase up from the station the winter Mira turned eighteen. He’d complained all the way up the hill about the weight of it. She’d told him it was books.
+
+For two years it had lived under her bed. He’d sat on it to take his boots off. Kabir had used it for a table. They’d played about a thousand games of cards on it and once, on a very cold night in January, put it up against a broken pane to keep the rain out.
+
+It was full of letters.
+
+![An open brown suitcase packed with letters and envelopes](assets/novel/the-brown-suitcase.jpg)
+
+The ones on top were in envelopes. Underneath were bundles of folded paper held together with hair bands, the wide brown ones Mira bought by the dozen at the chemist’s. A couple of the bands had perished and stuck to the paper. There were letters on the back of old exam sheets, on railway forms, on the thin blue paper you used to be able to get at the post office for fifty paise a sheet. There was a folded menu from the place they’d gone to for Kabir’s nineteenth birthday.
+
+On every one, in the top left-hand corner, she’d put the date.
+
+“Will you hold this open?”
+
+Ayaan took the mouth of the cloth bag. She began to put the letters in, starting at the top of the case.
+
+“Would you mind doing the other side, Sen?”
+
+He came round and knelt on the table.
+
+“How often?” he asked.
+
+“Most days in the beginning. Then I got a bit fed up with her.”
+
+“How long did that last?”
+
+“About a week.”
+
+He picked up the menu.
+
+“I remember this. You went back for it.”
+
+“Yes.”
+
+“I thought you liked the dal.”
+
+“I did like the dal.”
+
+Under the menu was a bundle in a clear plastic bag. Mira put it to one side.
+
+From the other end of the room Mrs Negi called, “Is there anything in there that’ll leak?”
+
+“No, Aunty.”
+
+“Money?”
+
+“No.”
+
+“Anything alive?”
+
+Kabir looked at the bottom of the case.
+
+“Not recently.”
+
+When they’d finished, the bag weighed six kilos and a hundred grams.
+
+Mrs Negi did the sums on her wrist. The fare to Dharak, with the discount allowed to families of the picking gangs, came to a little less than the price of a family pack of ice cream.
+
+“Do I get the discount?” Mira asked.
+
+“You do if you let me finish before my feet go cold.”
+
+Mira paid.
+
+Mrs Negi came over, drying her feet one at a time on the backs of her trousers. She lifted the bag off the scales and felt the bottom seam with her fingers.
+
+“I’ll run that through the machine for you. Have you put in where it’s to come back to?”
+
+“Do you think it will?”
+
+“I’ve sent things further than Dharak and had them back before I’ve got round to putting the money in the bank. I’ve got a wedding sari in the cupboard there that’s been up and down the Iron Road so often we’re going to have to put it on the staff.”
+
+She touched the bundle in the clear bag.
+
+“These too?”
+
+Mira shook her head.
+
+Mrs Negi took the sack to the sewing machine by the door.
+
+Ayaan did up the catches on the case. For the first time in two years he didn’t have to sit on the lid.
+
+“What’s the matter with those?” Kabir asked.
+
+“Those are from before the first birthday.”
+
+He waited.
+
+“There are things in there I said to her when she was dead.”
+
+The treadle of the sewing machine began to go up and down.
+
+“I’d like to have a look through them first,” she said.
+
+“Right.”
+
+Neither of them moved.
+
+“Go on, then. There’s a match on outside.”
+
+They went through the sheets into the yard.
+
+Jaya was keeping wicket in her raincoat. Mr Negi had been given out in their absence and was sitting on the roller with a towel over his head. He made room for them. For the next five minutes Ayaan did his best to follow a game in which the batsmen appeared to be allowed to run whenever they liked, provided the bowler had his back turned.
+
+“Papa used to let me have six goes,” he said.
+
+“At what?”
+
+“Getting out.”
+
+“Very decent of him.”
+
+“After that I had to go and do my homework.”
+
+A boy in a red cloth hit the ball hard along the ground. It ran under the gate and disappeared down the lane. Everybody went to look for it except Mr Negi, who put the rest of the towel over his face.
+
+Kabir took something out of his pocket.
+
+“Will you do this up for me?”
+
+It was his silver chain. He’d got the knot out of it. At one end, where the clasp should have been, a link had pulled open.
+
+“You’ll lose it,” Ayaan said.
+
+“Do the knot again.”
+
+Kabir slipped it round his neck and turned away. Just before he did, Ayaan saw a two-rupee coin settle in the hollow at the base of his throat.
+
+“Got it?”
+
+“Yes.”
+
+Ayaan tied the knot. He gave it a tug to make sure it would hold.
+
+“How’d you get the chain through that hole?”
+
+“Didn’t. Needle and thread.”
+
+“You can sew?”
+
+“Who do you think taught my aunt?”
+
+Mira came out into the yard with the empty suitcase.
+
+“Are they going?” Kabir asked.
+
+“Most of them. I’ve kept three.”
+
+She sat down on the case and held out a sheet of paper to Ayaan.
+
+“I fished this one out of the sack. I want to put it on top. Will you see if I’ve spelt the name of that place right?”
+
+“What place?”
+
+“Where we had lunch on your birthday.”
+
+He took it.
+
+It was a long letter, closely written on both sides. There was a drawing of Kabir in the margin, making up a bed on the overhead luggage rack of a bus. Ayaan found the name of the restaurant halfway down the second side.
+
+“Two l’s,” he said. “Otherwise it’s fine.”
+
+“Sure?”
+
+“Yes.”
+
+She took the cap off her pen with her teeth and put in the other l.
+
+“Why that one?” he asked.
+
+“Read the beginning.”
+
+He turned the page over.
+
+There was a date in the top left-hand corner. Three years ago, in June.
+
+*Dear Didi,*
+
+*I’ve got some very good news about you.*
+
+*I don’t believe them any more.*` },
   ],
 
   /* The six roads on the novel page's map. Write about each region's people and culture in about: '...' */
