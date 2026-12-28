@@ -231,20 +231,22 @@
     }
   }
 
-  /* ---------- Home: how much is out, with the Stick Fight cast running past ---------- */
-  const tally = $('.tally');
-  if (tally) {
-    [['animation', 'episode'], ['novel', 'chapter'], ['music', 'song'], ['comic', 'comic']].forEach(([k, w]) => {
-      const n = list(k).length, li = el('li'), a = el('a', 'k-' + k); if (!n) return;
-      a.href = k + '.html'; a.append(el('b', '', String(n)), el('span', '', plural(n, w).replace(/^\d+ /, ''))); a.setAttribute('aria-label', `${plural(n, w)} out now`); li.append(a); $('.tally ul').append(li);
-    });
-    new IntersectionObserver(es => tally.classList.toggle('moving', es[0].isIntersecting)).observe(tally);
-  }
-  const heard = $('.overheard'), lines = data.overheard || [];
-  if (heard && lines.length) {
-    heard.hidden = false; const q = heard.querySelector('blockquote'), src = heard.querySelector('.more a'); let k = 0;
-    const show = () => { const it = lines[k % lines.length]; q.replaceChildren(...it.say.map((t, i) => { const p = el('p', '', t); p.style.setProperty('--i', i); return p; })); src.href = `novel.html#chapter-${it.chapter}`; src.textContent = `Read Chapter ${it.chapter}`; k++; };
-    show(); const btn = heard.querySelector('button'); if (lines.length < 2) btn.remove(); btn.addEventListener('click', show);
+  /* ---------- Home: one advert, two slides (the animation and the novel) ---------- */
+  const ad = $('.ad');
+  if (ad) {
+    const sl = $$('.slide-ad'), dots = $$('.ad-nav button'), lines = data.overheard || [], q = $('.ad-novel blockquote'), src = $('.ad-novel a');
+    let at = -1, k = 0, timer = 0, hold = false, seen = false;
+    $('#ad-count').textContent = `${plural(list('animation').length, 'episode')}, out now`;
+    const talk = () => { const it = lines[k++ % lines.length]; if (!it) return; q.replaceChildren(...it.say.map((t, i) => { const p = el('p', '', t); p.style.setProperty('--i', i); return p; })); src.href = `novel.html#chapter-${it.chapter}`; src.textContent = `Read Chapter ${it.chapter}`; };
+    const show = n => { at = n; if (n === 1) talk(); sl.forEach((e, i) => { e.inert = i !== n; }); ad.style.setProperty('--at', n); dots.forEach((d, i) => d.setAttribute('aria-current', i === n)); wait(); };
+    const wait = () => { clearTimeout(timer); if (!still && !hold && seen) timer = setTimeout(() => show((at + 1) % sl.length), 7000); };
+    dots.forEach((d, i) => d.addEventListener('click', () => show(i)));
+    ['pointerenter', 'focusin'].forEach(n => ad.addEventListener(n, e => { if (e.pointerType === 'touch') return; hold = true; wait(); }));
+    ['pointerleave', 'focusout'].forEach(n => ad.addEventListener(n, () => { hold = false; wait(); }));
+    let x0 = null; ad.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    ad.addEventListener('touchend', e => { const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 45) show((at + (d < 0 ? 1 : sl.length - 1)) % sl.length); }, { passive: true });
+    new IntersectionObserver(es => { seen = es[0].isIntersecting; ad.classList.toggle('moving', seen); wait(); }).observe(ad);
+    show(0);
   }
 
   /* ---------- Novel: the cast. Choose a figure, read about them below ---------- */

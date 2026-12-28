@@ -6321,13 +6321,12 @@ He looked round at them.
   /* What is coming next. type is 'comic', 'novel', 'music' or 'animation'.
      While this list is empty, the site lists the first release of each empty section by itself.
      { type: 'novel', title: 'Chapter 2', when: 'March 2027' }, */
-  /* Funny lines on the home page. Each line of talk is one item in say: [...], and chapter is where it comes from. */
+  /* Funny lines in the home page advert. Each line of talk is one item in say: [...] (3 at most), and chapter is where it comes from. */
   overheard: [
     { chapter: 1, say: ['“That woman taught me to read a clock.”', '“You were thirteen.”', '“I had a difficult childhood.”'] },
     { chapter: 5, say: ['“What’s the first thing you do when you take a hospital bed to pieces?”', '“Get the patient out.”'] },
     { chapter: 3, say: ['“It was like this when we got here.”', '“Upside down?”', '“Some of it.”'] },
     { chapter: 5, say: ['“You had that awful haircut.”', '“I was quite happy with that haircut.”', '“You were wearing my shirt.”'] },
-    { chapter: 2, say: ['“Are you going to ask me how much I weigh?”', '“Have you put on a lot since yesterday?”', '“I had two eggs.”', '“Then we’re walking.”'] },
     { chapter: 3, say: ['“You can get married in three seconds if all the uncles have agreed.”'] },
   ],
 

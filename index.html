@@ -7,7 +7,7 @@
 <meta name="description" content="Comics, fiction, music and animation by AA., released chapter by chapter.">
 <link rel="stylesheet" href="fonts.css">
 <script>try{var k=sessionStorage.getItem('aa-enter');if(k&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var r=document.documentElement;r.className='enter enter-'+k;addEventListener('pagereveal',function(e){if(e.viewTransition)e.viewTransition.skipTransition()});setTimeout(function(){r.classList.remove('enter')},2500)}}catch(e){}</script>
-<link rel="stylesheet" href="creative.css?v=20261228f">
+<link rel="stylesheet" href="creative.css?v=20261228g">
 </head>
 <body class="home">
 <header class="bar">
@@ -64,15 +64,20 @@
 
   <div class="ticker"><div class="run"></div></div>
 
-  <section class="tally" aria-label="Out so far">
-    <ul class="wrap"></ul>
-    <div class="chase" aria-hidden="true"><div><i class="tv"></i><i class="boss"></i><i class="santa"></i><i class="mosquito"></i><i class="blue"></i><i class="red"></i></div></div>
-  </section>
-
-  <section class="overheard block" hidden>
-    <div class="wrap"><h2>Overheard in The Seventh Road</h2>
-      <blockquote aria-live="polite"></blockquote>
-      <div class="more"><button type="button">Hear another</button><a href="novel.html"></a></div></div>
+  <section class="advert" aria-roledescription="carousel" aria-label="Out now">
+    <div class="wrap"><div class="ad">
+      <div class="slides">
+        <div class="slide-ad ad-fight">
+          <div class="pitch"><h2>Red and Blue are in trouble</h2><p id="ad-count"></p><a href="animation.html">Watch Stick Fight</a></div>
+          <div class="chase" aria-hidden="true"><div><i class="tv"></i><i class="boss"></i><i class="santa"></i><i class="mosquito"></i><i class="blue"></i><i class="red"></i></div></div>
+        </div>
+        <div class="slide-ad ad-novel">
+          <div class="pitch"><h2>Overheard in The Seventh Road</h2><a href="novel.html">Read the novel</a></div>
+          <blockquote></blockquote>
+        </div>
+      </div>
+      <div class="ad-nav"><button type="button" aria-label="Show the animation advert"></button><button type="button" aria-label="Show the novel advert"></button></div>
+    </div></div>
   </section>
 
   <section id="upcoming" class="block">
@@ -111,9 +116,9 @@
 </main>
 
 <footer>© <span id="yr"></span> AA. Creative</footer>
-<script src="content.js?v=20261228f"></script>
-<script src="creative.js?v=20261228f"></script>
-<script src="fight.js?v=20261228f"></script>
-<script src="transitions.js?v=20261228f"></script>
+<script src="content.js?v=20261228g"></script>
+<script src="creative.js?v=20261228g"></script>
+<script src="fight.js?v=20261228g"></script>
+<script src="transitions.js?v=20261228g"></script>
 </body>
 </html>
