@@ -6319,6 +6319,12 @@ He looked round at them.
       time: '2:26', colors: ['#176fae', '#1f80c4'], blurb: 'Captain Chappal and Bedsheet Man against a TV that can pause, mute and rewind the show.' },
     { title: 'Adhura, the Unfinished', season: 2, note: 'Stick Fight, season 2, episode 1', url: 'https://www.youtube.com/watch?v=X86iFluRC30', cover: 'https://i.ytimg.com/vi/X86iFluRC30/maxresdefault.jpg',
       time: '3:02', colors: ['#3a1a8c', '#4c27ab'], blurb: 'A half-drawn villain steals the art style of every universe he visits. Red and Blue go after him, and get redrawn in each one.' },
+    { title: 'Guddu Has One Life Left', season: 2, note: 'Stick Fight, season 2, episode 2', url: 'https://www.youtube.com/watch?v=O0Z3K8F1o9g', cover: 'https://i.ytimg.com/vi/O0Z3K8F1o9g/maxresdefault.jpg',
+      time: '2:56', colors: ['#4a3a9c', '#6a58c8'], blurb: 'An 8-bit hero with a big moustache, one last life, and a final boss made of the words GAME OVER.' },
+    { title: 'The Wall That Stopped Dancing', season: 2, note: 'Stick Fight, season 2, episode 3', url: 'https://www.youtube.com/watch?v=Iski7sE7EwM', cover: 'https://i.ytimg.com/vi/Iski7sE7EwM/maxresdefault.jpg',
+      time: '2:54', colors: ['#7a2f16', '#a8401c'], blurb: 'On this painted wall, standing still turns you to stone. The thief is a copy who knows every move Blue has, except one.' },
+    { title: 'No More Boing', season: 2, note: 'Stick Fight, season 2, episode 4', url: 'https://www.youtube.com/watch?v=dggOBTvaBJs', cover: 'https://i.ytimg.com/vi/dggOBTvaBJs/maxresdefault.jpg',
+      time: '2:52', colors: ['#1f6f63', '#2f8f7f'], blurb: 'A strict ruler called Scale Sahab bans bending in a 1930s cartoon town. If it is funny, it works.' },
   ],
 
   /* What is coming next. type is 'comic', 'novel', 'music' or 'animation'.
