@@ -6297,8 +6297,9 @@ He looked round at them.
      { title: 'Animation name', note: 'Short film', file: 'assets/animation/film.mp4', cover: 'assets/animation/film.jpg' },
      Or a YouTube link:
      { title: 'Animation name', url: 'https://www.youtube.com/watch?v=VIDEO_ID' }, */
-  animationInfo: { title: 'Stick Fight', season: 'Season 1', links: [
-    ['Watch all on YouTube', 'https://www.youtube.com/playlist?list=PLFYfZxrXd-1Y'],
+  animationInfo: { title: 'Stick Fight', links: [
+    ['Season 2 on YouTube', 'https://www.youtube.com/playlist?list=PLNnOp2-IUg78'],
+    ['Season 1 on YouTube', 'https://www.youtube.com/playlist?list=PLFYfZxrXd-1Y'],
     ['Subscribe to AA. Animation', 'https://www.youtube.com/channel/UCbnsWZ1v54YJympSY0ek6tw?sub_confirmation=1']
   ] },
   animation: [
@@ -6316,6 +6317,8 @@ He looked round at them.
       time: '2:43', colors: ['#262470', '#34328a'], blurb: 'Chai Breathing and Monsoon Breathing against the scariest demon of the night: a mosquito.' },
     { title: 'The Super Zeros', note: 'Stick Fight, episode 7', url: 'https://www.youtube.com/watch?v=WSvBEK-lAl0', cover: 'https://i.ytimg.com/vi/WSvBEK-lAl0/maxresdefault.jpg',
       time: '2:26', colors: ['#176fae', '#1f80c4'], blurb: 'Captain Chappal and Bedsheet Man against a TV that can pause, mute and rewind the show.' },
+    { title: 'Adhura, the Unfinished', season: 2, note: 'Stick Fight, season 2, episode 1', url: 'https://www.youtube.com/watch?v=X86iFluRC30', cover: 'https://i.ytimg.com/vi/X86iFluRC30/maxresdefault.jpg',
+      time: '3:02', colors: ['#3a1a8c', '#4c27ab'], blurb: 'A half-drawn villain steals the art style of every universe he visits. Red and Blue go after him, and get redrawn in each one.' },
   ],
 
   /* What is coming next. type is 'comic', 'novel', 'music' or 'animation'.
