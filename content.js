@@ -3185,14 +3185,25 @@ Through the bars of the locked gate, away at the far end of the platform, Devraj
      { title: 'Animation name', note: 'Short film', file: 'assets/animation/film.mp4', cover: 'assets/animation/film.jpg' },
      Or a YouTube link:
      { title: 'Animation name', url: 'https://www.youtube.com/watch?v=VIDEO_ID' }, */
+  animationInfo: { title: 'Stick Fight', season: 'Season 1', links: [
+    ['Watch all on YouTube', 'https://www.youtube.com/playlist?list=PLFYfZxrXd-1Y'],
+    ['Subscribe to AA. Animation', 'https://www.youtube.com/channel/UCbnsWZ1v54YJympSY0ek6tw?sub_confirmation=1']
+  ] },
   animation: [
-    { title: 'ULTA MODE', note: 'Stick Fight, episode 1', url: 'https://www.youtube.com/watch?v=GGG3cxH-Xag', cover: 'https://i.ytimg.com/vi/GGG3cxH-Xag/maxresdefault.jpg' },
-    { title: 'Christmas Special', note: 'Stick Fight, episode 2', url: 'https://www.youtube.com/watch?v=-lC0qp9ESAc', cover: 'https://i.ytimg.com/vi/-lC0qp9ESAc/maxresdefault.jpg' },
-    { title: 'Total Destruction', note: 'Stick Fight, episode 3', url: 'https://www.youtube.com/watch?v=6IBqTG2qk0U', cover: 'https://i.ytimg.com/vi/6IBqTG2qk0U/maxresdefault.jpg' },
-    { title: '10 Seconds', note: 'Stick Fight, episode 4', url: 'https://www.youtube.com/watch?v=XfabNLZ6VmI', cover: 'https://i.ytimg.com/vi/XfabNLZ6VmI/maxresdefault.jpg' },
-    { title: 'Take Her Out', note: 'Stick Fight, episode 5', url: 'https://www.youtube.com/watch?v=__OdUFAkjUM', cover: 'https://i.ytimg.com/vi/__OdUFAkjUM/maxresdefault.jpg' },
-    { title: 'Machhar Slayer', note: 'Stick Fight, episode 6', url: 'https://www.youtube.com/watch?v=TIGEIbxzUYk', cover: 'https://i.ytimg.com/vi/TIGEIbxzUYk/maxresdefault.jpg' },
-    { title: 'The Super Zeros', note: 'Stick Fight, episode 7', url: 'https://www.youtube.com/watch?v=WSvBEK-lAl0', cover: 'https://i.ytimg.com/vi/WSvBEK-lAl0/maxresdefault.jpg' },
+    { title: 'ULTA MODE', note: 'Stick Fight, episode 1', url: 'https://www.youtube.com/watch?v=GGG3cxH-Xag', cover: 'https://i.ytimg.com/vi/GGG3cxH-Xag/maxresdefault.jpg',
+      time: '2:05', colors: ['#c4213f', '#e0405c'], blurb: 'Red and Blue power up, then power up again. Neither of them reads the power level.' },
+    { title: 'Christmas Special', note: 'Stick Fight, episode 2', url: 'https://www.youtube.com/watch?v=-lC0qp9ESAc', cover: 'https://i.ytimg.com/vi/-lC0qp9ESAc/maxresdefault.jpg',
+      time: '2:08', colors: ['#7a1230', '#96203f'], blurb: 'They shoot down Santa by accident. Santa has been to the gym.' },
+    { title: 'Total Destruction', note: 'Stick Fight, episode 3', url: 'https://www.youtube.com/watch?v=6IBqTG2qk0U', cover: 'https://i.ytimg.com/vi/6IBqTG2qk0U/maxresdefault.jpg',
+      time: '2:37', colors: ['#ffc720', '#f7b512'], light: true, blurb: 'The fight breaks a whole website, one button at a time.' },
+    { title: '10 Seconds', note: 'Stick Fight, episode 4', url: 'https://www.youtube.com/watch?v=XfabNLZ6VmI', cover: 'https://i.ytimg.com/vi/XfabNLZ6VmI/maxresdefault.jpg',
+      time: '2:27', colors: ['#f0702e', '#ff8a3c'], light: true, blurb: 'Two cups of chai, one cat, one meteor, and the same 10 seconds again and again.' },
+    { title: 'Take Her Out', note: 'Stick Fight, episode 5', url: 'https://www.youtube.com/watch?v=__OdUFAkjUM', cover: 'https://i.ytimg.com/vi/__OdUFAkjUM/maxresdefault.jpg',
+      time: '2:56', colors: ['#7a2a80', '#93388f'], blurb: 'Both of them try to impress Yellow. Then a much bigger man arrives to take her out.' },
+    { title: 'Machhar Slayer', note: 'Stick Fight, episode 6', url: 'https://www.youtube.com/watch?v=TIGEIbxzUYk', cover: 'https://i.ytimg.com/vi/TIGEIbxzUYk/maxresdefault.jpg',
+      time: '2:43', colors: ['#262470', '#34328a'], blurb: 'Chai Breathing and Monsoon Breathing against the scariest demon of the night: a mosquito.' },
+    { title: 'The Super Zeros', note: 'Stick Fight, episode 7', url: 'https://www.youtube.com/watch?v=WSvBEK-lAl0', cover: 'https://i.ytimg.com/vi/WSvBEK-lAl0/maxresdefault.jpg',
+      time: '2:26', colors: ['#176fae', '#1f80c4'], blurb: 'Captain Chappal and Bedsheet Man against a TV that can pause, mute and rewind the show.' },
   ],
 
   /* What is coming next. type is 'comic', 'novel', 'music' or 'animation'.
