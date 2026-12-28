@@ -135,7 +135,12 @@
     Promise.race([KIND[m[1]]().out(), limit(1900)]).catch(() => {}).then(go);
     setTimeout(() => { if (busy) { busy = false; clean(); } }, 6000); // if the next page never loads, give this one back
   });
-  document.querySelectorAll('a[href$=".html"]').forEach(a => a.addEventListener('pointerenter', () => { const h = a.getAttribute('href'); if (!document.querySelector(`link[rel=prefetch][href="${h}"]`)) { const l = document.createElement('link'); l.rel = 'prefetch'; l.href = h; document.head.append(l); } }, { once: true }));
+  // GitHub lets browsers keep a page for 10 minutes. Asking again (a tiny "has it changed?" request) means an update reaches every page at once, never half of them.
+  const PAGES = ['index.html', ...Object.keys(KIND).map(k => k + '.html')], fresh = h => fetch(h, { cache: 'no-cache' }).then(r => r.text()).catch(() => {});
+  if (location.protocol !== 'file:') {
+    addEventListener('load', () => setTimeout(() => PAGES.forEach(fresh), 400));
+    document.querySelectorAll('a[href*=".html"]').forEach(a => a.addEventListener('pointerenter', () => { const h = a.getAttribute('href').split(/[?#]/)[0]; if (PAGES.includes(h)) fresh(h); }, { once: true }));
+  }
 
   /* Arriving */
   const from = (root.className.match(/enter-(\w+)/) || [])[1]; store(null);
