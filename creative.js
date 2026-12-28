@@ -231,6 +231,22 @@
     }
   }
 
+  /* ---------- Home: how much is out, with the Stick Fight cast running past ---------- */
+  const tally = $('.tally');
+  if (tally) {
+    [['animation', 'episode'], ['novel', 'chapter'], ['music', 'song'], ['comic', 'comic']].forEach(([k, w]) => {
+      const n = list(k).length, li = el('li'), a = el('a', 'k-' + k); if (!n) return;
+      a.href = k + '.html'; a.append(el('b', '', String(n)), el('span', '', plural(n, w).replace(/^\d+ /, ''))); a.setAttribute('aria-label', `${plural(n, w)} out now`); li.append(a); $('.tally ul').append(li);
+    });
+    new IntersectionObserver(es => tally.classList.toggle('moving', es[0].isIntersecting)).observe(tally);
+  }
+  const heard = $('.overheard'), lines = data.overheard || [];
+  if (heard && lines.length) {
+    heard.hidden = false; const q = heard.querySelector('blockquote'), src = heard.querySelector('.more a'); let k = 0;
+    const show = () => { const it = lines[k % lines.length]; q.replaceChildren(...it.say.map((t, i) => { const p = el('p', '', t); p.style.setProperty('--i', i); return p; })); src.href = `novel.html#chapter-${it.chapter}`; src.textContent = `Read Chapter ${it.chapter}`; k++; };
+    show(); const btn = heard.querySelector('button'); if (lines.length < 2) btn.remove(); btn.addEventListener('click', show);
+  }
+
   /* ---------- Novel: the cast. Choose a figure, read about them below ---------- */
   const line = $('.cast .row');
   if (line) {
