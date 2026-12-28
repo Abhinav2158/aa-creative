@@ -8228,6 +8228,14 @@ There was a date in the top left-hand corner. Three years ago, in June.
       time: '2:54', colors: ['#7a2f16', '#a8401c'], blurb: 'On this painted wall, standing still turns you to stone. The thief is a copy who knows every move Blue has, except one.' },
     { title: 'No More Boing', season: 2, note: 'Stick Fight, season 2, episode 4', url: 'https://www.youtube.com/watch?v=dggOBTvaBJs', cover: 'https://i.ytimg.com/vi/dggOBTvaBJs/maxresdefault.jpg',
       time: '2:52', colors: ['#1f6f63', '#2f8f7f'], blurb: 'A strict ruler called Scale Sahab bans bending in a 1930s cartoon town. If it is funny, it works.' },
+    { title: 'Nani vs 2099', season: 2, note: 'Stick Fight, season 2, episode 5', url: 'https://www.youtube.com/watch?v=Mi3ZyvqqTPo', cover: 'https://i.ytimg.com/vi/Mi3ZyvqqTPo/maxresdefault.jpg',
+      time: '3:14', colors: ['#3a1160', '#7a2f8f'], blurb: 'In 2099 even punching needs a subscription. Nani has never been updated, so nobody can lock her, and the last fight happens on the video player itself.' },
+    { title: 'The World With No Lines', season: 2, note: 'Stick Fight, season 2, episode 6', url: 'https://www.youtube.com/watch?v=tJ6HImpt1e4', cover: 'https://i.ytimg.com/vi/tJ6HImpt1e4/maxresdefault.jpg',
+      time: '3:02', colors: ['#171033', '#3a2f78'], blurb: 'Stick figures in a world with no lines lose their legs. The enemies are white on white, so Red and Blue have to fight with paint, shadows and the background.' },
+    { title: 'Blue Is Gone', season: 2, note: 'Stick Fight, season 2, episode 7', url: 'https://www.youtube.com/watch?v=fjUbe-C31R8', cover: 'https://i.ytimg.com/vi/fjUbe-C31R8/maxresdefault.jpg',
+      time: '3:12', colors: ['#5a1c30', '#8f2f45'], blurb: 'The sky used to be blue. So did his best friend. Red fights alone, loses, and finds one last blue thread.' },
+    { title: 'The Last Line', season: 2, note: 'Stick Fight, season 2, episode 8', url: 'https://www.youtube.com/watch?v=71ByQ_00-OM', cover: 'https://i.ytimg.com/vi/71ByQ_00-OM/maxresdefault.jpg',
+      time: '4:24', colors: ['#3a1a8a', '#6a2fc0'], blurb: 'The finale. Everyone comes home to the AA. universe, Red and Blue get new designs, and the very first drawing finally gets what it needed.' },
   ],
 
   /* What is coming next. type is 'comic', 'novel', 'music' or 'animation'.
