@@ -3186,6 +3186,13 @@ Through the bars of the locked gate, away at the far end of the platform, Devraj
      Or a YouTube link:
      { title: 'Animation name', url: 'https://www.youtube.com/watch?v=VIDEO_ID' }, */
   animation: [
+    { title: 'ULTA MODE', note: 'Stick Fight, episode 1', url: 'https://www.youtube.com/watch?v=GGG3cxH-Xag', cover: 'https://i.ytimg.com/vi/GGG3cxH-Xag/maxresdefault.jpg' },
+    { title: 'Christmas Special', note: 'Stick Fight, episode 2', url: 'https://www.youtube.com/watch?v=-lC0qp9ESAc', cover: 'https://i.ytimg.com/vi/-lC0qp9ESAc/maxresdefault.jpg' },
+    { title: 'Total Destruction', note: 'Stick Fight, episode 3', url: 'https://www.youtube.com/watch?v=6IBqTG2qk0U', cover: 'https://i.ytimg.com/vi/6IBqTG2qk0U/maxresdefault.jpg' },
+    { title: '10 Seconds', note: 'Stick Fight, episode 4', url: 'https://www.youtube.com/watch?v=XfabNLZ6VmI', cover: 'https://i.ytimg.com/vi/XfabNLZ6VmI/maxresdefault.jpg' },
+    { title: 'Take Her Out', note: 'Stick Fight, episode 5', url: 'https://www.youtube.com/watch?v=__OdUFAkjUM', cover: 'https://i.ytimg.com/vi/__OdUFAkjUM/maxresdefault.jpg' },
+    { title: 'Machhar Slayer', note: 'Stick Fight, episode 6', url: 'https://www.youtube.com/watch?v=TIGEIbxzUYk', cover: 'https://i.ytimg.com/vi/TIGEIbxzUYk/maxresdefault.jpg' },
+    { title: 'The Super Zeros', note: 'Stick Fight, episode 7', url: 'https://www.youtube.com/watch?v=WSvBEK-lAl0', cover: 'https://i.ytimg.com/vi/WSvBEK-lAl0/maxresdefault.jpg' },
   ],
 
   /* What is coming next. type is 'comic', 'novel', 'music' or 'animation'.
