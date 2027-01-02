@@ -8200,9 +8200,11 @@ There was a date in the top left-hand corner. Three years ago, in June.
      { title: 'Animation name', note: 'Short film', file: 'assets/animation/film.mp4', cover: 'assets/animation/film.jpg' },
      Or a YouTube link:
      { title: 'Animation name', url: 'https://www.youtube.com/watch?v=VIDEO_ID' }, */
-  animationInfo: { title: 'Stick Fight', links: [
-    ['Season 2 on YouTube', 'https://www.youtube.com/playlist?list=PLNnOp2-IUg78'],
-    ['Season 1 on YouTube', 'https://www.youtube.com/playlist?list=PLFYfZxrXd-1Y'],
+  animationInfo: { title: 'Red and Blue', links: [
+    ['Into the Game on YouTube', 'https://www.youtube.com/playlist?list=PLO7bVuzkWVPI'],
+    ['World Tour on YouTube', 'https://www.youtube.com/playlist?list=PLMDebu6bkqHw'],
+    ['Stick Fight 2 on YouTube', 'https://www.youtube.com/playlist?list=PLNnOp2-IUg78'],
+    ['Stick Fight 1 on YouTube', 'https://www.youtube.com/playlist?list=PLFYfZxrXd-1Y'],
     ['Subscribe to AA. Animation', 'https://www.youtube.com/channel/UCbnsWZ1v54YJympSY0ek6tw?sub_confirmation=1']
   ] },
   animation: [
@@ -8236,6 +8238,16 @@ There was a date in the top left-hand corner. Three years ago, in June.
       time: '3:12', colors: ['#5a1c30', '#8f2f45'], blurb: 'The sky used to be blue. So did his best friend. Red fights alone, loses, and finds one last blue thread.' },
     { title: 'The Last Line', season: 2, note: 'Stick Fight, season 2, episode 8', url: 'https://www.youtube.com/watch?v=71ByQ_00-OM', cover: 'https://i.ytimg.com/vi/71ByQ_00-OM/maxresdefault.jpg',
       time: '4:24', colors: ['#3a1a8a', '#6a2fc0'], blurb: 'The finale. Everyone comes home to the AA. universe, Red and Blue get new designs, and the very first drawing finally gets what it needed.' },
+    { title: 'We Just Wanted Noodles', series: 'World Tour', note: 'World Tour, episode 1', url: 'https://www.youtube.com/watch?v=XOrjFRyAuz4', cover: 'https://i.ytimg.com/vi/XOrjFRyAuz4/maxresdefault.jpg',
+      time: '4:15', colors: ['#b8452c', '#d9633f'], blurb: 'China. An ink dragon in a museum painting steals their noodles, so Red and Blue go inside the painting to take them back.' },
+    { title: 'We Just Wanted a Photo', series: 'World Tour', note: 'World Tour, episode 2', url: 'https://www.youtube.com/watch?v=RKmgv0FD9uc', cover: 'https://i.ytimg.com/vi/RKmgv0FD9uc/maxresdefault.jpg',
+      time: '3:52', colors: ['#1d4f86', '#2f74b5'], blurb: 'Japan. One nice photo with Mount Fuji, one strict samurai, and one cloud that is not a cloud.' },
+    { title: 'We Just Wanted to Cross the Road', series: 'World Tour', note: 'World Tour, episode 3', url: 'https://www.youtube.com/watch?v=T__w1qworzQ', cover: 'https://i.ytimg.com/vi/T__w1qworzQ/maxresdefault.jpg',
+      time: '4:17', colors: ['#a3246e', '#c93a7f'], blurb: 'India. The chai stall is only 12 steps away. So are the trucks, the cow, the wedding and RAJA.' },
+    { title: 'Winner Winner', series: 'Into the Game', note: 'Into the Game, episode 1', url: 'https://www.youtube.com/watch?v=35gzT7gKsEk', cover: 'https://i.ytimg.com/vi/35gzT7gKsEk/maxresdefault.jpg',
+      time: '5:25', colors: ['#3c6e2e', '#54903c'], blurb: 'The winner gets a chicken dinner, so Red and Blue enter a battle royale with a frying pan and 14 bandages. The best player is a chicken.' },
+    { title: 'Grand Theft Rickshaw', series: 'Into the Game', note: 'Into the Game, episode 2', url: 'https://www.youtube.com/watch?v=rcdEil4d7h4', cover: 'https://i.ytimg.com/vi/rcdEil4d7h4/maxresdefault.jpg',
+      time: '8:38', colors: ['#5a2a9a', '#a8407f'], blurb: 'Two city boys with fake moustaches steal the slowest vehicle in Jugaad City. The police are not the real problem. The meter is.' },
   ],
 
   /* What is coming next. type is 'comic', 'novel', 'music' or 'animation'.
