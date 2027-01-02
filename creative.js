@@ -46,13 +46,13 @@
   /* ---------- Animation theatre: one big screen, a strip of episodes, and the section takes each episode's colours ---------- */
   if (page === 'animation' && list('animation').length) {
     const eps = list('animation'), sec = $('.block'), info = data.animationInfo || {};
-    const seas = it => it.season || 1, num = i => eps.slice(0, i + 1).filter(e => seas(e) === seas(eps[i])).length, all = [...new Set(eps.map(seas))].sort((a, b) => b - a);
+    const seas = it => it.series || `Stick Fight, season ${it.season || 1}`, num = i => eps.slice(0, i + 1).filter(e => seas(e) === seas(eps[i])).length, all = [...new Set(eps.map(seas))].reverse();
     const idOf = it => (String(it.url).match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/) || [])[1];
     const pic = it => it.cover || (idOf(it) ? `https://i.ytimg.com/vi/${idOf(it)}/hqdefault.jpg` : '');
     const img = it => { const m = el('img'); m.src = pic(it); m.alt = ''; m.decoding = 'async'; return m; };
     sec.classList.add('theatre');
     if (info.title) $('.head h2').textContent = info.title;
-    $('.count').textContent = [plural(all.length, 'season'), plural(eps.length, 'episode')].join(', ');
+    $('.count').textContent = `${all.length} series, ${plural(eps.length, 'episode')}`;
     const scr = el('div', 'big-screen'), say = el('div', 'now'), h = el('h3'), meta = el('p', 'meta'), blurb = el('p', 'blurb'), acts = el('div', 'acts'), next = el('button', 'btn-next'), strips = el('div'), thumbs = [];
     next.type = 'button'; say.setAttribute('aria-live', 'polite');
     let at = 0;
@@ -67,13 +67,13 @@
       sec.style.setProperty('--a', (it.colors || [])[0] || '#12a78c'); sec.style.setProperty('--b', (it.colors || [])[1] || '#27c9a9');
       sec.classList.toggle('light', !!it.light);
       b.type = 'button'; b.setAttribute('aria-label', `Play ${it.title}`); b.append(img(it), el('i', 'play')); b.addEventListener('click', play); scr.replaceChildren(b);
-      h.textContent = it.title; meta.textContent = [`Season ${seas(it)}, episode ${num(i)}`, it.time].filter(Boolean).join(', '); blurb.textContent = it.blurb || it.note || '';
+      h.textContent = it.title; meta.textContent = [`${seas(it)}, episode ${num(i)}`, it.time].filter(Boolean).join(', '); blurb.textContent = it.blurb || it.note || '';
       next.textContent = i + 1 < eps.length ? `Next: ${eps[i + 1].title}` : 'Back to the first episode';
       thumbs.forEach((q, k) => { if (k === i) q.setAttribute('aria-current', 'true'); else q.removeAttribute('aria-current'); });
       if (start) { play(); const r = scr.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight) window.scrollTo({ top: scrollY + r.top - 90, behavior: still ? 'auto' : 'smooth' }); }
     };
     for (const n of all) {
-      const strip = el('ol', 'eps'); strips.append(el('h3', 'season', `Season ${n}`), strip);
+      const strip = el('ol', 'eps'); strips.append(el('h3', 'season', n), strip);
       eps.forEach((it, i) => {
       if (seas(it) !== n) return;
       const li = el('li'), b = el('button'), c = el('span', 'thumb'); b.type = 'button';
@@ -241,7 +241,7 @@
   if (ad) {
     const sl = $$('.slide-ad'), dots = $$('.ad-nav button'), lines = data.overheard || [], q = $('.ad-novel blockquote'), src = $('.ad-novel a');
     let at = -1, k = 0, timer = 0, hold = false, seen = false, film = null;
-    $('#ad-count').textContent = (a => { const n = Math.max(...a.map(e => e.season || 1)); return n > 1 ? `Season ${n} is out now` : `${plural(a.length, 'episode')}, out now`; })(list('animation'));
+    $('#ad-count').textContent = (a => { const e = a[a.length - 1] || {}; return e.series ? `${e.title} is out now` : `${plural(a.length, 'episode')}, out now`; })(list('animation'));
     const talk = () => { const it = lines[k++ % lines.length]; if (!it) return; q.replaceChildren(...it.say.map((t, i) => { const p = el('p', '', t); p.style.setProperty('--i', i); return p; })); src.href = `novel.html#chapter-${it.chapter}`; src.textContent = `Read Chapter ${it.chapter}`; };
     const show = n => { at = n; if (n === 1) talk(); sl.forEach((e, i) => { e.inert = i !== n; }); ad.style.setProperty('--at', n); dots.forEach((d, i) => d.setAttribute('aria-current', i === n)); if (film && n === 0) film.restart(); run(); wait(); };
     const run = () => { if (film) film[seen && at === 0 ? 'play' : 'pause'](); };
